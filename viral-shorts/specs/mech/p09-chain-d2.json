@@ -1,0 +1,20 @@
+{
+ "id": "p09-chain-d2",
+ "idea": "chain",
+ "series": "Chain Reaction",
+ "format": "chain",
+ "engine": "mech",
+ "account": "mech",
+ "day": 2,
+ "title": "Will The Chain Finish?",
+ "caption": "One push starts it all 🔔 Will it ring the bell at the end? YES or NO 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 790194
+}

@@ -1,0 +1,26 @@
+{
+ "name": "app-week",
+ "frames": 26,
+ "seconds": 5.833822011947632,
+ "size": null,
+ "events": [
+  {
+   "t": 0.909,
+   "type": "move",
+   "x": 1307.546875,
+   "y": 233.5
+  },
+  {
+   "t": 1.497,
+   "type": "click",
+   "x": 1307.546875,
+   "y": 233.5,
+   "label": "plan"
+  },
+  {
+   "t": 1.582,
+   "type": "mark",
+   "label": "planning"
+  }
+ ]
+}

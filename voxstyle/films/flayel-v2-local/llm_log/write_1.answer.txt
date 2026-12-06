@@ -1,0 +1,62 @@
+{
+ "title": "Your AI Tools Forget. Flayel Remembers.",
+ "series": "FLAYEL",
+ "source": "flayel facts sheet",
+ "format": "1920x1080, 30 fps, ~80 s",
+ "style_seed": "editorial paper collage: halftone print cutouts on aged cream paper, washi tape, typewriter labels, one red accent",
+ "accent_color": "#E0442B",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+0%",
+ "beats": [
+ {
+  "id": 1,
+  "narration": "You have to explain your startup to an AI every single time you talk to it. Last week, you built the thing; this week, it's blank.",
+  "visual": "landing_hero with headline 'Your AI tools forget. Flayel remembers.', the bird cutout flying; label 'last week' vs 'this week' with a red X"
+ },
+ {
+  "id": 2,
+  "narration": "To understand why a product dies in a prompt box, you have to go back to the moment you hit the refresh button and watch the context vanish.",
+  "visual": "blank_ai with a giant refresh icon stamped over it; the page tears away leaving only white space"
+ },
+ {
+  "id": 3,
+  "narration": "A solo builder types the same vision into Claude, ChatGPT, and Cursor, but each one starts from zero. Progress doesn't compound. It resets.",
+  "visual": "three typewriter cards slide in with 'VISION', 'STACK', 'DECISIONS'; a red stamp 'RESET' hits each one as they crumble to ash"
+ },
+ {
+  "id": 4,
+  "narration": "Projects don't die with a bang. They die quietly between sessions, one forgotten context at a time.",
+  "visual": "a paper ship cutout (decided but not built yet) floats to the top; it shatters into dust; the dust falls in red"
+ },
+ {
+  "id": 5,
+  "narration": "The solution is a memory layer for people who build with AI. It organizes your project into six buckets: Vision, Architecture, Progress, Decisions, User Feedback, Monetization.",
+  "visual": "brain screen with six colored buckets; a typewriter label 'PROJECT BRAIN' slides across; the buckets open like drawers"
+ },
+ {
+  "id": 6,
+  "narration": "The bird, a Chrome extension, captures a paper ship of a paper idea and saves it in the right bucket. One click copies a context block formatted for Claude, ChatGPT, Cursor or Gemini.",
+  "visual": "injected screen with vision, last session, blocker, next action, Ship Score 74; the bird cutout hovers and drops a red ring around 'COPY CONTEXT'"
+ },
+ {
+  "id": 7,
+  "narration": "On ChatGPT, Claude, Gemini or Cursor, press Ctrl+Shift+S to inject your project context into the prompt box. The bird also captures a finished AI chat back into your brain with secrets redacted.",
+  "visual": "blank_ai transforms into injected; a red line connects the bird to the prompt box; the brain cutout fills with light"
+ },
+ {
+  "id": 8,
+  "narration": "The Ship Score is a momentum number calculated from what you actually did, not an AI guess. It only acts when you click.",
+  "visual": "tasks screen showing 'Strong momentum' in red; a hand clicks a red button; the bird flies across the screen leaving a trail of washi tape"
+ },
+ {
+  "id": 9,
+  "narration": "The Crown reads your memory and answers like a cofounder. But for now, the free plan lets you start building without a price tag.",
+  "visual": "crown screen showing a redacted AI response; the bird lands on a green checkmark; label 'FREE PLAN TO START' appears"
+ },
+ {
+  "id": 10,
+  "narration": "Your data stays in your account; export or delete it anytime. The bird is ready to fly. flayel.com",
+  "visual": "voice screen showing 'speak your project'; the bird takes flight; the URL flayel.com types itself out in red"
+ }
+ ]
+}

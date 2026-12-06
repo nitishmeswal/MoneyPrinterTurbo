@@ -1,0 +1,37 @@
+{
+ "id": "w01-wars-d3",
+ "idea": "wars",
+ "series": "Weapon Wars",
+ "engine": "wars",
+ "account": "wars",
+ "day": 3,
+ "title": "12 Left. Who's Next?",
+ "caption": "Every loser is wiped off the wheel ❌ 12 weapons left. Who's your pick to win it all? 👇",
+ "hashtags": "#dailysensory #weaponwars #pixelart #satisfying #whowins",
+ "a": "frost-spear",
+ "b": "viking-axe",
+ "alive": [
+  "viking-axe",
+  "war-mallet",
+  "katana",
+  "morning-star",
+  "trident",
+  "reaper-scythe",
+  "chainsaw",
+  "frost-spear",
+  "thunder-hammer",
+  "plasma-saber",
+  "alien-dagger",
+  "glitch-sword"
+ ],
+ "out": [
+  "railgun",
+  "flintlock"
+ ],
+ "seed0": 880393,
+ "result": {
+  "winner": "frost-spear",
+  "loser": "viking-axe",
+  "seed": 882469
+ }
+}

@@ -1,0 +1,4 @@
+run bench128f-1201-0052
+stage             n cached fail     total     avg  swap+GB RAMmin
+Bf_stage1         1      0    0      1.3m   77.4s    -0.01    2.7
+Bf_stage2         1      0    0      1.8m  105.6s     0.53    2.0

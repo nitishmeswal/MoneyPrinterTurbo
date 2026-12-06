@@ -1,0 +1,138 @@
+﻿## d03-ai-school
+b1 5.016s: Before an AI says hello it reads more text than you could read in a thousand lifetimes
+b2 11.664s: Step one pre-training It reads trillions of tokens of websites books and code Its only job guess the next token check the real one get a little less wrong
+b3 6.648s: Meta trained Llama 3 on over fifteen trillion tokens Every wrong guess nudged billions of tiny dials
+b4 7.944s: What you get is a genius weirdo Ask it a question and it might reply with more questions It knows stuff but it's not an assistant
+b5 8.568s: Step two fine-tuning Humans write examples of great answers and the model learns the format Question in helpful answer out
+b6 8.28s: Step three feedback People rank answers from best to worst and the model is pushed toward what humans prefer That's RLHF
+b7 3.888s: Pre-training gives it knowledge Fine-tuning gives it manners
+b8 3.168s: Day four what those billions of dials actually are
+## d04-billions-of-dials
+b1 5.856s: The AI I run on my PC is just one file Inside it nine point two billion numbers
+b2 4.488s: Those numbers are called parameters or weights Think of them as dials
+b3 6.336s: Your tokens go in get multiplied and added through layer after layer of dials and out comes the next-token guess
+b4 6.912s: Training is just tuning the dials Every wrong guess every dial gets nudged a tiny bit toward the right answer
+b5 7.992s: No single dial means Paris or grammar Knowledge is smeared across billions of them like a song spread across a whole orchestra
+b6 8.328s: More dials more room for patterns Nine billion runs on a gaming PC DeepSeek V3 has six hundred seventy-one billion
+b7 4.44s: So when you see a 7B model the B means billion Billion dials
+b8 2.328s: Day five why your AI forgets you
+## d05-goldfish-memory
+b1 3.864s: Your AI doesn't remember you Not even your last message
+b2 7.032s: Here's the secret Every time you hit send the app sends the entire conversation back to the model from the very top
+b3 6.144s: The model reads it all writes one reply and forgets everything No memory between messages
+b4 9.432s: How much it can read at once is the context window counted in tokens The model on my PC holds two hundred sixty-two thousand About two novels
+b5 6.696s: Go past the window and the oldest messages fall off the edge That's when it forgets what you said an hour ago
+b6 5.688s: Start a new chat Window empty Blank slate Your project your vibe gone
+b7 6.504s: And those memory features A trick the app saves notes about you and quietly pastes them into the window
+b8 2.184s: Day six we open the hood
+## d06-inside-an-llm
+b1 4.44s: Here's everything inside an LLM in sixty seconds Five parts
+b2 6.288s: One the tokenizer Your text is chopped into tokens and each becomes an ID number
+b3 9.936s: Two embeddings Each ID turns into a long list of numbers a location in meaning space In my model four thousand and ninety-six numbers per token
+b4 7.224s: Three attention Every token looks at the others for context Bank next to river is not bank next to money
+b5 8.904s: Four the feed-forward layers where a lot of the stored knowledge lives Attention plus feed-forward make one block and models stack dozens of blocks
+b6 6.096s: Five the output The last layer scores every token in the vocabulary and one gets picked
+b7 7.2s: That token is added to the text and the whole machine runs again Token by token That's literally how it writes
+b8 3.48s: Day seven attention the idea that started the AI boom
+## d07-attention
+b1 8.256s: In 2017 a Google paper called Attention Is All You Need introduced the Transformer The T in GPT Here's the idea
+b2 6.624s: Read this The animal didn't cross the street because it was too tired What's it The animal Easy
+b3 7.488s: Change one word Because it was too wide Now it is the street You switched instantly Older AI couldn't
+b4 5.664s: Attention lets every word look at every other word and decide which ones matter for its meaning
+b5 9.6s: Each word sends a query what am I looking for Every word holds a key here's what I've got When a query matches a key that word's value flows in
+b6 4.344s: So it asks tired points to animal and the meaning of animal flows into it
+b7 8.352s: Models run dozens of these attention heads at once on every layer All parallel math Which is exactly what GPUs are built for
+b8 3.6s: Day eight why the AI race is a race for GPUs
+## d08-why-gpus
+b1 4.104s: The most valuable chips in the AI race were built to draw video games
+b2 8.352s: A CPU is a few genius workers My PC's processor has six cores Each one is fast and does one task after another
+b3 9.384s: A GPU is an army My RTX 5070 has six thousand one hundred forty-four cores Each one is simple but they all work at the same time
+b4 6.168s: Games needed that to colour millions of pixels at once Turns out AI needs the exact same thing
+b5 11.232s: Because an LLM is mostly one operation multiplying giant grids of numbers Matrix multiplication Millions of tiny independent sums Perfect for an army
+b6 8.256s: On my PC an 8 billion model on the CPU wrote about six tokens a second A 9 billion model on the GPU About thirty
+b7 8.016s: That's why companies fight over GPUs why data centers are built around them and why Nvidia became one of the most valuable companies on Earth
+b8 3.96s: Day nine the real limit isn't speed It's memory
+## d09-will-it-fit
+b1 6.888s: Before you download any AI model do this ten-second math It saves you a seventeen gigabyte mistake
+b2 4.968s: Size in gigabytes equals parameters in billions times bytes per parameter
+b3 8.808s: Full precision sixteen bit is two bytes So a nine billion model needs about eighteen gigabytes My card has twelve Doesn't fit
+b4 9.048s: Eight bit is one byte about nine gigabytes Four bit is half a byte about five The real file I downloaded was five point four
+b5 7.848s: Then add room for the context the model's working memory With a forty thousand token window it loaded at six point six gigabytes
+b6 7.488s: It fits And it has to the whole model should sit in VRAM Spill into normal RAM and speed falls off a cliff
+b7 7.416s: Second rule every new token reads every weight once So smaller files aren't just smaller They're faster
+b8 3.648s: Day ten how to shrink a model to a third of its size
+## d10-quantization
+b1 6.624s: This AI is seventeen gigabytes This one is five Same model same brain What happened
+b2 3.432s: Quantization It's rounding done very carefully
+b3 9.048s: Each weight is stored as a sixteen bit number like three point one four one five nine Quantization keeps fewer bits like three point one four
+b4 9.912s: Eight bit nine gigabytes almost identical Six bit seven Four bit five point four Two bit three point seven
+b5 6.336s: The clever part weights are rounded in small groups each with its own scale so the important detail survives
+b6 7.368s: Push too far and it gets dumb Two bit is where models start to slur Four bit is the sweet spot most people run
+b7 8.112s: Those codes on Hugging Face like Q8 Q4 K M Q2 K That's the bit depth Now you can read them
+b8 3.456s: Day eleven let's run one on your own PC
+## d11-run-it-locally
+b1 5.832s: You can run an AI on your own computer tonight Free offline private Three steps
+b2 6.288s: Step one install Ollama from ollama dot com It's the app that loads and runs models
+b3 9.792s: Step two open a terminal and type ollama run qwen3 colon 8b It downloads about five gigabytes and opens a chat
+b4 4.944s: Step three talk to it No internet needed Nothing leaves your machine
+b5 8.592s: Want a model that isn't in the library Grab a GGUF file from Hugging Face write a two-line Modelfile and run ollama create
+b6 8.136s: Pro tip check the file's checksum against Hugging Face My download got mangled and the checksum is how I knew it was fixed
+b7 4.512s: Then run ollama ps. One hundred percent GPU means you're flying
+b8 3.648s: Day twelve why the same question gets different answers
+## d12-temperature
+b1 6.192s: Ask an AI the same question twice get two different answers It's not moody It's a dial
+b2 8.76s: The model scores every possible next token The sky is blue seventy percent Clear twenty Falling one percent
+b3 5.52s: Then it rolls weighted dice That's sampling and temperature decides how weighted the dice are
+b4 6.888s: Temperature zero always pick the top choice Predictable repeatable Great for code and facts
+b5 6.48s: Turn it up and the odds flatten Long shots get picked more often More creative more surprising
+b6 2.376s: Crank it too high and you get word soup
+b7 8.376s: There's a second knob called top P only roll among the likeliest tokens that add up to say ninety-five percent It cuts off the weird tail
+b8 7.224s: Coding Keep it low Brainstorming Turn it up Day thirteen why AI lies to your face
+## d13-hallucinations
+b1 5.448s: AI will invent a book a quote or a court case and say it with total confidence
+b2 7.656s: In 2023 lawyers in New York handed a judge a brief full of court cases that ChatGPT had made up They were fined
+b3 6.672s: Why It's a next-token guesser It's trained to produce text that sounds right not text that's been checked
+b4 8.568s: Ask about something it barely saw in training and it rarely says I don't know It writes the most plausible-looking answer A citation-shaped thing
+b5 5.928s: That's a hallucination Not a bug in the code A side effect of how the whole thing works
+b6 10.824s: Fix one give it the source Paste the document or use a tool that searches first and answers from what it found That's called RAG retrieval augmented generation
+b7 8.112s: Fix two ask for sources then actually click them Fix three for facts that matter never trust one answer
+b8 3.072s: Day fourteen what uncensored AI really means
+## d14-uncensored
+b1 6.816s: Some AI models online are labelled uncensored I downloaded one Here's what's actually going on inside
+b2 6.384s: Normal models are trained to refuse some requests That refusal is learned like everything else
+b3 10.608s: In 2024 researchers found something wild In many models refusing is controlled mostly by a single direction in the model's internal signals One arrow
+b4 6.888s: Abliteration finds that arrow then edits the weights so the model can't point that way anymore No retraining needed
+b5 5.88s: Tools like Heretic do it automatically The model I ran literally has heretic in its name
+b6 9.528s: But here's what people miss It removes the refusals not the limits It learns nothing new It isn't smarter and the edit can make it a little worse
+b7 6.792s: My test It was no better at real work I even asked it for a profane line It wasn't profane
+b8 7.248s: Uncensored means no guardrails So the guardrail is you Day fifteen local versus paid AI
+## d15-local-vs-paid
+b1 6.888s: I tried replacing a paid AI with a free one on my own PC It copied ninety-nine percent of its homework
+b2 7.392s: The job write the code for one explainer video About five hundred lines from a twenty-five thousand token brief
+b3 10.128s: The local nine billion model wrote for seven minutes The result was ninety-nine percent identical to the example I gave it A dragon story in a video about software
+b4 2.808s: Four attempts Zero frames rendered
+b5 9.456s: Small models are great at short jobs titles summaries keywords private notes Long complex work is where the big paid models earn their price
+b6 9.024s: Local wins on privacy offline use and no bill per message Paid wins on reasoning long context and following complicated instructions
+b7 8.208s: The hacker mindset isn't loyalty to one side It's routing the big brain in the cloud for hard thinking local models for the bulk and the private stuff
+b8 3.216s: Day sixteen models that think before they speak
+## d16-fast-brain-slow-brain
+b1 9.408s: A bat and a ball cost a dollar ten The bat costs a dollar more than the ball How much is the ball If you said ten cents your fast brain just fooled you
+b2 9.984s: It's five cents Daniel Kahneman made these two modes famous System 1 fast and instinctive System 2 slow and deliberate
+b3 6.72s: A classic LLM is pure System 1 One token after another No pause no checking
+b4 7.056s: Reasoning models change that Before answering they write thinking tokens try a path check it backtrack try again
+b5 10.68s: OpenAI's o1 and DeepSeek's R1 made this mainstream Trained with reinforcement learning on problems with checkable answers like math and code they learned that thinking longer gets more right
+b6 6.984s: The cost more tokens and more time A model can think for thousands of tokens before giving you one line
+b7 5.376s: Use thinking for math code and planning For a quick rewrite System 1 is plenty
+b8 3.744s: Day seventeen how a giant model teaches a tiny one
+## d17-distillation
+b1 6.864s: The model I ran is called DeepSeek V4 Pro Qwen 3.5 9B That name is a family tree
+b2 9.792s: Qwen 3.5 9B is the student a small model that fits on a gaming PC DeepSeek in front is the teacher from a lab known for giant models
+b3 9.48s: This is distillation The teacher answers a mountain of questions and the student is trained to copy those answers sometimes even the teacher's confidence on every token
+b4 7.488s: It's how small models got good so fast DeepSeek itself released distilled students like R1 Distill Qwen 7B
+b5 6.384s: But students copy style faster than skill They learn to sound like the teacher long before they think like it
+b6 8.328s: Which explains my test The nine billion student copied my example almost word for word Exactly like a kid copying homework
+b7 6.48s: Distillation is how frontier power trickles down to your laptop Just don't confuse the accent with the brain
+b8 3.456s: Day eighteen how a giant model runs like a small one
+## d18-mixture-of-experts
+## d19-agents
+## d20-world-models

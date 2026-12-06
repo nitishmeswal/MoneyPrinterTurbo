@@ -1,0 +1,20 @@
+{
+ "id": "p04-room-d4",
+ "idea": "room",
+ "series": "Crusher Room",
+ "format": "crusher-room",
+ "engine": "mech",
+ "account": "mech",
+ "day": 4,
+ "title": "Find The Exit In Time?",
+ "caption": "The walls close in every second 😬 One way out. Will it escape? YES or NO 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 740388
+}

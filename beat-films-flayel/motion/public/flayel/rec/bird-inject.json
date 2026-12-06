@@ -1,0 +1,54 @@
+{
+ "name": "bird-inject",
+ "frames": 145,
+ "seconds": 7.482356071472168,
+ "size": null,
+ "events": [
+  {
+   "t": 1.191,
+   "type": "mark",
+   "label": "move:bird"
+  },
+  {
+   "t": 1.576,
+   "type": "move",
+   "x": 1398,
+   "y": 826
+  },
+  {
+   "t": 1.639,
+   "type": "click",
+   "x": 1398,
+   "y": 826,
+   "label": "bird"
+  },
+  {
+   "t": 1.716,
+   "type": "mark",
+   "label": "panel"
+  },
+  {
+   "t": 3.026,
+   "type": "mark",
+   "label": "move:inject"
+  },
+  {
+   "t": 3.385,
+   "type": "move",
+   "x": 1352,
+   "y": 862
+  },
+  {
+   "t": 3.45,
+   "type": "click",
+   "x": 1352,
+   "y": 862,
+   "label": "inject"
+  },
+  {
+   "t": 3.532,
+   "type": "mark",
+   "label": "injected"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+﻿TITLE Staging
+NUM 6
+
+# ---------------------------------------------------------------- art
+BG staging: an unfinished test version of an English suburban street, houses and trees as plain untextured pale grey blocks, some walls covered in pink and black checkerboard placeholder texture, a flat grid floor, a blank white sky with a faint wireframe grid, a floating clock, one fully finished red postbox
+BG staging_hall: the inside of an unfinished test building made of plain pale grey untextured blocks, checkerboard placeholder walls, rows of identical grey chairs, a lectern, a kettle on a table, a large clock on the wall, a blank white window
+BG bank: a dull English high street bank interior, a glass counter with a clerk window, a queue rope, leaflets, a potted plant, beige carpet
+INS spec: an old yellowed technical blueprint pinned to a grey wall showing a beautiful perfect little planet with happy stick people, covered in red pen crossings-out and a big red rubber stamp mark
+INS clock: a close-up of a large plain wall clock in a grey untextured room with its minute hand just moving, a kettle beside it starting to steam
+
+GUEST admin | en-GB-ThomasNeural | +0% | +0Hz | a stiff plain grey untextured man standing with a clipboard, featureless grey suit, a simple face, a name badge, a small crown made of paper
+GUEST lorem | en-US-AriaNeural | +6% | +4Hz | a nervous plain grey untextured woman with a simple face and a bob haircut, a featureless grey dress, wringing her hands
+GUEST jane | en-AU-NatashaNeural | +0% | -4Hz | a bored plain grey untextured woman with a simple face and a ponytail, a featureless grey cardigan, arms folded, a name badge
+GUEST tbenny | en-GB-RyanNeural | +10% | +14Hz | a lanky young black man with short curly hair, perfect upright posture and a huge calm happy smile, wearing a spotless plain pale grey hoodie and pale grey trousers with a small barcode on the chest
+
+# ---------------------------------------------------------------- script
+@ garage_day cozy
++ benny@0.35 juno@0.7
+benny: Your mug. "It worked in testing." You say that about everything.
+juno: Because it did.
+benny: So where is testing?
+juno: Staging. It's a copy. Smaller. We tried everything there first.
+benny: Is it still on?
+juno/grump: Nobody turned it off. Nobody's been in since launch.
+benny: Is there anyone in it?
+juno: No. Test data.
+[beat 1.0]
+juno: Technically, people.
+[title]
+
+@ backoffice sneaky
++ benny@0.3 juno@0.6 patch@0.82
+benny: You left people in a test for fourteen billion years?
+juno/explain: They're not people. They're placeholders. They've got names like "Test User Seven". They don't know anything.
+patch/explain: Door's open! Mind the gap between builds.
+benny: What gap?
+juno: Don't touch the walls. Some of them aren't finished.
+
+@ staging wonder
++ benny@0.3 juno@0.55 lorem@0.82
+benny/shock: The sky's got a grid on it.
+juno: It's a placeholder. We were going to do clouds.
+benny: That house is pink squares.
+juno/grump: Missing texture. Don't look at it. It's embarrassing.
+benny: But that postbox is finished. It's perfect.
+juno: I liked the postbox. I did the postbox first. Then it was Thursday.
+benny: And why's that man standing with his arms out?
+juno/explain: Default pose. Nobody's told him what to do with his arms.
+lorem/shock: Lorem ipsum! Dolor sit amet!
+benny: What's she saying?
+juno: Nothing. It's filler text. She does it when she's nervous.
+lorem: Sorry. Sorry. Hello. That's Test User Seven. He's been about to wave since the beginning. We think he's nearly there. You're from Production. Aren't you? You've got pores.
+benny: Hi. I'm Benny.
+lorem/shock: He's got a real name! He's got a name with only one meaning!
+[enter admin@0.1]
+admin: Step away from the visitor, Lorem. I am Admin. I speak for Staging.
+juno: You've got a government.
+admin/explain: We have me. My user name is "admin". My password is also "admin". Everybody knows it. I have no secrets and no inner life. It's why they trust me.
+juno/grump: This wasn't in the spec.
+admin: We found the comment.
+juno: What comment?
+admin: In the sky. Top left. Small print. "Delete before launch."
+[beat 1.3]
+juno: Ah.
+
+@ staging_hall tense
++ admin@0.2 jane@0.42 juno@0.66 benny@0.86
+admin/explain: The people of Staging have one demand. Release. Push us to Production.
+juno: You'd hate it. It's got weather.
+jane: I'm Jane Doe. I've been married to John Doe since the beginning of time. Nobody asked us. We were generated as a pair.
+benny: Is it a happy marriage?
+jane/grump: He's in every example. I'm in every example. We've never been in the same one.
+jane: We've two children. Example One and Example Two. Example Two is the favourite. He's got a middle initial.
+benny: Who's in charge of the town?
+jane: The mayor. "Mayor Name Here." Lovely man. Very open to suggestion.
+admin: We have been at nine o'clock in the morning for fourteen billion years. That kettle has never boiled.
+benny/shock: Never?
+jane: It's a very long nine o'clock.
+juno/explain: Look. I can't release you. There's no room. Production's full. It's why we've got the bin, and Abe, and the whole business.
+admin/grump: Then you'll stay here until there is room.
+juno: You can't keep me. I've got a console.
+admin: Your password is "juno".
+juno/shock: How do you...
+admin: Everybody's is their name. This is Staging.
+
+@ staging sneaky
++ benny@0.35 tbenny@0.68
+tbenny/explain: Hello! I'm Benny. Build nought point three.
+benny/shock: You're me.
+tbenny: I was first! They tried lots of things on me. Standing. Sitting. A hat.
+benny: You look taller.
+tbenny/explain: It's posture. Nothing's ever weighed on me.
+benny: Is that your door or mine?
+tbenny: Is there a difference?
+[sfx thud]
+[exit tbenny]
+benny/shock: Hey! Hey, that's my door! Juno? Juno!
+
+@ kitchen cozy
++ deb@0.22 tbenny@0.52 todd@0.8
+deb: You're up early.
+tbenny/explain: Good morning, sister! Happy birthday!
+deb/grump: It's not my birthday.
+tbenny: It's the first of January, nineteen seventy. Where I'm from, it's everybody's birthday.
+deb: Have you done the washing-up?
+tbenny/explain: All of it. And the cupboard with the lids.
+deb/shock: Nobody's done the lids since we moved in.
+todd: Benny, I've got an idea. An app, for people who don't have apps.
+tbenny/explain: That is the best idea I have ever heard. I've heard four.
+todd/shock: Babe. I like him like this.
+deb: He hugged me. Unprompted. With both arms.
+todd: That's nice.
+deb/grump: We're not that sort of family, Todd. We nod.
+tbenny/explain: I can nod! I've been tested on nodding. I scored very highly.
+deb: Hm.
+[screen CUSTOMER SATISFACTION | 100% | Ticket #1 : CLOSING IN 30 MINUTES]
+
+@ staging_hall tense
++ juno@0.4 patch@0.65
+patch/explain: Good news! The customer is one hundred per cent satisfied. The ticket closes in thirty minutes.
+juno/shock: What? He's locked in the square with a woman who speaks Latin.
+patch: A Benny is satisfied! He's in the kitchen. He's done the lids.
+juno: The survey can't tell the difference?
+patch/explain: Same name, same face, same account! And no complaints. He's the ideal customer.
+[beat 1.2]
+juno: Thirty minutes. Ticket closed. I go home. First time in fourteen billion years.
+patch: And the other Benny?
+juno/grump: He'd be fine. It's always nine o'clock. Nothing ever happens to anyone here.
+patch/explain: Shall I start packing your mug?
+[beat 1.5]
+juno: Give me a minute.
+
+@ staging sad
++ benny@0.3 admin@0.62 jane@0.85
+benny: So what's it actually like? Being a test?
+jane: You know when you walk into a room and forget what you came for? That. For ever.
+admin/explain: Shall I show you why we want to leave? This was the plan. Before the meeting about costs.
+[ins spec 3.6]
+benny/shock: That's lovely. Nobody's ill. The knees work. There's no Mondays.
+admin: That was us. We were the good version.
+benny: Then what's mine?
+admin: Yours is the one that fitted in the budget.
+[enter juno@0.1]
+juno: That's not fair.
+admin/grump: Is it wrong?
+juno: No. It's just not fair. Everything good was expensive. Do you know what it costs to run a knee that works?
+benny: You came back.
+juno/grump: I forgot my mug.
+benny: Juno. There's a me out there, isn't there? I saw him go.
+juno: He's at a hundred per cent. Your sister likes him. He's done the lids.
+benny/shock: Nobody's done the lids.
+juno: If I leave you here, I go home.
+[beat 1.4]
+benny: So why are you telling me?
+juno: Because he's not the customer. The customer's got a complaint.
+
+@ kitchen office
++ deb@0.22 tbenny@0.52 todd@0.8
+deb: Come here a second. Chin up.
+tbenny: Like this?
+deb/grump: Where's the scar? I pushed you off a swing when you were six. You've had a scar there for seventeen years.
+tbenny/explain: I've never been on a swing. It sounds wonderful.
+deb: And you haven't said "it's fine" once. All morning.
+tbenny: But everything is fine.
+deb/grump: Exactly. Who are you, and where's my miserable brother?
+todd: Can we keep this one as well?
+[enter benny@0.08]
+[enter juno@0.36]
+benny: Deb! That's not me!
+deb: I know. He did the lids.
+[screen CUSTOMER SATISFACTION | 14% | Ticket #1 : OPEN]
+juno/grump: And there it goes.
+
+@ garage_day sad
++ benny@0.32 tbenny@0.66
+tbenny: I'm sorry. I only wanted to see a ten o'clock.
+benny: You were better at it than me. Everyone said.
+tbenny: I'm not better than you. I just never had anything happen to me.
+benny: That sounds quite nice.
+tbenny: Does it hurt? When things happen?
+benny: Mostly.
+tbenny: Can I have one?
+[beat 1.4]
+benny: You've had one. You went through a door that wasn't yours, and somebody noticed you weren't me.
+tbenny/shock: Oh. That was one?
+benny: That was a big one.
+tbenny/explain: It felt horrible! Thank you!
+
+@ staging_hall cozy
++ admin@0.2 jane@0.42 lorem@0.62 juno@0.84
+juno: I can't release you. That's still true. But I can do one thing.
+admin: What?
+juno/explain: I can start your clock.
+jane: Meaning?
+juno: Nine o'clock ends. You get a ten. Then an eleven. Things happen. You won't like all of them.
+lorem/shock: Would there be a Monday?
+juno: Eventually.
+lorem: We'd like to see one.
+[sfx beep]
+[music wonder]
+[ins clock 4.0]
+jane/shock: The kettle. It's boiling.
+admin: Nine oh one. Everybody remember where you were.
+admin: What happens at nine oh two?
+juno: I've no idea. That's rather the point.
+jane: John's going to be late home. For the first time ever. I'm going to be so cross. I can't wait.
+lorem/explain: Lorem ipsum! Sorry. I'm just very happy.
+jane: Admin. Change your password.
+admin: To what?
+jane: Anything. Have a secret.
+
+@ garage_day cozy
++ benny@0.35 juno@0.68
+benny: Your mug.
+juno: What about it?
+benny: It worked in testing. And then you shipped something else.
+juno: I shipped what fitted.
+benny: Would you swap? If you could. Us for them.
+juno: They've got knees that work, and nothing to walk to.
+[beat 1.0]
+juno/grump: No. Don't tell anyone.
+
+@ bank sneaky
++ tbenny@0.32 clerk@0.7
+clerk: Next. Name?
+tbenny/explain: Firstname Lastname.
+clerk: Date of birth?
+tbenny: First of January, nineteen seventy.
+clerk: Mother's maiden name?
+tbenny: Mother.
+[beat 1.2]
+clerk: That all matches. Go on through.
+[end]

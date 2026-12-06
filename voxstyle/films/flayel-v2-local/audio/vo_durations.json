@@ -1,0 +1,55 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "voxstyle\\films\\flayel-v2-local\\audio\\vo\\beat_01.mp3",
+   "duration": 8.616
+  },
+  {
+   "id": 2,
+   "file": "voxstyle\\films\\flayel-v2-local\\audio\\vo\\beat_02.mp3",
+   "duration": 7.704
+  },
+  {
+   "id": 3,
+   "file": "voxstyle\\films\\flayel-v2-local\\audio\\vo\\beat_03.mp3",
+   "duration": 10.44
+  },
+  {
+   "id": 4,
+   "file": "voxstyle\\films\\flayel-v2-local\\audio\\vo\\beat_04.mp3",
+   "duration": 6.864
+  },
+  {
+   "id": 5,
+   "file": "voxstyle\\films\\flayel-v2-local\\audio\\vo\\beat_05.mp3",
+   "duration": 12.624
+  },
+  {
+   "id": 6,
+   "file": "voxstyle\\films\\flayel-v2-local\\audio\\vo\\beat_06.mp3",
+   "duration": 13.296
+  },
+  {
+   "id": 7,
+   "file": "voxstyle\\films\\flayel-v2-local\\audio\\vo\\beat_07.mp3",
+   "duration": 15.384
+  },
+  {
+   "id": 8,
+   "file": "voxstyle\\films\\flayel-v2-local\\audio\\vo\\beat_08.mp3",
+   "duration": 7.032
+  },
+  {
+   "id": 9,
+   "file": "voxstyle\\films\\flayel-v2-local\\audio\\vo\\beat_09.mp3",
+   "duration": 7.776
+  },
+  {
+   "id": 10,
+   "file": "voxstyle\\films\\flayel-v2-local\\audio\\vo\\beat_10.mp3",
+   "duration": 7.056
+  }
+ ],
+ "total": 96.79
+}

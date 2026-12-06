@@ -1,0 +1,1523 @@
+{
+ "birdInsight": {
+  "summary": "Stripe retries failed payments at the moments a card is most likely to succeed, instead of on a fixed clock.",
+  "relevance": "Beam chases invoices on a fixed day 1, 4, 9 schedule. Your own data says late payers answer best on day 4: the same idea, for people instead of cards.",
+  "ideas": [
+   "Time each nudge from when this client paid last time, not from the due date.",
+   "Stop the chase the moment Stripe marks the invoice paid (you already do: say it on the landing page).",
+   "Fold “smart timing” into Decisions as the reason for the 3-step schedule."
+  ],
+  "ai": true
+ },
+ "me": {
+  "id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+  "full_name": "Aarav Mehta",
+  "email": "aarav@beam.app",
+  "tier": "max",
+  "is_admin": false,
+  "onboarded": true,
+  "working_hours_week": 30,
+  "city": "Bengaluru",
+  "cold_start_threshold_days": 7,
+  "context_format_overrides": null,
+  "return_date": null,
+  "last_active_at": "2026-11-13T20:35:42.395Z",
+  "tour_preferences": {
+   "tour:workspace-v3:done": true,
+   "tour:dashboard:done": true
+  },
+  "notification_prefs": {},
+  "context_format": "claude",
+  "subscription_status": "active",
+  "created_at": "2026-09-14T22:35:42.395Z",
+  "away_days": null,
+  "entitlements": {
+   "tier": "max",
+   "is_admin": false,
+   "competition_mode": true,
+   "features": {
+    "pipeline_health": true,
+    "todo_optimize": true,
+    "cold_start": true,
+    "stage_detect": true,
+    "gap_analyze": true,
+    "investor_readiness": true,
+    "social_post": true,
+    "progress_analyzer": true,
+    "competitor_check": true,
+    "affiliate_recs": true,
+    "weekly_digest": true,
+    "consultant": true,
+    "file_upload": true,
+    "share_milestone": true,
+    "prompt_compiler": true,
+    "copilot": true,
+    "crown": true
+   },
+   "limits": {
+    "projects": 50,
+    "storage_mb": 1024,
+    "context_copies_month": 10000,
+    "buckets": 6,
+    "personalities": [
+     "indie",
+     "tinkerer",
+     "bootstrapper",
+     "venture",
+     "craftsperson",
+     "operator"
+    ]
+   },
+   "usage": {
+    "window_5h": {
+     "used": 14,
+     "limit": 120,
+     "resets_at": "2026-11-14T01:06:12.395Z"
+    },
+    "week": {
+     "used": 210,
+     "limit": 1200,
+     "resets_at": "2026-11-17T22:35:42.395Z"
+    },
+    "costs": {
+     "memory": 1,
+     "capture": 0.5,
+     "ai_light": 2,
+     "ai_heavy": 6,
+     "crown": 8
+    },
+    "credits": 0,
+    "bird_multiplier": 2
+   }
+  }
+ },
+ "dashboard": {
+  "projects": [
+   {
+    "id": "0b3e6f10-1111-4111-8111-0000000000b1",
+    "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+    "name": "Beam",
+    "description": "Invoices that chase themselves.",
+    "status": "active",
+    "visibility": "private",
+    "stage": "beta",
+    "category": "SaaS",
+    "stack_tags": [
+     "Next.js",
+     "Supabase",
+     "Stripe",
+     "Claude"
+    ],
+    "ship_score": 74,
+    "rating": 5,
+    "revenue_mrr": 18400,
+    "user_count": 23,
+    "target_milestone": "100 paying agencies",
+    "target_date": "2027-01-12",
+    "is_draft": false,
+    "context_copies_count": 47,
+    "competitors": [
+     {
+      "name": "Chaser"
+     },
+     {
+      "name": "Upflow"
+     }
+    ],
+    "buckets": [
+     "vision",
+     "architecture",
+     "progress",
+     "decisions",
+     "user_feedback",
+     "monetization"
+    ],
+    "personality": "indie",
+    "created_at": "2026-09-22T22:35:42.395Z",
+    "updated_at": "2026-11-13T20:35:42.395Z",
+    "highlights": [
+     {
+      "label": "Next",
+      "text": "Auto-schedule the 3-step chase"
+     },
+     {
+      "label": "MRR",
+      "text": "₹18,400"
+     }
+    ],
+    "memory_filled": [
+     "vision",
+     "architecture",
+     "progress",
+     "decisions",
+     "user_feedback",
+     "monetization"
+    ],
+    "tagline": "Invoices that chase themselves.",
+    "open_todos": 5,
+    "last_session_at": "2026-11-13T20:35:42.395Z",
+    "last_session_summary": "Built tone matching: Claude reads 3 sent emails and writes reminders in the same voice.",
+    "last_next_action": "Auto-schedule the 3-step chase (day 1, 4, 9)",
+    "days_since_last_session": 0
+   },
+   {
+    "id": "0b3e6f10-2222-4222-8222-0000000000b2",
+    "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+    "name": "Northstar",
+    "description": "A founder OS for weekly reviews.",
+    "status": "active",
+    "visibility": "private",
+    "stage": "building",
+    "category": "Dev tool",
+    "stack_tags": [
+     "SvelteKit",
+     "Postgres",
+     "OpenAI"
+    ],
+    "ship_score": 64,
+    "rating": 4,
+    "revenue_mrr": 0,
+    "user_count": 140,
+    "target_milestone": "Public beta",
+    "target_date": "2027-01-12",
+    "is_draft": false,
+    "context_copies_count": 47,
+    "competitors": [
+     {
+      "name": "Chaser"
+     },
+     {
+      "name": "Upflow"
+     }
+    ],
+    "buckets": [
+     "vision",
+     "architecture",
+     "progress",
+     "decisions"
+    ],
+    "personality": "tinkerer",
+    "created_at": "2026-10-14T22:35:42.395Z",
+    "updated_at": "2026-11-12T16:35:42.395Z",
+    "highlights": [],
+    "memory_filled": [
+     "vision",
+     "architecture",
+     "progress"
+    ],
+    "tagline": "A founder OS for weekly reviews.",
+    "open_todos": 3,
+    "last_session_at": "2026-11-12T16:35:42.395Z",
+    "last_session_summary": "Weekly review template with three prompts.",
+    "last_next_action": "Invite 20 testers",
+    "days_since_last_session": 1
+   },
+   {
+    "id": "0b3e6f10-3333-4333-8333-0000000000b3",
+    "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+    "name": "Indie Tribe Hub",
+    "description": "A home for indie makers in India.",
+    "status": "active",
+    "visibility": "private",
+    "stage": "idea",
+    "category": "Consumer",
+    "stack_tags": [
+     "Next.js",
+     "Firebase"
+    ],
+    "ship_score": 42,
+    "rating": 3,
+    "revenue_mrr": 0,
+    "user_count": 0,
+    "target_milestone": "50 waitlist signups",
+    "target_date": "2027-01-12",
+    "is_draft": false,
+    "context_copies_count": 47,
+    "competitors": [
+     {
+      "name": "Chaser"
+     },
+     {
+      "name": "Upflow"
+     }
+    ],
+    "buckets": [
+     "vision",
+     "progress"
+    ],
+    "personality": "tinkerer",
+    "created_at": "2026-10-24T22:35:42.395Z",
+    "updated_at": "2026-11-04T22:35:42.395Z",
+    "highlights": [],
+    "memory_filled": [
+     "vision"
+    ],
+    "tagline": "A home for indie makers in India.",
+    "open_todos": 2,
+    "last_session_at": "2026-11-04T22:35:42.395Z",
+    "last_session_summary": "Landing page copy, v1.",
+    "last_next_action": "Post the waitlist on X",
+    "days_since_last_session": 9
+   }
+  ],
+  "todos_open": 7,
+  "todos_top": [
+   {
+    "id": "t1",
+    "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+    "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+    "title": "Ship the 3-step auto-schedule",
+    "description": null,
+    "priority": "high",
+    "status": "in_progress",
+    "due_date": null,
+    "estimated_hours": 2,
+    "ai_optimized": true,
+    "week_plan_day": null,
+    "position": 0,
+    "created_at": "2026-11-12T16:35:42.395Z",
+    "completed_at": null
+   },
+   {
+    "id": "t2",
+    "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+    "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+    "title": "Skip weekends: reminders only on business days",
+    "description": null,
+    "priority": "urgent",
+    "status": "todo",
+    "due_date": null,
+    "estimated_hours": 2,
+    "ai_optimized": true,
+    "week_plan_day": null,
+    "position": 0,
+    "created_at": "2026-11-13T02:35:42.395Z",
+    "completed_at": null
+   },
+   {
+    "id": "t3",
+    "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+    "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+    "title": "Add an agency plan to the pricing page",
+    "description": null,
+    "priority": "medium",
+    "status": "todo",
+    "due_date": null,
+    "estimated_hours": 2,
+    "ai_optimized": true,
+    "week_plan_day": null,
+    "position": 0,
+    "created_at": "2026-11-11T20:35:42.395Z",
+    "completed_at": null
+   },
+   {
+    "id": "t4",
+    "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+    "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+    "title": "Interview 3 agencies about the sender name",
+    "description": null,
+    "priority": "medium",
+    "status": "todo",
+    "due_date": null,
+    "estimated_hours": 2,
+    "ai_optimized": true,
+    "week_plan_day": null,
+    "position": 0,
+    "created_at": "2026-11-11T18:35:42.395Z",
+    "completed_at": null
+   },
+   {
+    "id": "t5",
+    "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+    "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+    "title": "Slack alert when an invoice is paid",
+    "description": null,
+    "priority": "low",
+    "status": "todo",
+    "due_date": null,
+    "estimated_hours": 2,
+    "ai_optimized": true,
+    "week_plan_day": null,
+    "position": 0,
+    "created_at": "2026-11-11T10:35:42.395Z",
+    "completed_at": null
+   }
+  ],
+  "notifications_unread": 2,
+  "cold_start": [
+   {
+    "id": "0b3e6f10-3333-4333-8333-0000000000b3",
+    "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+    "name": "Indie Tribe Hub",
+    "description": "A home for indie makers in India.",
+    "status": "active",
+    "visibility": "private",
+    "stage": "idea",
+    "category": "Consumer",
+    "stack_tags": [
+     "Next.js",
+     "Firebase"
+    ],
+    "ship_score": 42,
+    "rating": 3,
+    "revenue_mrr": 0,
+    "user_count": 0,
+    "target_milestone": "50 waitlist signups",
+    "target_date": "2027-01-12",
+    "is_draft": false,
+    "context_copies_count": 47,
+    "competitors": [
+     {
+      "name": "Chaser"
+     },
+     {
+      "name": "Upflow"
+     }
+    ],
+    "buckets": [
+     "vision",
+     "progress"
+    ],
+    "personality": "tinkerer",
+    "created_at": "2026-10-24T22:35:42.395Z",
+    "updated_at": "2026-11-04T22:35:42.395Z",
+    "highlights": [],
+    "memory_filled": [
+     "vision"
+    ],
+    "tagline": "A home for indie makers in India.",
+    "open_todos": 2,
+    "last_session_at": "2026-11-04T22:35:42.395Z",
+    "last_session_summary": "Landing page copy, v1.",
+    "last_next_action": "Post the waitlist on X",
+    "days_since_last_session": 9
+   }
+  ]
+ },
+ "projects": [
+  {
+   "id": "0b3e6f10-1111-4111-8111-0000000000b1",
+   "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+   "name": "Beam",
+   "description": "Invoices that chase themselves.",
+   "status": "active",
+   "visibility": "private",
+   "stage": "beta",
+   "category": "SaaS",
+   "stack_tags": [
+    "Next.js",
+    "Supabase",
+    "Stripe",
+    "Claude"
+   ],
+   "ship_score": 74,
+   "rating": 5,
+   "revenue_mrr": 18400,
+   "user_count": 23,
+   "target_milestone": "100 paying agencies",
+   "target_date": "2027-01-12",
+   "is_draft": false,
+   "context_copies_count": 47,
+   "competitors": [
+    {
+     "name": "Chaser"
+    },
+    {
+     "name": "Upflow"
+    }
+   ],
+   "buckets": [
+    "vision",
+    "architecture",
+    "progress",
+    "decisions",
+    "user_feedback",
+    "monetization"
+   ],
+   "personality": "indie",
+   "created_at": "2026-09-22T22:35:42.395Z",
+   "updated_at": "2026-11-13T20:35:42.395Z"
+  },
+  {
+   "id": "0b3e6f10-2222-4222-8222-0000000000b2",
+   "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+   "name": "Northstar",
+   "description": "A founder OS for weekly reviews.",
+   "status": "active",
+   "visibility": "private",
+   "stage": "building",
+   "category": "Dev tool",
+   "stack_tags": [
+    "SvelteKit",
+    "Postgres",
+    "OpenAI"
+   ],
+   "ship_score": 64,
+   "rating": 4,
+   "revenue_mrr": 0,
+   "user_count": 140,
+   "target_milestone": "Public beta",
+   "target_date": "2027-01-12",
+   "is_draft": false,
+   "context_copies_count": 47,
+   "competitors": [
+    {
+     "name": "Chaser"
+    },
+    {
+     "name": "Upflow"
+    }
+   ],
+   "buckets": [
+    "vision",
+    "architecture",
+    "progress",
+    "decisions"
+   ],
+   "personality": "tinkerer",
+   "created_at": "2026-10-14T22:35:42.395Z",
+   "updated_at": "2026-11-12T16:35:42.395Z"
+  },
+  {
+   "id": "0b3e6f10-3333-4333-8333-0000000000b3",
+   "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+   "name": "Indie Tribe Hub",
+   "description": "A home for indie makers in India.",
+   "status": "active",
+   "visibility": "private",
+   "stage": "idea",
+   "category": "Consumer",
+   "stack_tags": [
+    "Next.js",
+    "Firebase"
+   ],
+   "ship_score": 42,
+   "rating": 3,
+   "revenue_mrr": 0,
+   "user_count": 0,
+   "target_milestone": "50 waitlist signups",
+   "target_date": "2027-01-12",
+   "is_draft": false,
+   "context_copies_count": 47,
+   "competitors": [
+    {
+     "name": "Chaser"
+    },
+    {
+     "name": "Upflow"
+    }
+   ],
+   "buckets": [
+    "vision",
+    "progress"
+   ],
+   "personality": "tinkerer",
+   "created_at": "2026-10-24T22:35:42.395Z",
+   "updated_at": "2026-11-04T22:35:42.395Z"
+  }
+ ],
+ "workspaces": {
+  "0b3e6f10-1111-4111-8111-0000000000b1": {
+   "project": {
+    "id": "0b3e6f10-1111-4111-8111-0000000000b1",
+    "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+    "name": "Beam",
+    "description": "Invoices that chase themselves.",
+    "status": "active",
+    "visibility": "private",
+    "stage": "beta",
+    "category": "SaaS",
+    "stack_tags": [
+     "Next.js",
+     "Supabase",
+     "Stripe",
+     "Claude"
+    ],
+    "ship_score": 74,
+    "rating": 5,
+    "revenue_mrr": 18400,
+    "user_count": 23,
+    "target_milestone": "100 paying agencies",
+    "target_date": "2027-01-12",
+    "is_draft": false,
+    "context_copies_count": 47,
+    "competitors": [
+     {
+      "name": "Chaser"
+     },
+     {
+      "name": "Upflow"
+     }
+    ],
+    "buckets": [
+     "vision",
+     "architecture",
+     "progress",
+     "decisions",
+     "user_feedback",
+     "monetization"
+    ],
+    "personality": "indie",
+    "created_at": "2026-09-22T22:35:42.395Z",
+    "updated_at": "2026-11-13T20:35:42.395Z"
+   },
+   "memories": {
+    "vision": "One-liner: Invoices that chase themselves.\nFor: Freelancers and 2–10 person agencies who hate chasing late payments.\nProblem: 1 in 3 invoices is paid late, and asking again feels awkward.\nInsight: People pay faster when the reminder sounds like a person, not a system.\nNot doing: Accounting, payroll or tax filing.",
+    "architecture": "Stack: Next.js 14, Supabase, Stripe, Resend, Claude\nData & auth: Supabase Postgres with RLS, magic-link sign-in\nAI rules: Claude writes reminders in the sender’s tone. Never threatens, never invents amounts.\nHosting: Vercel + Supabase (Mumbai)\nKey services: Stripe Payment Links, Resend, Inngest schedules",
+    "progress": "Works today: Stripe invoice import, reminder drafts, payment links in every email\nIn progress: Tone matching from 3 sent emails\nNext: Auto-schedule the 3-step chase (day 1, 4, 9)\nBroken or mocked: WhatsApp reminders are mocked",
+    "decisions": "Decided: Email first. WhatsApp after 100 paying users.\nBecause: 80% of beta clients pay from the email link.\nRuled out: Building our own payment rails\nOpen loops: Price per seat or per invoice?",
+    "user_feedback": "Quotes: “Got paid in 2 days and I never wrote the email.” — Riya, designer\nComplaints: A reminder went out on a Sunday\nDelights: The tone sounds like me\nRequests: Slack alert when an invoice is paid",
+    "monetization": "Pricing: ₹799/month solo · ₹2,499 agency\nRevenue now: ₹18,400 MRR · 23 paying\nTarget: ₹1L MRR by March\nCosts: ₹6,200/month (Supabase, Vercel, Claude)\nChannel: Indie Hackers and freelancer communities on X"
+   },
+   "memory_rows": [
+    {
+     "id": "mem-vision",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "memory_type": "vision",
+     "content": "One-liner: Invoices that chase themselves.\nFor: Freelancers and 2–10 person agencies who hate chasing late payments.\nProblem: 1 in 3 invoices is paid late, and asking again feels awkward.\nInsight: People pay faster when the reminder sounds like a person, not a system.\nNot doing: Accounting, payroll or tax filing.",
+     "version": 3,
+     "updated_at": "2026-11-12T16:35:42.395Z"
+    },
+    {
+     "id": "mem-architecture",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "memory_type": "architecture",
+     "content": "Stack: Next.js 14, Supabase, Stripe, Resend, Claude\nData & auth: Supabase Postgres with RLS, magic-link sign-in\nAI rules: Claude writes reminders in the sender’s tone. Never threatens, never invents amounts.\nHosting: Vercel + Supabase (Mumbai)\nKey services: Stripe Payment Links, Resend, Inngest schedules",
+     "version": 4,
+     "updated_at": "2026-11-11T20:35:42.395Z"
+    },
+    {
+     "id": "mem-progress",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "memory_type": "progress",
+     "content": "Works today: Stripe invoice import, reminder drafts, payment links in every email\nIn progress: Tone matching from 3 sent emails\nNext: Auto-schedule the 3-step chase (day 1, 4, 9)\nBroken or mocked: WhatsApp reminders are mocked",
+     "version": 5,
+     "updated_at": "2026-11-13T20:35:42.395Z"
+    },
+    {
+     "id": "mem-decisions",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "memory_type": "decisions",
+     "content": "Decided: Email first. WhatsApp after 100 paying users.\nBecause: 80% of beta clients pay from the email link.\nRuled out: Building our own payment rails\nOpen loops: Price per seat or per invoice?",
+     "version": 6,
+     "updated_at": "2026-11-12T20:35:42.395Z"
+    },
+    {
+     "id": "mem-user_feedback",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "memory_type": "user_feedback",
+     "content": "Quotes: “Got paid in 2 days and I never wrote the email.” — Riya, designer\nComplaints: A reminder went out on a Sunday\nDelights: The tone sounds like me\nRequests: Slack alert when an invoice is paid",
+     "version": 7,
+     "updated_at": "2026-11-13T02:35:42.395Z"
+    },
+    {
+     "id": "mem-monetization",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "memory_type": "monetization",
+     "content": "Pricing: ₹799/month solo · ₹2,499 agency\nRevenue now: ₹18,400 MRR · 23 paying\nTarget: ₹1L MRR by March\nCosts: ₹6,200/month (Supabase, Vercel, Claude)\nChannel: Indie Hackers and freelancer communities on X",
+     "version": 8,
+     "updated_at": "2026-11-10T20:35:42.395Z"
+    }
+   ],
+   "filled_slots": 6,
+   "ship_score": {
+    "score": 74,
+    "breakdown": {
+     "memory": 20,
+     "sessions": 10,
+     "recency": 10,
+     "execution": 9,
+     "progress": 10,
+     "traction": 16
+    }
+   },
+   "sessions": [
+    {
+     "id": "s1",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "ai_tool_used": "Claude",
+     "source": "extension_auto",
+     "created_at": "2026-11-13T20:35:42.395Z",
+     "hours_spent": 2.5,
+     "progress_delta": 8,
+     "summary": "Built tone matching: Claude reads 3 sent emails and writes reminders in the same voice.",
+     "decisions_made": [
+      "Store tone as a short style card, not raw emails"
+     ],
+     "blockers": [
+      "Inngest free plan limits cron jobs"
+     ],
+     "next_action": "Auto-schedule the 3-step chase (day 1, 4, 9)"
+    },
+    {
+     "id": "s2",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "ai_tool_used": "Cursor",
+     "source": "extension_auto",
+     "created_at": "2026-11-12T20:35:42.395Z",
+     "hours_spent": 1.5,
+     "progress_delta": 5,
+     "summary": "Stripe webhook now marks invoices paid and stops the chase.",
+     "decisions_made": [
+      "Stop every reminder the second Stripe says paid"
+     ],
+     "blockers": [],
+     "next_action": "Tone matching from sent emails"
+    },
+    {
+     "id": "s3",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "ai_tool_used": "ChatGPT",
+     "source": "manual",
+     "created_at": "2026-11-10T20:35:42.395Z",
+     "hours_spent": 1,
+     "progress_delta": 3,
+     "summary": "Drafted the pricing page and compared per-seat vs per-invoice.",
+     "decisions_made": [],
+     "blockers": [
+      "Unsure how agencies want to be billed"
+     ],
+     "next_action": "Ask 3 agencies how they want to pay"
+    },
+    {
+     "id": "s4",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "ai_tool_used": "Claude",
+     "source": "extension_auto",
+     "created_at": "2026-11-08T20:35:42.395Z",
+     "hours_spent": 2,
+     "progress_delta": 6,
+     "summary": "Reminder preview with the payment link inside.",
+     "decisions_made": [
+      "One payment link per invoice, never per client"
+     ],
+     "blockers": [],
+     "next_action": "Stripe webhook for paid invoices"
+    },
+    {
+     "id": "s5",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "ai_tool_used": "Claude",
+     "source": "extension_auto",
+     "created_at": "2026-11-06T20:35:42.395Z",
+     "hours_spent": 1.5,
+     "progress_delta": 4,
+     "summary": "Resend domain verified, first reminder email sent to a real client.",
+     "decisions_made": [],
+     "blockers": [],
+     "next_action": null
+    },
+    {
+     "id": "s6",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "ai_tool_used": "Cursor",
+     "source": "extension_auto",
+     "created_at": "2026-11-03T22:35:42.395Z",
+     "hours_spent": 1.5,
+     "progress_delta": 4,
+     "summary": "Stripe invoice import with pagination and currency handling.",
+     "decisions_made": [],
+     "blockers": [],
+     "next_action": null
+    },
+    {
+     "id": "s7",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "ai_tool_used": "Claude",
+     "source": "extension_auto",
+     "created_at": "2026-10-31T04:35:42.395Z",
+     "hours_spent": 1.5,
+     "progress_delta": 4,
+     "summary": "Magic-link sign-in and the invoices table with RLS.",
+     "decisions_made": [],
+     "blockers": [],
+     "next_action": null
+    },
+    {
+     "id": "s8",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "ai_tool_used": "ChatGPT",
+     "source": "extension_auto",
+     "created_at": "2026-10-27T10:35:42.395Z",
+     "hours_spent": 1.5,
+     "progress_delta": 4,
+     "summary": "Landing page copy: “Invoices that chase themselves.”",
+     "decisions_made": [],
+     "blockers": [],
+     "next_action": null
+    },
+    {
+     "id": "s9",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "ai_tool_used": "Claude",
+     "source": "extension_auto",
+     "created_at": "2026-10-23T16:35:42.395Z",
+     "hours_spent": 1.5,
+     "progress_delta": 4,
+     "summary": "Schema for invoices, clients and reminders.",
+     "decisions_made": [],
+     "blockers": [],
+     "next_action": null
+    },
+    {
+     "id": "s10",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "ai_tool_used": "Gemini",
+     "source": "extension_auto",
+     "created_at": "2026-10-19T22:35:42.395Z",
+     "hours_spent": 1.5,
+     "progress_delta": 4,
+     "summary": "Researched how freelancers chase payments today (12 interviews summarised).",
+     "decisions_made": [],
+     "blockers": [],
+     "next_action": null
+    }
+   ],
+   "health_history": [
+    {
+     "id": "h0",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "velocity_score": 82,
+     "revenue_fit_score": 74,
+     "user_signal_score": 70,
+     "focus_score": 77,
+     "founder_energy_score": 80,
+     "market_timing_score": 68,
+     "overall_score": 76,
+     "will_hit_milestone": "yes",
+     "top_bottleneck": "No agency plan yet",
+     "top_actions": [
+      "Ship the auto-schedule",
+      "Add an agency plan"
+     ],
+     "red_flag": null,
+     "week_date": "2026-11-13",
+     "created_at": "2026-11-13T22:35:42.395Z"
+    },
+    {
+     "id": "h1",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "velocity_score": 76,
+     "revenue_fit_score": 71,
+     "user_signal_score": 66,
+     "focus_score": 75,
+     "founder_energy_score": 77,
+     "market_timing_score": 68,
+     "overall_score": 72,
+     "will_hit_milestone": "yes",
+     "top_bottleneck": "No agency plan yet",
+     "top_actions": [
+      "Ship the auto-schedule",
+      "Add an agency plan"
+     ],
+     "red_flag": null,
+     "week_date": "2026-11-06",
+     "created_at": "2026-11-06T22:35:42.395Z"
+    },
+    {
+     "id": "h2",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "velocity_score": 70,
+     "revenue_fit_score": 68,
+     "user_signal_score": 62,
+     "focus_score": 73,
+     "founder_energy_score": 74,
+     "market_timing_score": 68,
+     "overall_score": 68,
+     "will_hit_milestone": "at_risk",
+     "top_bottleneck": "No agency plan yet",
+     "top_actions": [
+      "Ship the auto-schedule",
+      "Add an agency plan"
+     ],
+     "red_flag": null,
+     "week_date": "2026-10-30",
+     "created_at": "2026-10-30T22:35:42.395Z"
+    },
+    {
+     "id": "h3",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "velocity_score": 64,
+     "revenue_fit_score": 65,
+     "user_signal_score": 58,
+     "focus_score": 71,
+     "founder_energy_score": 71,
+     "market_timing_score": 68,
+     "overall_score": 64,
+     "will_hit_milestone": "at_risk",
+     "top_bottleneck": "No agency plan yet",
+     "top_actions": [
+      "Ship the auto-schedule",
+      "Add an agency plan"
+     ],
+     "red_flag": null,
+     "week_date": "2026-10-23",
+     "created_at": "2026-10-23T22:35:42.395Z"
+    }
+   ],
+   "todos": [
+    {
+     "id": "t1",
+     "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "title": "Ship the 3-step auto-schedule",
+     "description": null,
+     "priority": "high",
+     "status": "in_progress",
+     "due_date": null,
+     "estimated_hours": 2,
+     "ai_optimized": true,
+     "week_plan_day": null,
+     "position": 0,
+     "created_at": "2026-11-12T16:35:42.395Z",
+     "completed_at": null
+    },
+    {
+     "id": "t2",
+     "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "title": "Skip weekends: reminders only on business days",
+     "description": null,
+     "priority": "urgent",
+     "status": "todo",
+     "due_date": null,
+     "estimated_hours": 2,
+     "ai_optimized": true,
+     "week_plan_day": null,
+     "position": 0,
+     "created_at": "2026-11-13T02:35:42.395Z",
+     "completed_at": null
+    },
+    {
+     "id": "t3",
+     "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "title": "Add an agency plan to the pricing page",
+     "description": null,
+     "priority": "medium",
+     "status": "todo",
+     "due_date": null,
+     "estimated_hours": 2,
+     "ai_optimized": true,
+     "week_plan_day": null,
+     "position": 0,
+     "created_at": "2026-11-11T20:35:42.395Z",
+     "completed_at": null
+    },
+    {
+     "id": "t4",
+     "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "title": "Interview 3 agencies about the sender name",
+     "description": null,
+     "priority": "medium",
+     "status": "todo",
+     "due_date": null,
+     "estimated_hours": 2,
+     "ai_optimized": true,
+     "week_plan_day": null,
+     "position": 0,
+     "created_at": "2026-11-11T18:35:42.395Z",
+     "completed_at": null
+    },
+    {
+     "id": "t5",
+     "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "title": "Slack alert when an invoice is paid",
+     "description": null,
+     "priority": "low",
+     "status": "todo",
+     "due_date": null,
+     "estimated_hours": 2,
+     "ai_optimized": true,
+     "week_plan_day": null,
+     "position": 0,
+     "created_at": "2026-11-11T10:35:42.395Z",
+     "completed_at": null
+    },
+    {
+     "id": "t6",
+     "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "title": "Stripe webhook marks invoices paid",
+     "description": null,
+     "priority": "high",
+     "status": "done",
+     "due_date": null,
+     "estimated_hours": 2,
+     "ai_optimized": false,
+     "week_plan_day": null,
+     "position": 0,
+     "created_at": "2026-11-12T19:35:42.395Z",
+     "completed_at": "2026-11-12T20:35:42.395Z"
+    },
+    {
+     "id": "t7",
+     "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "title": "Tone matching v1",
+     "description": null,
+     "priority": "high",
+     "status": "done",
+     "due_date": null,
+     "estimated_hours": 2,
+     "ai_optimized": false,
+     "week_plan_day": null,
+     "position": 0,
+     "created_at": "2026-11-13T19:35:42.395Z",
+     "completed_at": "2026-11-13T20:35:42.395Z"
+    },
+    {
+     "id": "t8",
+     "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "title": "Payment link inside every reminder",
+     "description": null,
+     "priority": "medium",
+     "status": "done",
+     "due_date": null,
+     "estimated_hours": 2,
+     "ai_optimized": false,
+     "week_plan_day": null,
+     "position": 0,
+     "created_at": "2026-11-08T17:35:42.395Z",
+     "completed_at": "2026-11-08T18:35:42.395Z"
+    }
+   ],
+   "milestones": [
+    {
+     "id": "m1",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "title": "First paying user",
+     "milestone_type": "first_revenue",
+     "value_achieved": "₹799",
+     "days_to_achieve": 12,
+     "stack_used": [
+      "Stripe"
+     ],
+     "is_public": true,
+     "public_slug": "beam-first-paying-user",
+     "note": "Riya paid on day 12.",
+     "generated_linkedin_post": null,
+     "generated_tweet_thread": null,
+     "celebration_style": "confetti",
+     "celebration_template_id": null,
+     "attachment_kind": null,
+     "attachment_url": null,
+     "created_at": "2026-10-04T22:35:42.395Z"
+    },
+    {
+     "id": "m2",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "title": "₹10k MRR",
+     "milestone_type": "mrr",
+     "value_achieved": "₹10,000",
+     "days_to_achieve": 41,
+     "stack_used": [
+      "Stripe",
+      "Resend"
+     ],
+     "is_public": true,
+     "public_slug": "beam-10k-mrr",
+     "note": null,
+     "generated_linkedin_post": null,
+     "generated_tweet_thread": null,
+     "celebration_style": "glow",
+     "celebration_template_id": null,
+     "attachment_kind": null,
+     "attachment_url": null,
+     "created_at": "2026-11-02T22:35:42.395Z"
+    }
+   ],
+   "files": [],
+   "storage": {
+    "used_bytes": 4200000,
+    "limit_bytes": 1073741824
+   },
+   "state": {
+    "progress": [
+     {
+      "id": "p0",
+      "mode": "extension",
+      "text": "Tone matching v1 shipped: reminders now sound like the sender.",
+      "createdAt": "2026-11-13T20:35:42.395Z"
+     },
+     {
+      "id": "p1",
+      "mode": "ai-session",
+      "text": "Paid invoices stop the chase automatically (Stripe webhook).",
+      "createdAt": "2026-11-12T20:35:42.395Z"
+     },
+     {
+      "id": "p2",
+      "mode": "manual",
+      "text": "Crossed ₹18k MRR — 23 paying.",
+      "createdAt": "2026-11-11T20:35:42.395Z"
+     },
+     {
+      "id": "p3",
+      "mode": "extension",
+      "text": "Payment link inside every reminder.",
+      "createdAt": "2026-11-08T20:35:42.395Z"
+     },
+     {
+      "id": "p4",
+      "mode": "manual",
+      "text": "First agency signed up (4 seats).",
+      "createdAt": "2026-11-05T14:35:42.395Z"
+     },
+     {
+      "id": "p5",
+      "mode": "ai-session",
+      "text": "Reminder drafts written by Claude, approved in one click.",
+      "createdAt": "2026-11-01T10:35:42.395Z"
+     }
+    ],
+    "saved-resources": [
+     {
+      "id": "r1",
+      "url": "https://docs.stripe.com/billing/revenue-recovery/smart-retries",
+      "title": "Stripe Billing: Smart Retries",
+      "excerpt": "Stripe retries failed payments at the times they are most likely to succeed.",
+      "why": "Your chase schedule (day 1, 4, 9) can follow the same idea. Retry the reminder when clients actually pay, not on a fixed clock.",
+      "source": "bird",
+      "savedAt": "2026-11-13T18:35:42.395Z"
+     },
+     {
+      "id": "r2",
+      "url": "https://www.indiehackers.com/post/late-invoices",
+      "title": "How I stopped chasing late invoices (Indie Hackers)",
+      "excerpt": "A freelancer on 40 clients and the three emails that get paid.",
+      "why": "Three agencies here want reminders from their own name. That is your newest thought, so fold it into Decisions.",
+      "source": "bird",
+      "savedAt": "2026-11-12T18:35:42.395Z"
+     },
+     {
+      "id": "r3",
+      "url": "https://resend.com/docs/dashboard/emails/schedule-email",
+      "title": "Resend: scheduling emails",
+      "excerpt": "Send emails at a set time with scheduled_at.",
+      "why": "This removes the Inngest cron limit you logged as a blocker in your last session.",
+      "source": "bird",
+      "savedAt": "2026-11-11T20:35:42.395Z"
+     }
+    ]
+   },
+   "tickets": [],
+   "captures": [
+    {
+     "id": "c1",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "kind": "paper_ship",
+     "body": "A Monday “who still owes you” digest email",
+     "source": "bird",
+     "folded_into": null,
+     "folded_at": null,
+     "created_at": "2026-11-13T21:35:42.395Z"
+    },
+    {
+     "id": "c2",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "kind": "thought",
+     "body": "Agencies want reminders to come from the account manager, not from Beam",
+     "source": "web",
+     "folded_into": null,
+     "folded_at": null,
+     "created_at": "2026-11-13T19:35:42.395Z"
+    },
+    {
+     "id": "c3",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "kind": "paper_ship",
+     "body": "Slack alert the moment an invoice is paid",
+     "source": "web",
+     "folded_into": null,
+     "folded_at": null,
+     "created_at": "2026-11-12T16:35:42.395Z"
+    },
+    {
+     "id": "c4",
+     "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+     "kind": "thought",
+     "body": "Late payers answer best on day 4. Move the second nudge.",
+     "source": "bird",
+     "folded_into": "user_feedback",
+     "folded_at": "2026-11-13T02:35:42.395Z",
+     "created_at": "2026-11-12T18:35:42.395Z"
+    }
+   ],
+   "insights": {
+    "crown": {
+     "id": "cr1",
+     "created_at": "2026-11-13T21:35:42.395Z",
+     "headline": "Beam is one automation away from selling itself.",
+     "remarks": [
+      "Tone matching is your moat. Put it above the fold, not in the FAQ.",
+      "23 paying users came from email alone. The WhatsApp detour can wait.",
+      "Your “Next” and your open loop are the same problem: agencies."
+     ],
+     "enhancements": [
+      {
+       "bucket": "vision",
+       "member": "Insight",
+       "suggestion": "People pay faster when the reminder sounds like them and comes from their own name."
+      }
+     ],
+     "missed_potential": [
+      "Agencies pay 3× more and you have 4 in beta, but there is no agency plan to buy."
+     ],
+     "todos": [
+      {
+       "title": "Ship the 3-step auto-schedule",
+       "why": "It is the Next in Progress and it unlocks the agency plan.",
+       "priority": "high"
+      },
+      {
+       "title": "Send reminders from the account manager’s name",
+       "why": "Your newest thought, and it matches the Delights quote.",
+       "priority": "medium"
+      },
+      {
+       "title": "Add an agency plan at ₹2,499",
+       "why": "Missed potential: agencies are already asking.",
+       "priority": "medium"
+      }
+     ],
+     "ship_better": [
+      "Ship the chase schedule to 5 users behind a flag first.",
+      "Log a session after every Claude chat: 4 this week is your best run."
+     ],
+     "paper_ships": [
+      "Monday “who owes you” digest → reuse the reminder query and send it with Resend on a weekly cron."
+     ]
+    },
+    "stage": {
+     "stage_label": "Beta → Launch",
+     "confidence": 0.82,
+     "gaps_for_next_stage": [
+      "Agency plan",
+      "Self-serve onboarding"
+     ],
+     "stage_specific_action": "Open the agency plan to the 4 beta agencies",
+     "stage_description": "Real users pay. Now make it sell without you."
+    },
+    "gaps": null,
+    "investor": null,
+    "competitors": [
+     {
+      "competitor_name": "Chaser",
+      "summary": "Built for finance teams, not freelancers. No tone matching.",
+      "risk_level": "low"
+     }
+    ],
+    "affiliates": []
+   },
+   "context": {
+    "default_format": "claude",
+    "formats": {
+     "universal": "PROJECT: Beam | STAGE: beta | STATUS: active\nSHIP SCORE: 74/100 (Strong momentum)\nSTACK: Next.js, Supabase, Stripe, Claude\nVISION: One-liner: Invoices that chase themselves.\nFor: Freelancers and 2–10 person agencies who hate chasing late payments.\nProblem: 1 in 3 invoices is paid late, and asking again feels awkward.\nInsight: People pay faster when the reminder sounds like a person, not a system.\nNot doing: Accounting, payroll or tax filing.\nCURRENT PROGRESS: Works today: Stripe invoice import, reminder drafts, payment links in every email\nIn progress: Tone matching from 3 sent emails\nNext: Auto-schedule the 3-step chase (day 1, 4, 9)\nBroken or mocked: WhatsApp reminders are mocked\nARCHITECTURE: Stack: Next.js 14, Supabase, Stripe, Resend, Claude\nData & auth: Supabase Postgres with RLS, magic-link sign-in\nAI rules: Claude writes reminders in the sender’s tone. Never threatens, never invents amounts.\nHosting: Vercel + Supabase (Mumbai)\nKey services: Stripe Payment Links, Resend, Inngest schedules\nKEY DECISIONS: Decided: Email first. WhatsApp after 100 paying users.\nBecause: 80% of beta clients pay from the email link.\nRuled out: Building our own payment rails\nOpen loops: Price per seat or per invoice?\nUSER FEEDBACK: Quotes: “Got paid in 2 days and I never wrote the email.” — Riya, designer\nComplaints: A reminder went out on a Sunday\nDelights: The tone sounds like me\nRequests: Slack alert when an invoice is paid\nMONETIZATION: Pricing: ₹799/month solo · ₹2,499 agency\nRevenue now: ₹18,400 MRR · 23 paying\nTarget: ₹1L MRR by March\nCosts: ₹6,200/month (Supabase, Vercel, Claude)\nChannel: Indie Hackers and freelancer communities on X\nTRACTION: MRR ₹18400 | Users: 23 | Target: 100 paying agencies\nLAST SESSION (Nov 14): Built tone matching: Claude reads 3 sent emails and writes reminders in the same voice.\nCURRENT BLOCKER: Inngest free plan limits cron jobs\nNEXT ACTION: Auto-schedule the 3-step chase (day 1, 4, 9)\nDAYS SINCE LAST SESSION: 0\n→ SHIP SCORE 74/100 (Strong momentum). Help me move it up — ship next: Auto-schedule the 3-step chase (day 1, 4, 9)",
+     "claude": "<project-context source=\"Flayel\">\n  <name>Beam</name>\n  <ship_score>74/100 (Strong momentum)</ship_score>\n  <stage>beta</stage>\n  <status>active</status>\n  <stack>Next.js, Supabase, Stripe, Claude</stack>\n  <vision>One-liner: Invoices that chase themselves.\nFor: Freelancers and 2–10 person agencies who hate chasing late payments.\nProblem: 1 in 3 invoices is paid late, and asking again feels awkward.\nInsight: People pay faster when the reminder sounds like a person, not a system.\nNot doing: Accounting, payroll or tax filing.</vision>\n  <architecture>Stack: Next.js 14, Supabase, Stripe, Resend, Claude\nData & auth: Supabase Postgres with RLS, magic-link sign-in\nAI rules: Claude writes reminders in the sender’s tone. Never threatens, never invents amounts.\nHosting: Vercel + Supabase (Mumbai)\nKey services: Stripe Payment Links, Resend, Inngest schedules</architecture>\n  <progress>Works today: Stripe invoice import, reminder drafts, payment links in every email\nIn progress: Tone matching from 3 sent emails\nNext: Auto-schedule the 3-step chase (day 1, 4, 9)\nBroken or mocked: WhatsApp reminders are mocked</progress>\n  <decisions>Decided: Email first. WhatsApp after 100 paying users.\nBecause: 80% of beta clients pay from the email link.\nRuled out: Building our own payment rails\nOpen loops: Price per seat or per invoice?</decisions>\n  <user_feedback>Quotes: “Got paid in 2 days and I never wrote the email.” — Riya, designer\nComplaints: A reminder went out on a Sunday\nDelights: The tone sounds like me\nRequests: Slack alert when an invoice is paid</user_feedback>\n  <monetization>Pricing: ₹799/month solo · ₹2,499 agency\nRevenue now: ₹18,400 MRR · 23 paying\nTarget: ₹1L MRR by March\nCosts: ₹6,200/month (Supabase, Vercel, Claude)\nChannel: Indie Hackers and freelancer communities on X</monetization>\n  <traction>MRR ₹18400 · Users: 23 · Target: 100 paying agencies</traction>\n  <last_session date=\"Nov 14\" blocker=\"Inngest free plan limits cron jobs\" days_ago=\"0\">Built tone matching: Claude reads 3 sent emails and writes reminders in the same voice.</last_session>\n  <next_action>Auto-schedule the 3-step chase (day 1, 4, 9)</next_action>\n</project-context>\nWe are at Ship Score 74/100 (Strong momentum). Help me move it up — the next thing to ship is: Auto-schedule the 3-step chase (day 1, 4, 9).",
+     "gpt": "You are helping me on my project. Use the context below before answering.\nProject: Beam | Stage: beta | Status: active\nShip Score: 74/100 (Strong momentum) — prioritize advice that moves this number up.\nStack: Next.js, Supabase, Stripe, Claude\nVision: One-liner: Invoices that chase themselves.\nFor: Freelancers and 2–10 person agencies who hate chasing late payments.\nProblem: 1 in 3 invoices is paid late, and asking again feels awkward.\nInsight: People pay faster when the reminder sounds like a person, not a system.\nNot doing: Accounting, payroll or tax filing.\nArchitecture: Stack: Next.js 14, Supabase, Stripe, Resend, Claude\nData & auth: Supabase Postgres with RLS, magic-link sign-in\nAI rules: Claude writes reminders in the sender’s tone. Never threatens, never invents amounts.\nHosting: Vercel + Supabase (Mumbai)\nKey services: Stripe Payment Links, Resend, Inngest schedules\nProgress: Works today: Stripe invoice import, reminder drafts, payment links in every email\nIn progress: Tone matching from 3 sent emails\nNext: Auto-schedule the 3-step chase (day 1, 4, 9)\nBroken or mocked: WhatsApp reminders are mocked\nDecisions: Decided: Email first. WhatsApp after 100 paying users.\nBecause: 80% of beta clients pay from the email link.\nRuled out: Building our own payment rails\nOpen loops: Price per seat or per invoice?\nUser feedback: Quotes: “Got paid in 2 days and I never wrote the email.” — Riya, designer\nComplaints: A reminder went out on a Sunday\nDelights: The tone sounds like me\nRequests: Slack alert when an invoice is paid\nMonetization: Pricing: ₹799/month solo · ₹2,499 agency\nRevenue now: ₹18,400 MRR · 23 paying\nTarget: ₹1L MRR by March\nCosts: ₹6,200/month (Supabase, Vercel, Claude)\nChannel: Indie Hackers and freelancer communities on X\nTraction: MRR ₹18400 · Users 23 · Target 100 paying agencies\nLast session (Nov 14, 0d ago): Built tone matching: Claude reads 3 sent emails and writes reminders in the same voice.\nCurrent blocker: Inngest free plan limits cron jobs\nNext action: Auto-schedule the 3-step chase (day 1, 4, 9)\n→ Ship Score 74/100 (Strong momentum). Help me move it up — ship next: Auto-schedule the 3-step chase (day 1, 4, 9).",
+     "cursor": "# Project context (Flayel)\n- **Project**: Beam\n- **Ship Score**: 74/100 (Strong momentum)\n- **Stage / Status**: beta · active\n- **Stack**: Next.js, Supabase, Stripe, Claude\n- **Vision**: One-liner: Invoices that chase themselves.\nFor: Freelancers and 2–10 person agencies who hate chasing late payments.\nProblem: 1 in 3 invoices is paid late, and asking again feels awkward.\nInsight: People pay faster when the reminder sounds like a person, not a system.\nNot doing: Accounting, payroll or tax filing.\n- **Architecture**: Stack: Next.js 14, Supabase, Stripe, Resend, Claude\nData & auth: Supabase Postgres with RLS, magic-link sign-in\nAI rules: Claude writes reminders in the sender’s tone. Never threatens, never invents amounts.\nHosting: Vercel + Supabase (Mumbai)\nKey services: Stripe Payment Links, Resend, Inngest schedules\n- **Progress**: Works today: Stripe invoice import, reminder drafts, payment links in every email\nIn progress: Tone matching from 3 sent emails\nNext: Auto-schedule the 3-step chase (day 1, 4, 9)\nBroken or mocked: WhatsApp reminders are mocked\n- **Decisions**: Decided: Email first. WhatsApp after 100 paying users.\nBecause: 80% of beta clients pay from the email link.\nRuled out: Building our own payment rails\nOpen loops: Price per seat or per invoice?\n- **User feedback**: Quotes: “Got paid in 2 days and I never wrote the email.” — Riya, designer\nComplaints: A reminder went out on a Sunday\nDelights: The tone sounds like me\nRequests: Slack alert when an invoice is paid\n- **Monetization**: Pricing: ₹799/month solo · ₹2,499 agency\nRevenue now: ₹18,400 MRR · 23 paying\nTarget: ₹1L MRR by March\nCosts: ₹6,200/month (Supabase, Vercel, Claude)\nChannel: Indie Hackers and freelancer communities on X\n- **Traction**: MRR ₹18400 · Users: 23 · Target: 100 paying agencies\n- **Last session (Nov 14, 0d ago)**: Built tone matching: Claude reads 3 sent emails and writes reminders in the same voice.\n- **Current blocker**: Inngest free plan limits cron jobs\n- **Next action**: Auto-schedule the 3-step chase (day 1, 4, 9)\n→ Ship Score 74/100 (Strong momentum). Help me move it up — ship next: Auto-schedule the 3-step chase (day 1, 4, 9).",
+     "gemini": "You are helping me on my project. Use the context below before answering.\nProject: Beam | Stage: beta | Status: active\nShip Score: 74/100 (Strong momentum) — prioritize advice that moves this number up.\nStack: Next.js, Supabase, Stripe, Claude\nVision: One-liner: Invoices that chase themselves.\nFor: Freelancers and 2–10 person agencies who hate chasing late payments.\nProblem: 1 in 3 invoices is paid late, and asking again feels awkward.\nInsight: People pay faster when the reminder sounds like a person, not a system.\nNot doing: Accounting, payroll or tax filing.\nArchitecture: Stack: Next.js 14, Supabase, Stripe, Resend, Claude\nData & auth: Supabase Postgres with RLS, magic-link sign-in\nAI rules: Claude writes reminders in the sender’s tone. Never threatens, never invents amounts.\nHosting: Vercel + Supabase (Mumbai)\nKey services: Stripe Payment Links, Resend, Inngest schedules\nProgress: Works today: Stripe invoice import, reminder drafts, payment links in every email\nIn progress: Tone matching from 3 sent emails\nNext: Auto-schedule the 3-step chase (day 1, 4, 9)\nBroken or mocked: WhatsApp reminders are mocked\nDecisions: Decided: Email first. WhatsApp after 100 paying users.\nBecause: 80% of beta clients pay from the email link.\nRuled out: Building our own payment rails\nOpen loops: Price per seat or per invoice?\nUser feedback: Quotes: “Got paid in 2 days and I never wrote the email.” — Riya, designer\nComplaints: A reminder went out on a Sunday\nDelights: The tone sounds like me\nRequests: Slack alert when an invoice is paid\nMonetization: Pricing: ₹799/month solo · ₹2,499 agency\nRevenue now: ₹18,400 MRR · 23 paying\nTarget: ₹1L MRR by March\nCosts: ₹6,200/month (Supabase, Vercel, Claude)\nChannel: Indie Hackers and freelancer communities on X\nTraction: MRR ₹18400 · Users 23 · Target 100 paying agencies\nLast session (Nov 14, 0d ago): Built tone matching: Claude reads 3 sent emails and writes reminders in the same voice.\nCurrent blocker: Inngest free plan limits cron jobs\nNext action: Auto-schedule the 3-step chase (day 1, 4, 9)\n→ Ship Score 74/100 (Strong momentum). Help me move it up — ship next: Auto-schedule the 3-step chase (day 1, 4, 9)."
+    },
+    "signed_url": "https://flayel.com/api/v1/context/0b3e6f10?exp=1797000000&sig=9f2c…"
+   },
+   "cold_start": {
+    "days_since_last_session": 0,
+    "threshold_days": 7,
+    "is_cold": false
+   },
+   "vault": {
+    "version": 1,
+    "data": {
+     "source": "voice",
+     "project": {
+      "name": "Beam",
+      "stage": "beta",
+      "category": "SaaS"
+     },
+     "personality": {
+      "id": "indie",
+      "name": "The Launcher"
+     },
+     "spoke": true
+    },
+    "created_at": "2026-09-22T22:35:42.395Z",
+    "updated_at": "2026-11-13T20:35:42.395Z"
+   }
+  }
+ },
+ "todos": [
+  {
+   "id": "t1",
+   "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+   "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+   "title": "Ship the 3-step auto-schedule",
+   "description": null,
+   "priority": "high",
+   "status": "in_progress",
+   "due_date": null,
+   "estimated_hours": 2,
+   "ai_optimized": true,
+   "week_plan_day": null,
+   "position": 0,
+   "created_at": "2026-11-12T16:35:42.395Z",
+   "completed_at": null
+  },
+  {
+   "id": "t2",
+   "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+   "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+   "title": "Skip weekends: reminders only on business days",
+   "description": null,
+   "priority": "urgent",
+   "status": "todo",
+   "due_date": null,
+   "estimated_hours": 2,
+   "ai_optimized": true,
+   "week_plan_day": null,
+   "position": 0,
+   "created_at": "2026-11-13T02:35:42.395Z",
+   "completed_at": null
+  },
+  {
+   "id": "t3",
+   "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+   "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+   "title": "Add an agency plan to the pricing page",
+   "description": null,
+   "priority": "medium",
+   "status": "todo",
+   "due_date": null,
+   "estimated_hours": 2,
+   "ai_optimized": true,
+   "week_plan_day": null,
+   "position": 0,
+   "created_at": "2026-11-11T20:35:42.395Z",
+   "completed_at": null
+  },
+  {
+   "id": "t4",
+   "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+   "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+   "title": "Interview 3 agencies about the sender name",
+   "description": null,
+   "priority": "medium",
+   "status": "todo",
+   "due_date": null,
+   "estimated_hours": 2,
+   "ai_optimized": true,
+   "week_plan_day": null,
+   "position": 0,
+   "created_at": "2026-11-11T18:35:42.395Z",
+   "completed_at": null
+  },
+  {
+   "id": "t5",
+   "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+   "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+   "title": "Slack alert when an invoice is paid",
+   "description": null,
+   "priority": "low",
+   "status": "todo",
+   "due_date": null,
+   "estimated_hours": 2,
+   "ai_optimized": true,
+   "week_plan_day": null,
+   "position": 0,
+   "created_at": "2026-11-11T10:35:42.395Z",
+   "completed_at": null
+  },
+  {
+   "id": "t6",
+   "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+   "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+   "title": "Stripe webhook marks invoices paid",
+   "description": null,
+   "priority": "high",
+   "status": "done",
+   "due_date": null,
+   "estimated_hours": 2,
+   "ai_optimized": false,
+   "week_plan_day": null,
+   "position": 0,
+   "created_at": "2026-11-12T19:35:42.395Z",
+   "completed_at": "2026-11-12T20:35:42.395Z"
+  },
+  {
+   "id": "t7",
+   "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+   "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+   "title": "Tone matching v1",
+   "description": null,
+   "priority": "high",
+   "status": "done",
+   "due_date": null,
+   "estimated_hours": 2,
+   "ai_optimized": false,
+   "week_plan_day": null,
+   "position": 0,
+   "created_at": "2026-11-13T19:35:42.395Z",
+   "completed_at": "2026-11-13T20:35:42.395Z"
+  },
+  {
+   "id": "t8",
+   "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+   "project_id": "0b3e6f10-1111-4111-8111-0000000000b1",
+   "title": "Payment link inside every reminder",
+   "description": null,
+   "priority": "medium",
+   "status": "done",
+   "due_date": null,
+   "estimated_hours": 2,
+   "ai_optimized": false,
+   "week_plan_day": null,
+   "position": 0,
+   "created_at": "2026-11-08T17:35:42.395Z",
+   "completed_at": "2026-11-08T18:35:42.395Z"
+  },
+  {
+   "id": "n1",
+   "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+   "project_id": "0b3e6f10-2222-4222-8222-0000000000b2",
+   "title": "Invite 20 testers to Northstar",
+   "description": null,
+   "priority": "high",
+   "status": "todo",
+   "due_date": null,
+   "estimated_hours": 2,
+   "ai_optimized": true,
+   "week_plan_day": null,
+   "position": 0,
+   "created_at": "2026-11-12T06:35:42.395Z",
+   "completed_at": null
+  },
+  {
+   "id": "n2",
+   "user_id": "7a1c2f30-0000-4000-8000-00000000a1a1",
+   "project_id": "0b3e6f10-3333-4333-8333-0000000000b3",
+   "title": "Post the Indie Tribe waitlist on X",
+   "description": null,
+   "priority": "medium",
+   "status": "todo",
+   "due_date": null,
+   "estimated_hours": 2,
+   "ai_optimized": false,
+   "week_plan_day": null,
+   "position": 0,
+   "created_at": "2026-11-05T14:35:42.395Z",
+   "completed_at": null
+  }
+ ],
+ "weekPlan": {
+  "week_start": "2026-11-08",
+  "focus_theme": "Ship the chase",
+  "reasoning": "Auto-scheduling is the Next in Progress and it unlocks the agency plan.",
+  "daily_plan": {
+   "mon": [
+    "t2",
+    "t1"
+   ],
+   "tue": [
+    "n1"
+   ],
+   "wed": [
+    "t3"
+   ],
+   "thu": [
+    "t4"
+   ],
+   "fri": [
+    "t5",
+    "n2"
+   ],
+   "sat": []
+  },
+  "unscheduled": []
+ },
+ "notifications": [
+  {
+   "id": "n1",
+   "kind": "bird_capture",
+   "title": "The bird caught a paper ship for Beam",
+   "body": "A Monday “who still owes you” digest email",
+   "link": "/dashboard/projects/0b3e6f10-1111-4111-8111-0000000000b1?section=captures",
+   "is_read": false,
+   "created_at": "2026-11-13T21:35:42.395Z"
+  },
+  {
+   "id": "n2",
+   "kind": "bird_saved",
+   "title": "Saved for later in Beam",
+   "body": "Stripe Billing: smart retries",
+   "link": "/dashboard/projects/0b3e6f10-1111-4111-8111-0000000000b1?section=saved",
+   "is_read": false,
+   "created_at": "2026-11-13T18:35:42.395Z"
+  },
+  {
+   "id": "n3",
+   "kind": "milestone",
+   "title": "Beam crossed Ship Score 65",
+   "body": "Good momentum. Keep the streak.",
+   "link": "/dashboard/projects/0b3e6f10-1111-4111-8111-0000000000b1",
+   "is_read": true,
+   "created_at": "2026-11-12T16:35:42.395Z"
+  }
+ ],
+ "crown": {
+  "id": "cr1",
+  "created_at": "2026-11-13T21:35:42.395Z",
+  "headline": "Beam is one automation away from selling itself.",
+  "remarks": [
+   "Tone matching is your moat. Put it above the fold, not in the FAQ.",
+   "23 paying users came from email alone. The WhatsApp detour can wait.",
+   "Your “Next” and your open loop are the same problem: agencies."
+  ],
+  "enhancements": [
+   {
+    "bucket": "vision",
+    "member": "Insight",
+    "suggestion": "People pay faster when the reminder sounds like them and comes from their own name."
+   }
+  ],
+  "missed_potential": [
+   "Agencies pay 3× more and you have 4 in beta, but there is no agency plan to buy."
+  ],
+  "todos": [
+   {
+    "title": "Ship the 3-step auto-schedule",
+    "why": "It is the Next in Progress and it unlocks the agency plan.",
+    "priority": "high"
+   },
+   {
+    "title": "Send reminders from the account manager’s name",
+    "why": "Your newest thought, and it matches the Delights quote.",
+    "priority": "medium"
+   },
+   {
+    "title": "Add an agency plan at ₹2,499",
+    "why": "Missed potential: agencies are already asking.",
+    "priority": "medium"
+   }
+  ],
+  "ship_better": [
+   "Ship the chase schedule to 5 users behind a flag first.",
+   "Log a session after every Claude chat: 4 this week is your best run."
+  ],
+  "paper_ships": [
+   "Monday “who owes you” digest → reuse the reminder query and send it with Resend on a weekly cron."
+  ]
+ },
+ "welcome": {
+  "headline": "Welcome back, Aarav. Beam moved while you were away.",
+  "recap": "Last time you shipped tone matching in Claude. Next up: auto-schedule the 3-step chase.",
+  "next_action": "Auto-schedule the 3-step chase (day 1, 4, 9)"
+ },
+ "ids": {
+  "BEAM": "0b3e6f10-1111-4111-8111-0000000000b1",
+  "NORTH": "0b3e6f10-2222-4222-8222-0000000000b2",
+  "TRIBE": "0b3e6f10-3333-4333-8333-0000000000b3"
+ }
+}

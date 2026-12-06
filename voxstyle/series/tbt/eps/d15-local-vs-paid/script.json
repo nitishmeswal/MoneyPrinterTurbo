@@ -1,0 +1,56 @@
+{
+ "title": "I LET A FREE AI MAKE MY VIDEO",
+ "series": "TOKEN BY TOKEN",
+ "day": 15,
+ "level": 2,
+ "format": "TRY IT",
+ "fmt": "T",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Measured 2026-11-27: local 9.2B wrote film.py for 7 min (427 s, 11,946 tokens); attempt 1 = 99% of lines identical to the reference film; 4 attempts, 0 frames rendered; brief ~25k tokens. MoneyPrinterTurbo script/terms worked.",
+ "hot": [
+  "ninety-nine",
+  "percent",
+  "zero",
+  "frames",
+  "short",
+  "jobs:",
+  "privacy,",
+  "reasoning,",
+  "routing:"
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "I tried replacing a paid AI with a free one on my own PC. It copied ninety-nine percent of its homework."
+  },
+  {
+   "id": 2,
+   "narration": "The job: write the code for one explainer video. About five hundred lines, from a twenty-five thousand token brief."
+  },
+  {
+   "id": 3,
+   "narration": "The local nine billion model wrote for seven minutes. The result was ninety-nine percent identical to the example I gave it. A dragon story, in a video about software."
+  },
+  {
+   "id": 4,
+   "narration": "Four attempts. Zero frames rendered."
+  },
+  {
+   "id": 5,
+   "narration": "Small models are great at short jobs: titles, summaries, keywords, private notes. Long, complex work is where the big paid models earn their price."
+  },
+  {
+   "id": 6,
+   "narration": "Local wins on privacy, offline use, and no bill per message. Paid wins on reasoning, long context, and following complicated instructions."
+  },
+  {
+   "id": 7,
+   "narration": "The hacker mindset isn't loyalty to one side. It's routing: the big brain in the cloud for hard thinking, local models for the bulk and the private stuff."
+  },
+  {
+   "id": 8,
+   "narration": "Day sixteen: models that think before they speak."
+  }
+ ]
+}

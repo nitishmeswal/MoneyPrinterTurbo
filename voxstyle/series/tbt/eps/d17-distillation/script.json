@@ -1,0 +1,57 @@
+{
+ "title": "HOW A GIANT AI TEACHES A TINY ONE",
+ "series": "TOKEN BY TOKEN",
+ "day": 17,
+ "level": 3,
+ "format": "EXPLAINED",
+ "fmt": "E",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Our model: 'DeepSeek-V4-Pro-Qwen3.5-9B' (name = DeepSeek teacher, Qwen3.5 9B student). Hinton et al. 2015, distillation with soft targets. DeepSeek released R1-Distill-Qwen-7B (Jan 2025).",
+ "hot": [
+  "family",
+  "tree.",
+  "student:",
+  "teacher:",
+  "distillation.",
+  "copy",
+  "style",
+  "skill.",
+  "accent",
+  "brain."
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "The model I ran is called DeepSeek V4 Pro, Qwen 3.5, 9B. That name is a family tree."
+  },
+  {
+   "id": 2,
+   "narration": "Qwen 3.5 9B is the student: a small model that fits on a gaming PC. DeepSeek, in front, is the teacher, from a lab known for giant models."
+  },
+  {
+   "id": 3,
+   "narration": "This is distillation. The teacher answers a mountain of questions, and the student is trained to copy those answers, sometimes even the teacher's confidence on every token."
+  },
+  {
+   "id": 4,
+   "narration": "It's how small models got good so fast. DeepSeek itself released distilled students, like R1 Distill Qwen 7B."
+  },
+  {
+   "id": 5,
+   "narration": "But students copy style faster than skill. They learn to sound like the teacher long before they think like it."
+  },
+  {
+   "id": 6,
+   "narration": "Which explains my test. The nine billion student copied my example almost word for word. Exactly like a kid copying homework."
+  },
+  {
+   "id": 7,
+   "narration": "Distillation is how frontier power trickles down to your laptop. Just don't confuse the accent with the brain."
+  },
+  {
+   "id": 8,
+   "narration": "Day eighteen: how a giant model runs like a small one."
+  }
+ ]
+}

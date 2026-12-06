@@ -1,0 +1,54 @@
+{
+ "title": "HOW AN AI GOES TO SCHOOL",
+ "series": "TOKEN BY TOKEN",
+ "day": 3,
+ "level": 0,
+ "format": "EXPLAINED",
+ "fmt": "E",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Meta: Llama 3 pretrained on over 15 trillion tokens (Apr 2024). Pipeline: pretraining -> supervised fine-tuning -> preference tuning (RLHF, InstructGPT 2022).",
+ "hot": [
+  "pre-training.",
+  "trillion",
+  "fine-tuning.",
+  "feedback.",
+  "RLHF.",
+  "knowledge.",
+  "manners."
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Before an AI says hello, it reads more text than you could read in a thousand lifetimes."
+  },
+  {
+   "id": 2,
+   "narration": "Step one: pre-training. It reads trillions of tokens of websites, books and code. Its only job: guess the next token, check the real one, get a little less wrong."
+  },
+  {
+   "id": 3,
+   "narration": "Meta trained Llama 3 on over fifteen trillion tokens. Every wrong guess nudged billions of tiny dials."
+  },
+  {
+   "id": 4,
+   "narration": "What you get is a genius weirdo. Ask it a question, and it might reply with more questions. It knows stuff, but it's not an assistant."
+  },
+  {
+   "id": 5,
+   "narration": "Step two: fine-tuning. Humans write examples of great answers, and the model learns the format. Question in, helpful answer out."
+  },
+  {
+   "id": 6,
+   "narration": "Step three: feedback. People rank answers from best to worst, and the model is pushed toward what humans prefer. That's RLHF."
+  },
+  {
+   "id": 7,
+   "narration": "Pre-training gives it knowledge. Fine-tuning gives it manners."
+  },
+  {
+   "id": 8,
+   "narration": "Day four: what those billions of dials actually are."
+  }
+ ]
+}

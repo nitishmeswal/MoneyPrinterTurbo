@@ -1,0 +1,44 @@
+{
+ "id": "d22-stop-green",
+ "idea": "stop-on-green",
+ "variant": 6,
+ "format": "stop-green",
+ "title": "6 Rounds. Can You Finish?",
+ "rounds": [
+  [
+   0.75,
+   22
+  ],
+  [
+   1.1,
+   16
+  ],
+  [
+   1.5,
+   11
+  ],
+  [
+   1.95,
+   7
+  ],
+  [
+   2.4,
+   5
+  ],
+  [
+   2.9,
+   3
+  ]
+ ],
+ "account": "reflex-lab",
+ "engine": "reflex",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 168001,
+ "day": 6
+}

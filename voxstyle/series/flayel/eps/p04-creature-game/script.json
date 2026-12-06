@@ -1,0 +1,46 @@
+{
+ "title": "MISCRITS X DRAGON VILLAGE",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "p04",
+ "kind": "project",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Flayel draft + last session 2026-11-23: creature collector, 3 starters, 6 gamified elements; art v2 = 108 creature lines x 4 forms = 432 images redrawn from per-creature lore in Flash-era glossy vector style; drift fixed with body-aware wording, 48 forms rerolled; next = founder approves sheets. Element sheets: abyss, grove, lumen, pyre, storm, umbra (wildbound-art/out_v2/sheets).",
+ "hot": [
+  "creatures",
+  "forms",
+  "elements",
+  "lore",
+  "rerolled"
+ ],
+ "project": "MiscritsXdragonvillage",
+ "score": 28,
+ "src": null,
+ "stage": "building",
+ "beats": [
+  {
+   "id": 1,
+   "narration": "One hundred and eight creatures. Four forms each. Four hundred and thirty-two drawings."
+  },
+  {
+   "id": 2,
+   "narration": "That's the art for MiscritsXdragonvillage, a creature-collecting game tracked in Flayel."
+  },
+  {
+   "id": 3,
+   "narration": "You start with three creatures, explore, collect and evolve, across six elements built to feel like a game."
+  },
+  {
+   "id": 4,
+   "narration": "Every creature was redrawn from its own lore, in a glossy Flash-era style."
+  },
+  {
+   "id": 5,
+   "narration": "When the art drifted, like plants turning into muscle men, the prompts learned about bodies, and forty-eight forms were rerolled."
+  },
+  {
+   "id": 6,
+   "narration": "Next step in Flayel: the founder approves the sheets, and the new art goes into the game."
+  }
+ ]
+}

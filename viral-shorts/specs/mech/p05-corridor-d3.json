@@ -1,0 +1,20 @@
+{
+ "id": "p05-corridor-d3",
+ "idea": "corridor",
+ "series": "Booby Trap Run",
+ "format": "trap-corridor",
+ "engine": "mech",
+ "account": "mech",
+ "day": 3,
+ "title": "10 Balls. 6 Traps.",
+ "caption": "Blades, crushers, trapdoors 🪓 Pick your ball before they start 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 750291
+}

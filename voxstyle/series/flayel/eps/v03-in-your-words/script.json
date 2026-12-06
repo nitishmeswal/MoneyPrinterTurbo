@@ -1,0 +1,49 @@
+{
+ "title": "IN YOUR WORDS",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "v03",
+ "kind": "vision",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Flayel keeps the founder's raw words next to the structured vision ('In your words' in every MCP project and draft). The quote on screen is the founder's real Neondoku draft.",
+ "hot": [
+  "weird",
+  "words",
+  "exact",
+  "messy"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "When an AI summarizes your idea, it sands off the weird parts."
+  },
+  {
+   "id": 2,
+   "narration": "And the weird parts are usually the idea."
+  },
+  {
+   "id": 3,
+   "narration": "So Flayel keeps two things. The clean version, and your exact words."
+  },
+  {
+   "id": 4,
+   "narration": "Like this one, spoken into Flayel. Neon colour sudoku, where a beam of light crosses out the number."
+  },
+  {
+   "id": 5,
+   "narration": "Messy. Specific. Impossible to fake."
+  },
+  {
+   "id": 6,
+   "narration": "Every AI that reads your project gets both, so it builds your idea, not a safer copy of it."
+  },
+  {
+   "id": 7,
+   "narration": "Keep your words. Keep your idea."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "p05-corridor-d1",
+ "idea": "corridor",
+ "series": "Booby Trap Run",
+ "format": "trap-corridor",
+ "engine": "mech",
+ "account": "mech",
+ "day": 1,
+ "title": "Which Ball Survives?",
+ "caption": "Blades, crushers, trapdoors 🪓 Pick your ball before they start 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 750097
+}

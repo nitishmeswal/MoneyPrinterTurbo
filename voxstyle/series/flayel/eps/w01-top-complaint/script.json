@@ -1,0 +1,45 @@
+{
+ "title": "THE #1 COMPLAINT",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "w01",
+ "kind": "pain",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "arXiv 2603.25220 'Beyond Benchmarks: How Users Evaluate AI Chat Assistants': N=388; context loss was the most commonly cited problem for ChatGPT.",
+ "hot": [
+  "context",
+  "gone",
+  "once",
+  "losing"
+ ],
+ "project": null,
+ "score": null,
+ "src": "arXiv 2603.25220 (2026), 388 chatbot users",
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Researchers asked three hundred and eighty-eight people what goes wrong with their AI chatbots."
+  },
+  {
+   "id": 2,
+   "narration": "For ChatGPT, the problem they named most was losing context."
+  },
+  {
+   "id": 3,
+   "narration": "You explain your project. The chat gets long, or you open a new one. And it's gone."
+  },
+  {
+   "id": 4,
+   "narration": "Flayel keeps that context outside the chat, in your project's memory."
+  },
+  {
+   "id": 5,
+   "narration": "Any new chat can start with it, in one tap."
+  },
+  {
+   "id": 6,
+   "narration": "The most common AI complaint has a fix. Remember once."
+  }
+ ]
+}

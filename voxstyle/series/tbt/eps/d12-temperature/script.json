@@ -1,0 +1,56 @@
+{
+ "title": "THE CREATIVITY DIAL",
+ "series": "TOKEN BY TOKEN",
+ "day": 12,
+ "level": 2,
+ "format": "UNDER THE HOOD",
+ "fmt": "H",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Sampling: softmax(logits / T); T->0 = greedy. Top-p (nucleus) sampling, Holtzman et al. 2019. Probabilities on screen are ILLUSTRATIVE. Our harness used top_p 0.95.",
+ "hot": [
+  "dial.",
+  "dice.",
+  "Temperature",
+  "temperature",
+  "zero:",
+  "flatten.",
+  "soup.",
+  "top",
+  "P:"
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Ask an AI the same question twice, get two different answers. It's not moody. It's a dial."
+  },
+  {
+   "id": 2,
+   "narration": "The model scores every possible next token. The sky is: blue, seventy percent. Clear, twenty. Falling, one percent."
+  },
+  {
+   "id": 3,
+   "narration": "Then it rolls weighted dice. That's sampling, and temperature decides how weighted the dice are."
+  },
+  {
+   "id": 4,
+   "narration": "Temperature zero: always pick the top choice. Predictable, repeatable. Great for code and facts."
+  },
+  {
+   "id": 5,
+   "narration": "Turn it up, and the odds flatten. Long shots get picked more often. More creative, more surprising."
+  },
+  {
+   "id": 6,
+   "narration": "Crank it too high, and you get word soup."
+  },
+  {
+   "id": 7,
+   "narration": "There's a second knob, called top P: only roll among the likeliest tokens that add up to, say, ninety-five percent. It cuts off the weird tail."
+  },
+  {
+   "id": 8,
+   "narration": "Coding? Keep it low. Brainstorming? Turn it up. Day thirteen: why AI lies to your face."
+  }
+ ]
+}

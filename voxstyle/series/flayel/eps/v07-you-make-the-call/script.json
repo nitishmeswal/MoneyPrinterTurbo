@@ -1,0 +1,50 @@
+{
+ "title": "YOU MAKE THE CALL",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "v07",
+ "kind": "vision",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Flayel's decisions bucket; the decision on screen is from Flayel's own context ('The browser gets no configuration; everything goes through the BFF').",
+ "hot": [
+  "options",
+  "believe",
+  "decides",
+  "decided",
+  "call"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "AI will give you ten options in ten seconds."
+  },
+  {
+   "id": 2,
+   "narration": "It will not tell you which one you believe in."
+  },
+  {
+   "id": 3,
+   "narration": "That call is yours. The founder decides."
+  },
+  {
+   "id": 4,
+   "narration": "Flayel writes your calls down, as decisions, in your project's memory."
+  },
+  {
+   "id": 5,
+   "narration": "Like this one, from Flayel's own. The browser gets no configuration. Everything goes through the server."
+  },
+  {
+   "id": 6,
+   "narration": "Next time any AI suggests the opposite, it already knows what you decided."
+  },
+  {
+   "id": 7,
+   "narration": "Let AI advise. You make the call."
+  }
+ ]
+}

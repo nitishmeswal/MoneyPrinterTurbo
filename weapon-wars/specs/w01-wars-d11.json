@@ -1,0 +1,37 @@
+{
+ "id": "w01-wars-d11",
+ "idea": "wars",
+ "series": "Weapon Wars",
+ "engine": "wars",
+ "account": "wars",
+ "day": 11,
+ "title": "Final 4",
+ "caption": "Every loser is wiped off the wheel ❌ 4 weapons left. Who's your pick to win it all? 👇",
+ "hashtags": "#dailysensory #weaponwars #pixelart #satisfying #whowins",
+ "a": "morning-star",
+ "b": "frost-spear",
+ "alive": [
+  "morning-star",
+  "reaper-scythe",
+  "frost-spear",
+  "plasma-saber"
+ ],
+ "out": [
+  "railgun",
+  "flintlock",
+  "viking-axe",
+  "thunder-hammer",
+  "glitch-sword",
+  "trident",
+  "alien-dagger",
+  "katana",
+  "chainsaw",
+  "war-mallet"
+ ],
+ "seed0": 881441,
+ "result": {
+  "winner": "morning-star",
+  "loser": "frost-spear",
+  "seed": 885247
+ }
+}

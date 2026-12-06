@@ -1,0 +1,18 @@
+{
+ "tool": "log_session",
+ "args": {
+  "project_id": "92528895-5f76-4c47-9366-e72de064cd51",
+  "summary": "[BRAIN 4/7 · PROMPT + FIGHT RULES that worked on this project] Photoreal superhero fights on Z-Image -> LTX-2.5 work when each clip is one physical beat and the edit sells the impact. The rules below were each learned from a failed take in this run (see BRAIN 3/7) and are the template for any next fight or crossover short.",
+  "decisions": [
+   "Z-Image still prompts: framing + moment FIRST, then the cast text, the place and the look LAST; close-ups use the upper-body cast text, or the model pulls back to a posed full-body figure.",
+   "Stage an impact as its aftermath (lying in a crushed taxi roof, crumpled at a dented bus); LTX then animates settling glass, dust and a slow roll with believable weight.",
+   "One motion per LTX clip, 3-5 s, cut on the impact; shake, flash and the hit sound go in the edit.",
+   "Never write 'black smoke' near a face that must stay readable: LTX engulfs it. Write 'his face stays clear'.",
+   "Flight needs 'body horizontal and both boots off the ground'; 'rockets forward' came out as a run.",
+   "Clean two-shot hit: 'X is launched backwards out of the frame to the right' + 'the hero stays standing firmly on both feet'.",
+   "Hindi voices: '<voice>, speaking Hindi in a strong Indian accent' + Devanagari lines in the prompt (Whisper 0.88-1.00).",
+   "Fix a screen-direction map before writing acts (hero LEFT, villain RIGHT); mirror any clip that breaks it."
+  ],
+  "next_action": "Reuse these rules for Part 2 or any new fight short."
+ }
+}

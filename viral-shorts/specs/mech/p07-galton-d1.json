@@ -1,0 +1,20 @@
+{
+ "id": "p07-galton-d1",
+ "idea": "galton",
+ "series": "1000 Ball Drop",
+ "format": "galton",
+ "engine": "mech",
+ "account": "mech",
+ "day": 1,
+ "title": "Which Bin Gets The Most?",
+ "caption": "Hundreds of balls, one board of pegs 📊 Which bin gets the most? Pick a number 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 770097
+}

@@ -1,0 +1,94 @@
+[
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "6905bb77-6002-435d-b41e-0f4b6b9e0926",
+      "summary": "VIDEO STUDIO BRAIN 1/6: HOW WE WORK (moved from Claude Code memory, 2026-11-25). Why it lives here: Match Match starts 'after completing the video generation pipeline and the human cloning video generator', and this is that pipeline. Studio = repo MoneyPrinterTurbo on the Desktop; every video project is its own folder with a CLAUDE.md that is its pipeline briefing. HOW THE FOUNDER WORKS: says 'loop until it works'; reviews every video 'brutal but honest'; wants a distinct concept and visual language per video, never one template recoloured; names AI-slop tells and hates them (cuts inside a clip, jitter, blur, neon AI-template UI, 'too Claude-like'); wants honest feasibility, a time estimate up front and a partial cut early (a 5 h render with no preview was frustrating); wants a live progress view, not log spam; keeps old versions in their own folders to compare. MACHINE: RTX 5070 12 GB, 32 GB RAM, C: NVMe holds models/ComfyUI/envs in C:\\AI; D: is a slow laptop HDD (one Z-Image step 486 s from D: vs 1.2 s from C:), so D: holds raw/output only. PATH ffmpeg is a 2013 build; use the venv imageio-ffmpeg 7.1. Never edit source with PowerShell Set-Content (it broke UTF-8). PROCESS THAT WORKS: brief -> new folder + CLAUDE.md -> specs/catalog in code -> stills or contact sheets reviewed before long GPU renders -> automatic QC per take -> render -> founder review -> new rules written back into CLAUDE.md and memory.",
+      "decisions": [
+        "Every video project is its own folder with a CLAUDE.md pipeline briefing",
+        "A new version goes in a new folder; never overwrite a version the founder may compare",
+        "Review stills/contact sheets before any long GPU render, and give a time estimate first",
+        "Original IP only: parody genres, never copy characters, names, art or music",
+        "Models and Python envs live on C:\\AI (NVMe); bulk raw files on D:"
+      ],
+      "next_action": "Read BRAIN 2-6 in order before any video work: 2 short-form accounts, 3 story shows, 4 photoreal AI video, 5 motion and brand films, 6 the human-clone video maker (selfcast)"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "6905bb77-6002-435d-b41e-0f4b6b9e0926",
+      "summary": "VIDEO STUDIO BRAIN 2/6: SHORT-FORM ACCOUNTS. 11-09 instavideos/: six niche accounts x 20 shorts from the founder's Shorts Studio Playbook (21 days / 30 posts per account, then scale, pivot or kill). Deterministic physics sims with seed search, brute-force-verified tricks, synthesized audio, one watermark @daily.sensory. 11-10 'DAY n' numbering per series; first posts ~3k views each. 11-12 Stop Green went viral (Stroop and Spike Wall too) -> viral-shorts/: 30 ideas x 5 days (interactive pause-to-play i01-i14, real physics mechanisms p01-p16 in pymunk). 11-14 interactive reels outperform -> Break The Vault brick breaker; the founder rejected the neon 'too Claude-like' look -> real retro arcade (270x480 pixel canvas x4, Press Start 2P, CRT, chiptune, imperfect human motion). Weapon Wars: elimination wheel of 14 pixel weapons over 13 days. 11-15 daily-posts/<date>/ folders with numbered copies + captions.txt. 11-16 commenters complained about the restart delay -> every post goes through daily-posts/seamless.py (cut the still tail, 0.4 s dissolve into the opening, equal audio/video length). 11-17 viewers beat stop-on-green -> refresh colours (black/purple/orange) and speed only, never titles or concept. 11-17 new series: physics-vault Fibonacci fruit cuts, blender-fusion 'Blend It' (Blender 4.5 portable in D:\\tools), chemistry-lab account, 1000 Rings meme sounds, ASMR trap gauntlet. Render recipe: Chrome gl angle, x264 ultrafast raw, NVENC finish, ~33 s + 14 s per short.",
+      "decisions": [
+        "Interactive and physics formats win; the Playbook numbers decide scale, pivot or kill",
+        "Every posted short loops seamlessly (daily-posts/seamless.py)",
+        "Game-like videos use a real retro-arcade look, never neon AI UI",
+        "A series refresh changes palette and speed only",
+        "Real images only from free-licensed Wikimedia Commons files"
+      ],
+      "next_action": "When the founder reports day-21 numbers, make 5 variants of each winner, changing one thing at a time"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "6905bb77-6002-435d-b41e-0f4b6b9e0926",
+      "summary": "VIDEO STUDIO BRAIN 3/6: STORY SHOWS (how the look evolved). 11-16 PAST DUE (pastdue/): 12-15 min pixel sci-fi comedy built on the founder's own Rick-and-Morty S9 subtitle study (craft notes in BIBLE Part 1), edge-tts voices (throttles ~8 lines/min). Same day DOOM NOTE (doomnote/): Death Note parody 'what if' sketches; the founder asked for 'not pixelated', then called the procedural cel art 'so bad'. 11-17 KNOWN ISSUES (knownissues/): 12 x 10 min cartoon sci-fi comedy (the universe shipped unfinished), FLUX-painted art, plain-text episode scripts, sprite sheets with hand-set mouths; the whole season rendered, ~2 min to re-render an episode. 11-21 SPARE (spare/): six Instagram collage refs -> riso/zine/halftone sticker look, darker adult comedy, 10 x 10 min; drawn lip-sync mouths dropped (they landed on cheeks) -> paper-puppet bobbing. 11-22 the founder moved 'real' series to photoreal video (BRAIN 4). LESSONS: drafts run 20-25% short (10 min needs ~1,250-1,420 words / 150-190 lines); character sheets drift (outfits, extra people) -> candidate grids and a human pick; FLUX from the D: HDD was slow; only one FLUX job fits a 12 GB card.",
+      "decisions": [
+        "Original shows only: genre parody, never R&M or Death Note characters, portals, catchphrases or plots",
+        "Each show keeps its own look and never falls back to another show's style",
+        "Write ~1,300-1,450 words of dialogue per 10 minutes",
+        "Photoreal LTX video supersedes cartoon looks for live-action-style series"
+      ],
+      "next_action": "Get the founder's verdict on the Known Issues and SPARE looks before any season 2"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "6905bb77-6002-435d-b41e-0f4b6b9e0926",
+      "summary": "VIDEO STUDIO BRAIN 4/6: PHOTOREAL AI VIDEO. 11-22 realdrama/: viral 'AI Drama' style web series, show POWER LEVEL: 4 (shonen parody). v1 (Wan 2.2 + edge-tts) had no lip-sync; the founder asked for audio generated by the video model itself -> LTX-2.5 22B distilled NVFP4 (video + audio in one pass) + Z-Image stills + Qwen-Image-Edit-2511 face pass, headless ComfyUI on C:\\AI, graphs built in code (realdrama/engine/comfy.py). Cost: 150-270 s of GPU per 4-7 s clip (~23.5 s per second of video); 1280x704 tops out at ~7 s on 12 GB. HARD-WON: the models ADD whatever a prompt names, even negated ('no banner', 'keep the glasses') -> describe only what is there; never write 'tripod' or 'camera' in realism rules; invented cuts and extra people when an action implies someone off screen -> write 'alone in the frame'; the 3 Hz jitter was our VAEDecodeTiled temporal_size=16 (now 64/16); Whisper checks every clip against the script. ep02 (9:58) delivered 11-23. 11-22 animalcam/: 'ranking the funniest AI dog videos' doorbell/CCTV/bodycam looks, 5->1, all sound in-clip. 11-24 memelive/: 53 famous animal memes brought to life (9:44); per-take QC (invented cut, decode pulse, blur drift, flicker, wobble) + 6-frame sheets; ~1 in 4 takes reclipped; 77 takes took ~5 h.",
+      "decisions": [
+        "For fiction the video model generates the dialogue audio (no TTS)",
+        "Positive-only prompts; realism text is versioned so approved takes re-render byte-identical",
+        "Automatic per-take QC + frame sheets before any cut",
+        "Never send test jobs to the founder's personal ComfyUI (port 8188)"
+      ],
+      "blockers": [
+        "Speed: a 22B model streamed on a 12 GB card, and render-all-then-review burns GPU hours"
+      ],
+      "next_action": "Upgrades not started yet: preview-then-final pass, shot linter, character LoRAs, SeedVR2 restore, automatic face check"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "6905bb77-6002-435d-b41e-0f4b6b9e0926",
+      "summary": "VIDEO STUDIO BRAIN 5/6: MOTION AND BRAND FILMS (Remotion). 11-04 launch films modelled on a Teamble launch (beat-cut kinetic type, clicking cursor, 3D-tilted UI cards) for Flayel and RecapHub; the founder makes the music with Gemini; sync uses a real beat grid (beatmap.py) and breakdowns are spliced out (musicedit.py) so energy never dips. Flayel films: cream stage, small bird badge always on, one shiny-bird sting at the problem-to-Flayel turn, word-by-word white caption pill, a distinct concept per film, flayel.com only; 11-14 twenty films from real footage of live flayel.com (never writing to its database). RecapHub (client EventLabs): a film for EVERY topic in a brief, not samples; real recordings over drawn mocks; v1/v2 kept, v3 in recaphub-promo/ with the EventLabs x RecapHub brand (off-white, League Spartan/Ubuntu, deep-blue highlight, one orange CTA, no violet or glow). 11-21 design-work/: 30 reference shorts + STYLEBOOK.md (hooks, animation, b-roll, cuts); the founder loved the liquid morph -> an 'organic beat-morph' series where every beat springs the picture into a new state. 11-21/22 beat-films v1, then v2 after 'all videos have the same animation': same beat sync, a distinct visual world per song.",
+      "decisions": [
+        "Per-beat state changes are the default motion language",
+        "Each film or song gets its own visual world; never one shared scene pool",
+        "Real product footage beats drawn UI mocks",
+        "A client brief gets one film per topic"
+      ],
+      "next_action": "For any polished custom video, read design-work/STYLEBOOK.md first and build from motion/src/kit.tsx"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "6905bb77-6002-435d-b41e-0f4b6b9e0926",
+      "summary": "VIDEO STUDIO BRAIN 6/6: SELFCAST, THE HUMAN-CLONE VIDEO MAKER (the bridge into Match Match). 11-24/25 selfcast/: the founder is camera shy and wants vlogs and reels starring a faithful AI version of the founder, in the founder's own voice, on any background photo, from a script or an idea; long term it helps them overcome camera shyness. Rejected toyxyz_RGBMocap (skeleton only, no identity, 78 GB, tested on a 5090). Built the capture studio (selfcast/capture, run.cmd -> localhost:8765): a director that speaks English or Hindi, auto-shoots when head angle + expression + framing targets hold (MediaPipe face and pose, local), keeps the sharpest of a 5-frame burst, records movement clips and raw-PCM voice with Windows voice processing off, grades every take (light level, evenness, backlight, sharpness, face size, eyes; voice level, SNR, clipping, hum; Whisper large-v3-turbo checks reads of the English/Hindi/Hinglish scripts) and says what to fix. Plans: full calibration (65 steps), quick refresh, lighting set, voice only; every take is tagged with lighting and outfit. Claude skill selfcast-director reruns captures per video brief. The library is biometric and stays on the PC, never in Flayel. Generation plan: hero refs + ArcFace yardstick -> hook-first script in 3-6 s beats -> the founder's own voice -> Qwen-Edit puts the founder into the background -> LTX-2.5 image+audio lip-sync -> QC -> edit. Draft idea in Flayel: next, let other AI models drive a controllable body through this calibrator to make real-looking YouTubers and vloggers.",
+      "decisions": [
+        "Identity comes from photos + voice, not motion capture",
+        "The voice must be the founder's own (clone or self-recorded)",
+        "Biometric capture data never leaves the PC",
+        "Generation starts only after a real calibration session is reviewed"
+      ],
+      "blockers": [
+        "First real calibration with the Kreo Owl webcam not done yet (tested with a fake camera only)"
+      ],
+      "next_action": "Founder runs Full calibration in the studio; Claude reviews the library, picks hero refs, then makes a 15 s test reel with face-match scores"
+    }
+  }
+]

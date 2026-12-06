@@ -1,0 +1,56 @@
+{
+ "title": "SIX WAYS TO THINK",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "e03",
+ "kind": "flayel",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "flayel-api app/domain/personalities.py: six memory personalities with these taglines (paraphrased closely). Projects pick which buckets they run.",
+ "hot": [
+  "Launcher",
+  "Explorer",
+  "Grower",
+  "Scaler",
+  "Artisan",
+  "Operator",
+  "lenses"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Should an AI think about your project like a cofounder, or like an accountant?"
+  },
+  {
+   "id": 2,
+   "narration": "Flayel says: you pick. Every project gets memory personalities."
+  },
+  {
+   "id": 3,
+   "narration": "The Launcher keeps it small and shipping, and flags anything that delays your first sale."
+  },
+  {
+   "id": 4,
+   "narration": "The Explorer protects your momentum, and tells you when an experiment gets real interest."
+  },
+  {
+   "id": 5,
+   "narration": "The Grower asks one thing. Does this keep customers longer, or earn more from each one?"
+  },
+  {
+   "id": 6,
+   "narration": "The Scaler asks what would make it ten times bigger. The Artisan hunts rough edges that cost trust."
+  },
+  {
+   "id": 7,
+   "narration": "And the Operator finds the work you repeat for every client, the part to automate."
+  },
+  {
+   "id": 8,
+   "narration": "Same project. Six lenses. You choose how your memory thinks."
+  }
+ ]
+}

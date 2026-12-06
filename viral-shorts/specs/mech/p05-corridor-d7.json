@@ -1,0 +1,26 @@
+{
+ "id": "p05-corridor-d7",
+ "idea": "corridor",
+ "series": "Booby Trap Run",
+ "format": "trap-gauntlet",
+ "engine": "mech",
+ "account": "mech",
+ "day": 7,
+ "title": "12 Traps. Pick Your Ball",
+ "caption": "10 balls, 12 traps 🪚 Sound ON for every saw and crusher 🎧 Pick your ball before they start, who survives? 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 750679,
+ "asmr": true,
+ "avoid": [
+  "LIME",
+  "BLUE",
+  "ORANGE"
+ ]
+}

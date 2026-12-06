@@ -1,0 +1,56 @@
+{
+ "title": "WHY AI RUNS ON GAMING CHIPS",
+ "series": "TOKEN BY TOKEN",
+ "day": 8,
+ "level": 1,
+ "format": "EXPLAINED",
+ "fmt": "E",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Ryzen 5 7600X: 6 cores. RTX 5070: 6,144 CUDA cores, 12 GB GDDR7 (NVIDIA spec). Measured 2026-11-27: qwen3:8b on CPU 6.5 tok/s; 9.2B Q4_K_M on GPU ~30 tok/s.",
+ "hot": [
+  "video",
+  "games.",
+  "six",
+  "army.",
+  "6,144",
+  "matrix",
+  "multiplication.",
+  "thirty.",
+  "GPUs,"
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "The most valuable chips in the AI race were built to draw video games."
+  },
+  {
+   "id": 2,
+   "narration": "A CPU is a few genius workers. My PC's processor has six cores. Each one is fast, and does one task after another."
+  },
+  {
+   "id": 3,
+   "narration": "A GPU is an army. My RTX 5070 has six thousand one hundred forty-four cores. Each one is simple, but they all work at the same time."
+  },
+  {
+   "id": 4,
+   "narration": "Games needed that to colour millions of pixels at once. Turns out AI needs the exact same thing."
+  },
+  {
+   "id": 5,
+   "narration": "Because an LLM is mostly one operation: multiplying giant grids of numbers. Matrix multiplication. Millions of tiny independent sums. Perfect for an army."
+  },
+  {
+   "id": 6,
+   "narration": "On my PC, an 8 billion model on the CPU wrote about six tokens a second. A 9 billion model on the GPU? About thirty."
+  },
+  {
+   "id": 7,
+   "narration": "That's why companies fight over GPUs, why data centers are built around them, and why Nvidia became one of the most valuable companies on Earth."
+  },
+  {
+   "id": 8,
+   "narration": "Day nine: the real limit isn't speed. It's memory."
+  }
+ ]
+}

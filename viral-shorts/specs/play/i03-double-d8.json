@@ -1,0 +1,33 @@
+{
+ "id": "i03-double-d8",
+ "idea": "double",
+ "series": "Double Stop",
+ "format": "double",
+ "engine": "play",
+ "account": "play",
+ "day": 8,
+ "title": "Can You Do Both?",
+ "caption": "Two bars, one pause ⏸️ Both have to be green on the same frame. Did you get one? 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 230776,
+ "speedMul": 1.75,
+ "look": {
+  "bg": "#050506",
+  "bg2": "#1A0B26",
+  "glow": "rgba(255,138,28,0.10)",
+  "accent": "#FF8A1C",
+  "needle": "#FF8A1C",
+  "trackBar": [
+   "#3D1660",
+   "#1C0930",
+   "rgba(155,80,230,0.85)"
+  ]
+ }
+}

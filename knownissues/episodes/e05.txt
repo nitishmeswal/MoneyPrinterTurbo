@@ -1,0 +1,242 @@
+TITLE A Case of the Mondays
+NUM 5
+
+# ---------------------------------------------------------------- art
+BG street_dawn: a quiet English suburban terraced street at grey dawn, street lamps still on, bedroom lights coming on in the brick houses, wheelie bins on the pavement, drizzle, a milk float
+BG meeting: a glass-walled corporate meeting room floating in a starry void, a very long white table with identical chairs, a wall screen showing a calendar grid packed solid with coloured blocks, a tray of untouched pastries, a potted plant
+BG callcentre_day: a cramped grey open-plan call centre in the daytime, rows of tiny cubicles with headsets and monitors, a wall clock, a whiteboard of targets, a sad office plant, strip lights
+INS merged: a suburban street where five versions of the same morning overlap at once, translucent duplicate commuters, five overlapping suns in the sky, five milk floats, cars arriving and leaving at the same time, chaotic double-exposure effect
+INS gap: a wall calendar screen completely packed with coloured meeting blocks except for one single empty white square that glows softly
+
+GUEST monday | en-US-EricNeural | -6% | -12Hz | a glum tired character shaped like a large grey square page torn from a calendar, with a weary face, baggy eyes, thin arms and legs, a crooked tie and a small briefcase
+
+# ---------------------------------------------------------------- script
+@ street_dawn sad
++ halloran@0.5
+[sfx ring]
+halloran/grump: Maureen. It's happened again.
+@ garage_night =
++ benny@0.45
+[sfx ring]
+benny/grump: No. No, it was Sunday a minute ago. I was in the middle of it.
+@ kitchen =
++ deb@0.3 todd@0.7
+deb/grump: Don't. I've been awake since Saturday. For me this is still one long Friday with blood on it.
+todd/explain: Monday! Fresh week, fresh funnel. I love a Monday.
+deb: That's because you've nowhere to be.
+todd: Exactly. They can't hurt me.
+[title]
+
+@ garage_day office
++ benny@0.3 juno@0.7 patch@0.5
+benny: Why does it feel like that? It's a day. It's the same length as the others.
+juno: Known issue number two. Mondays.
+benny/shock: It's on the list?
+juno/explain: It's a loading fault. Monday starts before the weekend's finished closing. The dread is a memory leak. It was fine in testing.
+benny: You tested Monday?
+juno: We tested one. It was a bank holiday.
+patch/explain: Fun fact! Monday is the third most complained-about thing in the universe. After wasps, and "my father".
+benny: But nobody filed a ticket.
+patch: No! They just said it to each other, by a kettle. For centuries!
+benny: So fix it.
+juno: I can't fix it. I can deprecate it.
+benny: Meaning?
+juno/explain: Monday. Remove from week.
+[sfx beep]
+[screen THIS WEEK | Sunday | Tuesday | Wednesday | Thursday | Friday | Saturday]
+benny/shock: You deleted Monday. Just like that.
+juno: Six-day week. You're welcome. What's the number?
+[screen CUSTOMER SATISFACTION | 22% | Ticket #1 : OPEN]
+juno: Twenty-two. I'll take it.
+patch/explain: Reminder! Every fix moves the problem somewhere else.
+juno/grump: It's a day, Patch. Where's it going to go?
+
+[card the next morning]
+@ street_dawn sad
++ halloran@0.5
+[sfx ring]
+halloran/grump: Maureen. It's doing it on a Tuesday now.
+@ garage_day office
++ benny@0.3 juno@0.7 patch@0.5
+benny/grump: It's moved. Tuesday feels exactly like Monday.
+juno: Hm. So the dread isn't in the day. It's attached to whichever day comes first.
+benny: So what do we do?
+juno/explain: Tuesday. Remove.
+[sfx beep]
+[card the next morning]
+@ street_dawn =
++ halloran@0.5
+[sfx ring]
+halloran/grump: Maureen. It's Wednesday, and I can feel it in my knees.
+@ garage_day =
++ benny@0.3 juno@0.7 patch@0.5
+benny/grump: Wednesday.
+juno: Remove.
+[sfx beep]
+[card the next morning]
+@ street_dawn =
++ halloran@0.5
+halloran/grump: Maureen. I've stopped setting the alarm. It finds me anyway.
+@ garage_day =
++ benny@0.3 juno@0.7 patch@0.5
+benny/grump: Thursday.
+patch/shock: Not Thursday! Thursday is bins! And it's Abe's day off!
+juno/grump: Abe had one in episode two.
+[sfx beep]
+[screen THIS WEEK | Friday | Saturday | Sunday]
+juno: There. A three-day week. Friday, then the weekend. Nobody dreads a Friday.
+
+@ meeting office
++ plinth@0.4 aide@0.72
+plinth: Let's begin. This is the Monday stand-up.
+aide: There's no Monday, Mr Plinth.
+plinth: Then where are we standing?
+aide: Marrow's removed four days. Every recurring meeting in the universe needs a new slot.
+plinth/shock: How many is that?
+aide: All of them, sir.
+plinth/explain: Fine. Move the Monday stand-up to Friday. And the Tuesday sync. And the Wednesday retro. And the Thursday pre-meeting for the Monday stand-up.
+aide: They all overlap.
+plinth: Then we'll need a meeting about that. Put it on Friday.
+[ins gap 3.0]
+aide: Sir. There's a gap. Friday, two till three. There's nothing in it.
+plinth/shock: Nothing?
+aide: It's just empty.
+plinth: I've never seen one. What does one do in it?
+aide: I think you just have it, sir.
+plinth: Could we take it offline?
+aide: It is offline, sir. That's what it is.
+plinth/explain: Then let's circle back to it.
+aide: You can't circle back to a gap. You'd be in it.
+
+@ callcentre_day cozy
++ benny@0.5
+benny/explain: Thank you for calling PrintWell. Have you tried being nice to it?
+caller: When will the engineer come?
+benny: Monday.
+caller: There isn't a Monday.
+benny/shock: Oh. Then he's not coming.
+@ kitchen cozy
++ deb@0.25 todd@0.6
+deb/grump: The rota says I'm on Monday to Thursday. Those don't exist. So I've been on shift for three Fridays in a row, which is apparently one week.
+todd: When's payday?
+deb: Last Thursday of the month.
+todd/shock: There aren't any Thursdays.
+deb: Then nobody's been paid since March.
+todd: And the bins?
+deb/grump: Tuesday.
+[beat 1.0]
+todd: I did wonder about the smell.
+
+@ street chaos
++ benny@0.3 juno@0.6 halloran@0.85
+benny: Everyone's stopped working. It's always nearly the weekend. The whole country's put its coat on.
+halloran/grump: I rang the council about the bins. They said they'd look at it Monday. I said there isn't one. They said, "Lovely, then we won't."
+[enter priya@0.1]
+priya/explain: I've sold nothing but celebration cake for a week. Nobody's celebrating. They just feel like they should be.
+benny: How's that going?
+priya: A man cried into a caterpillar cake. He said it was the wrong sort of nearly.
+juno: It's still better than dread.
+benny: Is it? Look at them.
+juno/shock: Hm. Friday's gone grey. Why has Friday gone grey?
+[sfx beep]
+juno/shock: Oh, that's not good.
+benny: What?
+juno/explain: I didn't delete the days. There's no delete. I merged them.
+benny: Merged them into what?
+juno: Friday.
+[music chaos]
+[ins merged 3.4]
+
+@ callcentre_day =
++ benny@0.5
+[sfx ring]
+[sfx ring]
+benny/shock: PrintWell support, please hold. PrintWell support, please hold. Why have I got five calls?
+caller: I'm ringing about Monday's problem.
+benny: It's Friday!
+caller: It's all of them, dear. I've had breakfast five times. I'm exhausted, and I'm very full.
+@ ward =
++ deb@0.4
+deb/grump: I am starting a shift, finishing a shift, and in the middle of three others. I've clocked off twice and I'm still here. I've met myself in the corridor. She looks awful.
+@ street =
++ halloran@0.5
+halloran/grump: I have put the bins out five times this morning. They've not been collected. I have been ignored on five separate occasions, at once.
+@ kitchen =
++ todd@0.5
+todd/explain: Five days in one! Five times the output! This morning I did nothing five times. Do you know how hard that is? You have to really commit.
+
+@ meeting tense
++ plinth@0.4 aide@0.72
+aide: Mr Plinth? It's three o'clock. The gap's over.
+plinth: I looked into it.
+aide: Into the gap?
+plinth/explain: There was nothing in it. No agenda. No actions. And the gap looked back. I thought, "Who is Plinth, without a ten o'clock?"
+aide: And who is he, sir?
+plinth: I don't know. But I think he likes soup.
+aide/shock: They're restoring the calendar. All the meetings are coming back.
+plinth: All of them?
+[beat 1.2]
+plinth: Keep the gap. Call it "Meeting with Gap". Mark it confidential.
+
+@ garage_night sad
++ benny@0.32 juno@0.68
+juno: I can put them back. All five. Monday comes back with them.
+benny: And the dread?
+juno/grump: I moved it four times. It followed. I can't find where it's kept.
+benny: I don't think it was ever in the day.
+juno: Then where?
+benny: Friday was fine when it ended. It went wrong when it didn't. Maybe it's the same thing. Monday isn't bad. It's just the proof.
+juno: Of what?
+benny: That it all starts again, and it's the same. It was never the day. It was that the day came back.
+[beat 1.6]
+juno: I can't patch that.
+benny: No.
+juno/grump: I could make every week different. Random. New colours.
+benny: You'd get used to it by Wednesday.
+juno: There isn't a Wednesday.
+benny: Put them back, Juno.
+[sfx beep]
+[screen THIS WEEK | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday]
+
+[card Monday]
+@ street_dawn cozy
++ halloran@0.5
+[sfx ring]
+halloran/grump: Maureen. It's back.
+[beat 0.8]
+halloran: Bins tomorrow, though.
+@ garage_day cozy
++ benny@0.35 juno@0.7
+[sfx ring]
+benny/grump: Ugh.
+juno: Still there?
+benny: Yeah. I moved the bike, though.
+juno/shock: You moved the bike.
+benny/explain: And I'm not getting the same bus. And I'm having breakfast at the bakery, because someone said coffee, and I said "can it be a Monday".
+juno: Why a Monday?
+benny: So there's something in it that wasn't there last week.
+[screen CUSTOMER SATISFACTION | 15% | Ticket #1 : OPEN]
+juno/grump: I removed four days from the calendar and you went down. You moved a bicycle and you went up.
+benny: I know. It's fine.
+juno: Don't.
+
+@ bakery cozy
++ benny@0.3 priya@0.7
+priya: You came. On a Monday. Nobody comes on a Monday. I do the accounts on a Monday.
+benny: I moved a bike for this.
+priya: Is that a saying?
+benny/explain: It is now.
+priya: What does it mean?
+benny: It means it took me five years, and it was in my way the whole time.
+priya/explain: That's most things. White or brown?
+
+@ recycle_bin sneaky
++ monday@0.3 pluto@0.55 reg@0.82
+monday: They put me back. I was only in here a week. I'd just found a chair.
+pluto/grump: At least they wanted you back.
+monday: They don't want me. They need me. It's worse. Everybody groans when I come in. I'm only first. Somebody's got to be first.
+pluto: I was ninth. It's no better.
+reg/explain: Cup of tea before you go?
+monday: Have I got time?
+reg: You're Monday, mate. You're always early.
+[end]

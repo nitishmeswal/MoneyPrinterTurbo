@@ -1,0 +1,58 @@
+{
+ "title": "FAST BRAIN, SLOW BRAIN",
+ "series": "TOKEN BY TOKEN",
+ "day": 16,
+ "level": 3,
+ "format": "EXPLAINED",
+ "fmt": "E",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Bat-and-ball: Frederick 2005 CRT, popularised by Kahneman, Thinking, Fast and Slow (2011). OpenAI o1 (Sep 2024), DeepSeek-R1 (Jan 2025): RL on verifiable tasks. Our local model lists the 'thinking' capability (ollama show).",
+ "hot": [
+  "ten",
+  "cents,",
+  "five",
+  "cents.",
+  "System",
+  "1,",
+  "2,",
+  "thinking",
+  "tokens:",
+  "o1",
+  "R1"
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "A bat and a ball cost a dollar ten. The bat costs a dollar more than the ball. How much is the ball? If you said ten cents, your fast brain just fooled you."
+  },
+  {
+   "id": 2,
+   "narration": "It's five cents. Daniel Kahneman made these two modes famous. System 1: fast and instinctive. System 2: slow and deliberate."
+  },
+  {
+   "id": 3,
+   "narration": "A classic LLM is pure System 1. One token after another. No pause, no checking."
+  },
+  {
+   "id": 4,
+   "narration": "Reasoning models change that. Before answering, they write thinking tokens: try a path, check it, backtrack, try again."
+  },
+  {
+   "id": 5,
+   "narration": "OpenAI's o1 and DeepSeek's R1 made this mainstream. Trained with reinforcement learning on problems with checkable answers, like math and code, they learned that thinking longer gets more right."
+  },
+  {
+   "id": 6,
+   "narration": "The cost: more tokens and more time. A model can think for thousands of tokens before giving you one line."
+  },
+  {
+   "id": 7,
+   "narration": "Use thinking for math, code, and planning. For a quick rewrite, System 1 is plenty."
+  },
+  {
+   "id": 8,
+   "narration": "Day seventeen: how a giant model teaches a tiny one."
+  }
+ ]
+}

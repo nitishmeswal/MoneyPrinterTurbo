@@ -1,0 +1,55 @@
+{
+ "title": "YOUR AI HAS GOLDFISH MEMORY",
+ "series": "TOKEN BY TOKEN",
+ "day": 5,
+ "level": 0,
+ "format": "EXPLAINED",
+ "fmt": "E",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Chat APIs are stateless: the client resends the conversation each turn. Our local model: context length 262,144 tokens (ollama show). ~196k words ~ two novels.",
+ "hot": [
+  "remember",
+  "entire",
+  "forgets",
+  "context",
+  "window,",
+  "window.",
+  "blank",
+  "trick:"
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Your AI doesn't remember you. Not even your last message."
+  },
+  {
+   "id": 2,
+   "narration": "Here's the secret. Every time you hit send, the app sends the entire conversation back to the model, from the very top."
+  },
+  {
+   "id": 3,
+   "narration": "The model reads it all, writes one reply, and forgets everything. No memory between messages."
+  },
+  {
+   "id": 4,
+   "narration": "How much it can read at once is the context window, counted in tokens. The model on my PC holds two hundred sixty-two thousand. About two novels."
+  },
+  {
+   "id": 5,
+   "narration": "Go past the window, and the oldest messages fall off the edge. That's when it forgets what you said an hour ago."
+  },
+  {
+   "id": 6,
+   "narration": "Start a new chat? Window empty. Blank slate. Your project, your vibe, gone."
+  },
+  {
+   "id": 7,
+   "narration": "And those memory features? A trick: the app saves notes about you and quietly pastes them into the window."
+  },
+  {
+   "id": 8,
+   "narration": "Day six: we open the hood."
+  }
+ ]
+}

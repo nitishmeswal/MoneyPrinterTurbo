@@ -1,0 +1,15 @@
+﻿# Shared by every episode of SPARE: recurring props for memory frames, zine slams and title pages.
+INS stall_gold: a crowded market stall table seen from above covered in hundreds of glittering gold necklaces, bangles, earrings and jewelled pendants on deep blue velvet, with red and green bead strings, extremely saturated and busy
+STK frame_gold: one empty ornate baroque gold picture frame with carved scrolls and flowers, seen straight on and filling most of the picture, the area inside the frame is plain pure white
+STK sun: a cute yellow sun toy with a big smiling face and spiky rays
+STK kidney: a cute pink kidney with a tiny smiling face
+STK heart: a shiny red anatomical human heart
+STK stool: a small cobalt blue plastic stool
+STK frog: a small bright green frog sitting
+STK wine: a big glass of red wine
+STK knife: a chef's kitchen knife
+STK pills: a handful of colourful pills and capsules
+STK cherry: a pair of shiny red cherries with a green leaf
+STK star: a chunky five-pointed red star
+STK scissors: a pair of open red scissors
+STK lipstick: a red lipstick with a gold case

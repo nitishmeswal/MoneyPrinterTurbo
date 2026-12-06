@@ -1,0 +1,51 @@
+{
+ "title": "JUST SAY IT",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "e02",
+ "kind": "flayel",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Onboarding works signed out, by voice or typing; draft cards move into the account on sign-up (MCP context: progress). Live voice flow 'Speak your project' fills notes as you talk (flayel.com).",
+ "hot": [
+  "talk",
+  "card",
+  "draft",
+  "account",
+  "saved",
+  "speak"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "The best project ideas show up when you can't type."
+  },
+  {
+   "id": 2,
+   "narration": "On a walk. In the shower. Halfway through a call."
+  },
+  {
+   "id": 3,
+   "narration": "So Flayel lets you just talk. Say what you're building, who it's for, and what's stuck."
+  },
+  {
+   "id": 4,
+   "narration": "It listens, and fills in your project while you speak."
+  },
+  {
+   "id": 5,
+   "narration": "Every idea becomes a draft card. No account needed."
+  },
+  {
+   "id": 6,
+   "narration": "Sign up later, and the cards move into your account. Nothing gets lost."
+  },
+  {
+   "id": 7,
+   "narration": "Talk first. Your idea is already saved."
+  }
+ ]
+}

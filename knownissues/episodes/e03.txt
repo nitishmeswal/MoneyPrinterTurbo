@@ -1,0 +1,224 @@
+﻿TITLE Garbage Collection
+NUM 3
+
+# ---------------------------------------------------------------- art
+BG recycle_bin: an impossibly vast indoor landfill under a dim grey warehouse roof, mountains of single odd socks, old mobile phones, VHS tapes, lost umbrellas, school photographs and forgotten toys stretching to the horizon, a small wooden attendant's hut with a deckchair, hanging industrial lamps
+BG bin_camp: a cheerful shanty camp built from forgotten junk inside a vast dim warehouse landfill, sofas made of old suitcases, fairy lights, a campfire in an oil drum, a hand-painted banner, piles of odd socks
+INS dog: a faded early-2000s family snapshot of a scruffy brown mongrel dog sitting proudly on a chewed television remote on a patterned carpet
+INS conveyor: a huge industrial conveyor belt carrying forgotten objects, odd socks, trophies and old photographs towards a glowing white shredder inside a dark warehouse
+
+GUEST kev | en-AU-WilliamMultilingualNeural | +0% | +4Hz | a fifty-year-old former boy band singer with frosted spiky blond hair, a tight shiny silver jacket, a goatee, a headset microphone and a paunch
+GUEST sandra | en-IE-EmilyNeural | +2% | +0Hz | a relaxed smiling middle-aged woman with wild curly hair, a baggy jumper covered in badges, odd socks and sandals
+
+# ---------------------------------------------------------------- script
+@ garage_day cozy
++ benny@0.35 juno@0.7
+benny: One sock. Every wash. Where do they go?
+juno: Garbage collection. Next question.
+benny: Huh. That's weird. What was my dog called?
+juno: I wasn't on dogs.
+benny: No, I had a dog. Eleven years. Brown. He ate a remote. He had a name. It began with... it had letters.
+[ins dog 2.8]
+benny/shock: Why can't I remember my own dog's name?
+juno/explain: Because nobody's thought about it in seven years. If no one checks on a thing for seven years, the system clears it. Frees up space.
+benny/shock: The universe deleted my dog?
+juno: His name. The dog went earlier. That's a different department.
+[title]
+
+@ kitchen office
++ deb@0.25 benny@0.52 juno@0.8
+benny: Deb. What was the dog called?
+deb: The dog. Oh. It was. He was brown.
+benny: See? It's gone for her too!
+juno/explain: Seven years, nobody checks, it goes in the bin. Socks. Phone numbers. The middle of the national anthem. Everyone you went to primary school with.
+deb: That's not a bug. That's a mercy.
+benny: I want it back.
+juno/grump: It's a name.
+benny: It's the last bit of him that was left, and I let it get binned. I'm filing it.
+juno: You can't file a second ticket.
+benny: Then it's part of the first one.
+[screen CUSTOMER SATISFACTION | 8% | Ticket #1 : OPEN]
+juno/grump: Fine. Get your coat. It's cold in the bin.
+
+@ recycle_bin wonder
++ benny@0.25 juno@0.5 reg@0.8
+benny/shock: It's all socks.
+juno: It's forty per cent socks. The rest is passwords.
+reg/explain: Afternoon! Welcome to the Recycle Bin. Mind the nineties, they're loose.
+benny: Who are you?
+reg: Reg. I'm the attendant. I think. Nobody's ever checked.
+benny: Whose passwords?
+juno: Everyone's. Why do you think you can never remember them? They're here.
+reg/explain: That hill is every umbrella ever left on a train. That one's school French. And that pile is "things you meant to say". Don't touch those. They're still warm.
+juno: We're looking for a dog's name. Deleted about now.
+reg/explain: Names is aisle nine. Past the planets, left at the boy bands.
+[enter pluto@0.12]
+pluto/grump: I was a planet!
+reg: Here we go.
+pluto/grump: Seventy-six years! I had a mnemonic! Then one meeting. One! I wasn't even invited!
+benny: I think about you sometimes.
+pluto/shock: Do you? When?
+benny: ...Now.
+pluto/grump: That doesn't count. That's pity.
+
+@ kitchen sneaky
++ deb@0.3 patch@0.55 todd@0.8
+patch/explain: Alert! Todd has been flagged for collection.
+deb: What?
+patch: Nobody has thought about Todd for seven years. He'll be cleared in four minutes!
+todd/shock: That's ridiculous. People think about me constantly. I'm a thought leader.
+deb/grump: I thought about him yesterday.
+patch/explain: You thought about his washing. That's filed under washing.
+todd/shock: Babe. My hand's gone see-through.
+deb: How do I stop it?
+patch/explain: Easy! Think about him. Specifically, and sincerely, every ninety seconds.
+deb/grump: I've got to sleep at some point.
+patch: That is a conflict of interest, yes!
+[sfx ding]
+deb: Fine. Todd. He has... a face.
+patch: More specific!
+deb: He once ate a candle because it said "vanilla" on it.
+[sfx pop]
+todd/explain: I'm back! And for the record, it also said "dessert".
+deb: It said "desert", Todd. It was a cactus.
+
+@ bin_camp cozy
++ benny@0.2 juno@0.42 kev@0.65 sandra@0.86
+kev/explain: Kev. From Fifth Element. Not the film. The band. We had a number four in Belgium.
+benny: I don't remember that.
+kev: Nobody does! It's brilliant! Do you want to hear the single?
+juno: No.
+kev/explain: Nobody does! Honestly, the freedom.
+sandra: Is she management?
+kev: She's got the look.
+juno/grump: Why does everybody say that?
+sandra/explain: I'm Sandra. Nobody's thought about me since two thousand and nine. I had a mortgage. Now I've got a sofa made of suitcases.
+benny: Don't you want to go back?
+sandra: To what? Being remembered? People remember you, they want things. Birthdays. Opinions.
+kev: I get up when I like. Nobody's ever disappointed in me, because nobody's got a view.
+juno: See? It's the most successful feature I never designed.
+benny/grump: They've been thrown away.
+sandra/explain: We've been finished, love. There's a difference.
+kev: Stay for dinner. It's whatever fell in.
+sandra/explain: Tonight it's a wedding buffet from nineteen ninety-four. Nobody remembers the couple. The vol-au-vents are immaculate.
+benny: Doesn't anyone here miss anyone?
+sandra: Oh, constantly. That's allowed. It's being missed that's the work.
+
+@ kitchen sneaky
++ deb@0.3 patch@0.55 todd@0.8
+[sfx ding]
+deb/grump: He claps when the plane lands.
+[sfx pop]
+[sfx ding]
+deb: He calls every waiter "chief".
+[sfx pop]
+[sfx ding]
+deb/grump: He thinks "per se" is a person.
+[sfx pop]
+[sfx ding]
+deb: He proposed in a Nando's, and then asked the manager if that counted as a group booking.
+[sfx pop]
+todd: It did, in the end.
+[sfx ding]
+deb: He warms my side of the bed before a night shift, and then pretends he didn't.
+[sfx pop]
+[sfx pop]
+patch/explain: Ooh! That one counted double.
+todd/shock: You knew about that?
+deb/grump: Don't make it weird. I've got eighty seconds.
+todd/explain: You know, being forgotten could be a product. A retreat. "Unplug from everyone's opinion of you."
+deb: You'd need people to hear about it.
+todd/shock: ...That's the genius of it.
+[sfx ding]
+deb/grump: I can't keep this up. I've got a shift. Who else thinks about you?
+todd: My mentor.
+deb: Your mentor's a podcast.
+todd/grump: He knows I'm out there.
+
+@ recycle_bin tense
++ benny@0.3 juno@0.55 reg@0.82
+reg/explain: Aisle nine. Names. Dogs are by smell. Ah. Yours is on the belt.
+benny: What belt?
+reg: The permanent one. The bin's only temporary, see. After the bin, there's the shredder.
+[ins conveyor 3.4]
+juno: How long has he got?
+reg: About a minute. I could stop it. There's a button.
+juno/shock: Then press the button!
+reg: I'd need a form.
+juno/grump: I invented forms.
+reg/explain: Then you'll know how long they take.
+benny/explain: Reg. I work in support. I know you can't just press it. But could you lean on it? By accident? While looking at something else?
+reg: ...I do get very tired about now.
+[sfx buzz]
+[beat 1.0]
+reg: Whoops.
+benny: There. That's his tag. That's him!
+juno: Hang on. Read the label.
+[screen DELETION RECORD | Item: name of dog | Method: manual | Deleted by: B. Achebe, aged 16]
+benny/shock: Manual? That's not seven years. That's me.
+juno: You didn't lose it. You binned it.
+[music sad]
+benny: I was on a school trip. They took him to the vet while I was away. I came back and there was a lead on the hook, and nobody said anything, so I didn't say anything.
+benny: I stopped thinking about him on purpose. It was easier. I didn't know it was permanent.
+juno: You can have it back. But it comes with the hook, and the lead, and the school trip. That's the size of it.
+benny: And something else has to go. Same size. That's your rule.
+juno: That's the rule.
+reg: If it helps, most people put in their PIN.
+benny: I'll put in the script. From work. "Have you tried turning it off and on again." All of it.
+juno/shock: That's your whole job.
+benny: I know. Give me the dog.
+[sfx beep]
+[beat 1.6]
+benny: Biscuit.
+[beat 1.2]
+benny: His name was Biscuit. He ate a remote, and he was a good boy, and I didn't say goodbye.
+juno: No. But you came back for the name.
+benny: What would you put in? If it was you?
+juno: There's a Tuesday. I have been trying to bin it for fourteen billion years. It gets collected, and it comes straight back.
+benny: So somebody else keeps thinking about it.
+juno: Apparently.
+benny: Who?
+juno/grump: I don't check.
+reg/explain: And they say nobody visits.
+
+@ street cozy
++ deb@0.3 todd@0.55 halloran@0.82
+deb: Mr Halloran. Quick word. You know your hedge? The one that burned?
+halloran/grump: I think about that hedge every morning.
+deb/explain: It was Todd.
+todd/shock: What? No, it wasn't!
+halloran/shock: You!
+deb: And your bank account. And the damp.
+halloran/grump: I will never forget this. I will think about you every day until I die.
+[sfx pop]
+todd/shock: Deb! He's going to hate me for ever!
+deb: I know. Hatred's very reliable. You're solid as a rock.
+todd: Did you have to?
+deb: Todd. I don't forget you. I just don't check.
+[beat 1.2]
+todd: Is that better or worse?
+deb: It's marriage.
+
+@ garage_day cozy
++ benny@0.35 juno@0.68 patch@0.52
+patch/explain: Call for Benny! It's a customer.
+benny: Thank you for calling PrintWell support. This is Benny. Have you tried...
+[beat 1.4]
+benny/shock: Have you tried... being nice to it?
+juno: Give it a week. You'll be promoted.
+[screen CUSTOMER SATISFACTION | 11% | Ticket #1 : OPEN]
+juno/shock: Eleven? It went up. You lost your job skills and remembered a dead dog, and it went up.
+benny: Yeah.
+juno/grump: I don't understand this product at all.
+
+@ recycle_bin sneaky
++ pluto@0.35 reg@0.7
+pluto/grump: Dwarf. Dwarf! I have five moons! How many moons has Mercury got? None!
+reg: You tell them, mate.
+pluto: I had a heart on me! A big one! You could see it from space!
+reg/explain: I think about you.
+pluto/shock: ...Do you?
+reg: Every day. You're the only one who shouts.
+pluto: And who are you, exactly?
+reg: Nobody knows. It's lovely.
+[end]

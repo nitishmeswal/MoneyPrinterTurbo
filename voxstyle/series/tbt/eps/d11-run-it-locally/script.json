@@ -1,0 +1,55 @@
+{
+ "title": "RUN YOUR OWN AI IN 3 STEPS",
+ "series": "TOKEN BY TOKEN",
+ "day": 11,
+ "level": 2,
+ "format": "TRY IT",
+ "fmt": "T",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Ollama: ollama run / create / ps. qwen3:8b download 5.2 GB (ollama list). Our GGUF download was mangled by an overlapping resume and confirmed fixed by its SHA-256 matching Hugging Face. ollama ps showed 100% GPU.",
+ "hot": [
+  "Free,",
+  "offline,",
+  "private.",
+  "Ollama",
+  "ollama",
+  "GGUF",
+  "checksum",
+  "GPU"
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "You can run an AI on your own computer tonight. Free, offline, private. Three steps."
+  },
+  {
+   "id": 2,
+   "narration": "Step one: install Ollama from ollama dot com. It's the app that loads and runs models."
+  },
+  {
+   "id": 3,
+   "narration": "Step two: open a terminal and type: ollama run qwen3, colon, 8b. It downloads about five gigabytes and opens a chat."
+  },
+  {
+   "id": 4,
+   "narration": "Step three: talk to it. No internet needed. Nothing leaves your machine."
+  },
+  {
+   "id": 5,
+   "narration": "Want a model that isn't in the library? Grab a GGUF file from Hugging Face, write a two-line Modelfile, and run ollama create."
+  },
+  {
+   "id": 6,
+   "narration": "Pro tip: check the file's checksum against Hugging Face. My download got mangled, and the checksum is how I knew it was fixed."
+  },
+  {
+   "id": 7,
+   "narration": "Then run ollama ps. One hundred percent GPU means you're flying."
+  },
+  {
+   "id": 8,
+   "narration": "Day twelve: why the same question gets different answers."
+  }
+ ]
+}

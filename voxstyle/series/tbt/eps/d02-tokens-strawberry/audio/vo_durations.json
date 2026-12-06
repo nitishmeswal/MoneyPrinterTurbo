@@ -1,0 +1,50 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d02-tokens-strawberry\\audio\\vo\\beat_01.mp3",
+   "duration": 5.064
+  },
+  {
+   "id": 2,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d02-tokens-strawberry\\audio\\vo\\beat_02.mp3",
+   "duration": 4.176
+  },
+  {
+   "id": 3,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d02-tokens-strawberry\\audio\\vo\\beat_03.mp3",
+   "duration": 11.64
+  },
+  {
+   "id": 4,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d02-tokens-strawberry\\audio\\vo\\beat_04.mp3",
+   "duration": 9.84
+  },
+  {
+   "id": 5,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d02-tokens-strawberry\\audio\\vo\\beat_05.mp3",
+   "duration": 8.304
+  },
+  {
+   "id": 6,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d02-tokens-strawberry\\audio\\vo\\beat_06.mp3",
+   "duration": 5.088
+  },
+  {
+   "id": 7,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d02-tokens-strawberry\\audio\\vo\\beat_07.mp3",
+   "duration": 5.304
+  },
+  {
+   "id": 8,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d02-tokens-strawberry\\audio\\vo\\beat_08.mp3",
+   "duration": 6.72
+  },
+  {
+   "id": 9,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d02-tokens-strawberry\\audio\\vo\\beat_09.mp3",
+   "duration": 3.264
+  }
+ ],
+ "total": 59.4
+}

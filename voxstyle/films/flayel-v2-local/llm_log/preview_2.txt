@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\engine\render.py", line 88, in <module>
+    main()
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\engine\render.py", line 44, in main
+    f = load(film_dir)
+        ^^^^^^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\engine\render.py", line 22, in load
+    return m.build()
+           ^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 240, in build
+    f.add(Layer(bimg, *loc(doc_img, bx, by + 4, bimg), parent=doc, t0=w(k, "three") + 0.12 * i, enter="wipe",
+                                                                      ^^^^^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 54, in w
+    return self.T[k] + LEAD + self.words[k][self.idx(k, word, n, after)]["t0"]
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 49, in idx
+    raise KeyError(f"beat {k}: word {word!r} #{n} not found in {[x['w'] for x in self.words[k]]}")
+KeyError: 'beat 1: word \'three\' #1 not found in [\'You\', \'have\', \'to\', \'explain\', \'your\', \'startup\', \'to\', \'an\', \'AI\', \'every\', \'single\', \'time\', \'you\', \'talk\', \'to\', \'it\', \'Last\', \'week\', \'you\', \'built\', \'the\', \'thing\', \'this\', \'week\', "it\'s", \'blank\']'

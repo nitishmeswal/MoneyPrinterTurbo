@@ -1,0 +1,13 @@
+{
+ "name": "live-landing",
+ "frames": 204,
+ "seconds": 13.371824026107788,
+ "size": null,
+ "events": [
+  {
+   "t": 6.71,
+   "type": "mark",
+   "label": "screens"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d04-billions-of-dials\\audio\\vo\\beat_01.mp3",
+   "duration": 5.856
+  },
+  {
+   "id": 2,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d04-billions-of-dials\\audio\\vo\\beat_02.mp3",
+   "duration": 4.488
+  },
+  {
+   "id": 3,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d04-billions-of-dials\\audio\\vo\\beat_03.mp3",
+   "duration": 6.336
+  },
+  {
+   "id": 4,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d04-billions-of-dials\\audio\\vo\\beat_04.mp3",
+   "duration": 6.912
+  },
+  {
+   "id": 5,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d04-billions-of-dials\\audio\\vo\\beat_05.mp3",
+   "duration": 7.992
+  },
+  {
+   "id": 6,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d04-billions-of-dials\\audio\\vo\\beat_06.mp3",
+   "duration": 8.328
+  },
+  {
+   "id": 7,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d04-billions-of-dials\\audio\\vo\\beat_07.mp3",
+   "duration": 4.44
+  },
+  {
+   "id": 8,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d04-billions-of-dials\\audio\\vo\\beat_08.mp3",
+   "duration": 2.328
+  }
+ ],
+ "total": 46.68
+}

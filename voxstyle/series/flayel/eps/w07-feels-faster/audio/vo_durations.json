@@ -1,0 +1,35 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w07-feels-faster\\audio\\vo\\beat_01.mp3",
+   "duration": 4.896
+  },
+  {
+   "id": 2,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w07-feels-faster\\audio\\vo\\beat_02.mp3",
+   "duration": 7.104
+  },
+  {
+   "id": 3,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w07-feels-faster\\audio\\vo\\beat_03.mp3",
+   "duration": 4.392
+  },
+  {
+   "id": 4,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w07-feels-faster\\audio\\vo\\beat_04.mp3",
+   "duration": 6.0
+  },
+  {
+   "id": 5,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w07-feels-faster\\audio\\vo\\beat_05.mp3",
+   "duration": 3.48
+  },
+  {
+   "id": 6,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w07-feels-faster\\audio\\vo\\beat_06.mp3",
+   "duration": 1.944
+  }
+ ],
+ "total": 27.82
+}

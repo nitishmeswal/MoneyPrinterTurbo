@@ -1,0 +1,6 @@
+file 'C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\series\flayel\eps\e02-speak-it\clips\part_00.mp4'
+file 'C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\series\flayel\eps\e02-speak-it\clips\part_01.mp4'
+file 'C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\series\flayel\eps\e02-speak-it\clips\part_02.mp4'
+file 'C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\series\flayel\eps\e02-speak-it\clips\part_03.mp4'
+file 'C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\series\flayel\eps\e02-speak-it\clips\part_04.mp4'
+file 'C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\series\flayel\eps\e02-speak-it\clips\part_05.mp4'

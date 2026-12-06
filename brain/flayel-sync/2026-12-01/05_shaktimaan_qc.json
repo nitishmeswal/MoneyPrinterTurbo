@@ -1,0 +1,12 @@
+{
+ "tool": "log_session",
+ "args": {
+  "project_id": "92528895-5f76-4c47-9366-e72de064cd51",
+  "summary": "[BRAIN 5/7 · QC (video-qc skill) AND RESULTS] Measured with .claude/skills/video-qc/scripts/vqc.py --cuts-ok, looked at a 1-frame-per-second scan + zoom strips (6 consecutive frames) on the close-ups and the beam, listened with Whisper on the final mix. Found and fixed: audio clipping at +1.7 dBFS (MPT2 cut.encode chain on synthesized sub hits) -> own master chain, peak now -2.9 dBFS; end-card line ran off both edges -> two lines; screen direction flipped (Kilvish's blast fired away from the hero, the beam and its hit the wrong way) -> s08/s12/s13 mirrored; s08 recoil turned into a crouch -> trimmed. Read as intended, not defects: WOBBLE flags = the post impact shake; the shake also hides real cuts from the detector (map vqc shots to the planned boundaries); BLUR-DRIFT on s05 (spin vortex) and s06 (fly-past). Clean: no decode pulse (0.97-1.14), zoom strips steady, faces hold, all 8 lines heard in the final mix. Known residue: Kilvish's make-up reads whiter in the wides than in his grey close-up (s10); the spin is a deliberate motion-blur vortex. 4 lessons appended to .claude/skills/video-qc/references/lessons.md (2026-12-01).",
+  "decisions": [
+   "Before reading vqc flags on an edited film, map its detected shots to the planned shot boundaries: post shake shifts the detected cuts by ~0.6 s.",
+   "Always check screen direction on a 1-fps scan of a fight; no metric sees it."
+  ],
+  "next_action": "If the founder flags anything, add it to lessons.md as 'caught by: founder' and redo that shot."
+ }
+}

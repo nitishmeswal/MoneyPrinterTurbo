@@ -1,0 +1,20 @@
+{
+ "id": "p14-scale-d2",
+ "idea": "scale",
+ "series": "Balance Scale War",
+ "format": "scale",
+ "engine": "mech",
+ "account": "mech",
+ "day": 2,
+ "title": "Red Or Blue?",
+ "caption": "Two colours rain into two pans ⚖️ Which side hits the floor? Pick one 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 840194
+}

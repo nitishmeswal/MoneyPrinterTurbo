@@ -1,0 +1,20 @@
+{
+ "id": "i07-arrows-d5",
+ "idea": "arrows",
+ "series": "Arrow Test",
+ "format": "arrow-stroop",
+ "engine": "play",
+ "account": "play",
+ "day": 5,
+ "title": "Can You Beat It?",
+ "caption": "Say where the ARROW points, not what it says ➡️ Then the rule flips. Comment your score 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 270485
+}

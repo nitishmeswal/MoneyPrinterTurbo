@@ -1,0 +1,228 @@
+TITLE Spare Heart
+NUM 6
+
+# ---------------------------------------------------------------- art
+BG car: the inside of a small battered car seen from the back seat on a grey English motorway, rain on the windscreen, sweet wrappers on the dashboard, a sat nav, a rosary hanging from the mirror
+BG seafront: Margate seafront on a grey windy day, a wide sandy beach, a closed funfair with a big wheel, seagulls, beach huts, a promenade railing in the foreground
+BG hall: a shabby church hall with a circle of plastic chairs, a tea urn on a trestle table, a plate of custard creams, stacked tables, a wooden noticeboard with blank paper notices, tall arched windows
+BG recovery: a private hospital recovery room with a bed covered in flowers and cards, a heart monitor, a big window onto London, a fruit basket, a framed photograph of a pig
+INS sea: a huge calm grey sea under a pale sky seen from a beach, small waves, a single seagull, nobody else around, vast and quiet
+INS pigheart: a pink pig's heart sitting in a white cool box full of ice on a surgical trolley, a little paper label tied to it with string
+
+GUEST kev | en-IE-ConnorNeural | +8% | +0Hz | a muscular young man in a football shirt sitting in a wheelchair with no legs below the knee, a shaved head, a footballer's tattoos, a cheeky grin
+GUEST rupert | en-GB-RyanNeural | +2% | -10Hz | a posh healthy middle-aged man in a pinstripe suit and a Union Jack tie, floppy hair, red cheeks, holding a red ministerial briefcase
+GUEST sasha | en-US-EmmaNeural | +6% | +0Hz | a glamorous young woman in a pink tracksuit and huge hoop earrings wearing a pink ski mask that covers her whole face, long acrylic nails
+GUEST gwen | en-CA-ClaraNeural | -2% | -4Hz | a kind round older woman in a knitted cardigan and a lanyard with a barcode tattoo on her neck, holding a clipboard and a teapot
+
+# ---------------------------------------------------------------- script
+@ car chaos
++ poppy@0.3 theo@0.65
+poppy: Seatbelt.
+theo: You're sixteen. Can you drive?
+poppy/explain: I've played a lot of games where you steal cars. It's mostly the same. Fewer prostitutes.
+trey: Left at the roundabout!
+theo: Where are we going?
+poppy: Margate.
+theo: Why Margate?
+poppy/explain: Nobody would ever look for anyone in Margate. That's the whole economy.
+trey: Also, I've never seen the sea.
+theo/shock: Neither have I. Only his. Biscuit and the kite.
+[memory mem_dog 2.8 | NOT YOUR MEMORY]
+trey: Same. I've got the same beach in my head. We've all got the same beach. It's like a timeshare.
+[title]
+
+@ recovery sneaky
++ julian@0.45 halloway@0.75
+julian/grump: What is it?
+halloway/explain: It's a heart, darling! You're alive! Aren't hearts marvellous?
+julian: Whose heart?
+halloway: Well. Have you ever seen a film called Babe?
+[ins pigheart 2.4]
+julian/shock: You put a pig in me?
+halloway: Only the heart. The rest of the pig's at a farm shop in Suffolk. You can visit, if you like. It's being sold as sausages.
+julian: I'm a Vance! I've got a spare! I'm supposed to get the spare!
+halloway: The spare's on the run, darling. Pig was the best I could do on a bank holiday.
+julian/explain: Barry! Barry, get in here! Find him! Find my heart!
+[sfx ring]
+barry: I'm in the car, mate. Halloway's got a tracker in his barcode. He's heading east. Fast.
+julian: Where east?
+barry: Margate.
+julian/grump: Oh, God. He's lost his mind.
+[sfx honk]
+julian/shock: What was that?
+halloway: That was you, darling. You'll do that when you're excited. Pig hearts have a lot of opinions.
+
+@ car sneaky
++ barry@0.3 halloway@0.65
+barry: You've put a tracker in a man's neck.
+halloway/explain: All of them, darling. Standard. Like a dog. Or an ex-husband.
+barry: Is that legal?
+halloway: Barry, I put a pig in a television chef this morning. Legal left the building at breakfast.
+barry: How'd you get into this? Cloning. Organs.
+halloway/explain: I wanted to be a florist. But flowers die so quickly. Organs, you can keep going for years. They're like flowers, but grateful.
+barry: That's the most disturbing thing anyone's ever said in this car, and I once drove Julian home from the Baftas.
+halloway: What happened?
+barry: He proposed to the sat nav.
+halloway: Did she say yes?
+barry/explain: She said "turn around when possible". He's been bitter about women ever since.
+
+@ seafront wonder
++ theo@0.4 poppy@0.65
+[ins sea 4.0]
+theo: Oh.
+poppy: Well?
+theo: It's bigger than his.
+poppy: What?
+theo/explain: In the memory, the sea's small. It's a kid's sea. Biscuit's in it. Dad's got the kite. But this one... it doesn't care about anybody. It's just enormous.
+poppy: That's the sea.
+theo: I love it.
+poppy: It's Margate. It smells of chips and nobody's dreams.
+trey: Hold me up! Hold me up! I want to see!
++ theo@0.4 poppy@0.65 trey@0.52
+trey: Oh. Oh, look at that. It's like the inside of my jar, but somebody's let it out.
+theo: Are you crying?
+trey/grump: I'm a head in fluid, mate. You'd never know.
+trey: When I go, pour me in there. Not the skip. In there.
+theo: Promise.
+poppy/explain: Brilliant. Now I've got to get a head through customs.
+poppy: Chips?
+theo: I've never had chips. Only his.
+poppy: Then these are yours. Salt?
+theo/shock: A seagull's taken my chip!
+poppy/explain: Welcome to Margate. That's the local government.
+trey: Fight it! Fight it, Theo! Don't let the system win!
+theo: It's bigger than me!
+trey: That's what they want you to think!
+
+@ hall cozy
++ gwen@0.5
+gwen/explain: Welcome to Spares Anonymous, Margate chapter. We meet every Tuesday. Tea's in the urn, custard creams are on the plate. Please don't take more than you need. Some of us don't have stomachs.
++ gwen@0.5 theo@0.15 kev@0.3 rupert@0.7 sasha@0.86
+gwen: Let's go round. Name, Original, what's been taken.
+kev: Kev. Spare of a Premier League striker. They took both knees, then the legs, then his ankles. He scored on Saturday. Lovely goal. My legs. His goal.
+gwen: Thank you, Kev.
+kev/explain: Every time he celebrates, I just sit here thinking, that's my slide. That's my knee slide.
+rupert/grump: Rupert. Spare of a cabinet minister. Nothing's been taken.
+gwen: How does that make you feel, Rupert?
+rupert/shock: Useless! Eleven years! He doesn't drink, he doesn't smoke, he cycles to work! He's got the cholesterol of a monk! I've been kept in a box in Surrey like a wedding dress!
+kev: Mate. I'd kill to be useless.
+rupert: You don't understand. Being spare's the job. If I'm never used, what was I for?
+rupert/explain: If anyone here needs anything, a kidney, a lung, I've got the lot. Pristine. Never opened. Like a Faberge egg in a box in Surrey.
+sasha: Can I have your face?
+rupert/shock: My face?
+sasha: You're not using it.
+rupert: It's a cabinet minister's face!
+sasha/explain: Babe, I've had worse. I had a reality show contestant's nose for a weekend. It kept trying to get off with people.
+sasha: Sasha. Spare of an influencer. Eight million followers. They took my face.
+theo/shock: Your whole face?
+sasha/explain: Fillers, mostly. Bit at a time. Lips, then cheeks, then the jaw. Now she's got my face, and I've got a ski mask from Primark. Nobody's ever looked at me, but everyone's looked at my face.
+gwen: And you, new boy?
+theo: Theo. Spare of Julian Vance.
+kev: The chef? Food is love, eat it?
+theo: Yes.
+kev/explain: He's a prick, mate.
+theo: Yes.
+gwen: What's been taken?
+theo: A kidney. And he wants my heart, because I slept with his wife.
+[beat 1.0]
+sasha/shock: Oh, babe.
+rupert/explain: Lucky sod.
+
+@ recovery sneaky
++ celeste@0.3 julian@0.62
+celeste: You've got a pig's heart.
+julian/grump: I know.
+celeste: It suits you.
+julian: Is that a joke?
+celeste/explain: No, darling. It's the first time your inside has matched your outside.
+julian: You slept with the spare.
+celeste: I slept with the version of you that remembered our wedding.
+julian/shock: Venice!
+celeste: Islington, Julian. Chips. A traffic warden. You licked vinegar off my dress in the street.
+[beat 1.0]
+julian: Did I?
+celeste: He remembered. You didn't. That's the whole affair, darling. That's all it was.
+[sfx honk]
+julian/grump: Don't laugh. It does that when I'm sad.
+celeste/explain: I'm not laughing. I'm finally interested. That's much worse for you.
+
+@ hall sad
++ gwen@0.45 theo@0.75
+gwen: You can't run, love. None of us can. They've got the barcode. They'll find you.
+theo: Then what's the point of all this? The tea and the custard creams?
+gwen/explain: The point is somebody knows your name. When they take you, somebody here will know what got taken. We keep a book.
+theo: A book?
+gwen: Every spare who came through this hall. Name, Original, and one thing that was theirs. Not his. Theirs.
+theo: What's yours?
+gwen: I'm spare of a duchess. She's had both lungs. I'm on oxygen at night. But I do the crossword in pen. She does it in pencil. That's mine.
+theo: Mine's basil. I can't taste it.
+gwen: That's not yours, love, that's missing. What's yours?
+[beat 1.2]
+theo/explain: Margate. I saw the sea today. Before him.
+gwen: Then that's in the book.
+
+@ car sneaky
++ barry@0.3 halloway@0.65
+barry: We're here. Margate.
+halloway/explain: Lovely. Lovely town. I harvested a whole stag do here in two thousand and eighteen.
+barry/shock: You what?
+halloway: Volunteers, darling! Mostly. They signed a form on a napkin. Very good livers. Surprising, given the stag do.
+barry: Is there anywhere you haven't harvested?
+halloway: Wales. They keep everything. Very traditional.
+barry/explain: Right. Let's get the lad and get out. Jules is on the phone every ten minutes, honking.
+
+@ seafront chaos
++ poppy@0.3 theo@0.55
+[sfx honk]
+[enter barry@0.88]
+barry: There he is! Theo, mate! Jules wants his heart back.
+theo: He's got a pig's.
+barry/explain: He knows, mate. He keeps honking. In meetings. He honked at the BBC. Want to know the worst part? They've offered him a farming show.
+poppy: Back off, Barry. Or I'll tell Mum about your vape shop.
+barry/shock: What vape shop?
+poppy: The one that's legally a church.
+barry: That's a tax thing!
+[enter halloway@0.75]
+halloway/explain: Theo, darling! There you are! Look at you, all windswept! How's the heart? Still in?
+theo: Still in.
+halloway: Lovely. Lovely. Here's the thing. Nobody needs it now. The pig's taken. He's thriving. He keeps asking for truffles. So you can come home.
+theo: And if I don't?
+halloway: Then I scan your barcode, and you're a stolen fridge, and Poppy's a sixteen-year-old car thief. And people do terrible things to car thieves in Kent.
+poppy: Go on, then. Scan me.
+theo/shock: No! No. I'll come home.
+poppy: Theo.
+theo/explain: You're not going to prison for a sofa.
+
+@ car sad
++ poppy@0.3 theo@0.65
+poppy: You didn't have to.
+theo: You'd have gone to prison.
+poppy/explain: Young offender's. They do art classes. I'd have been fine.
+theo: You'd have done a zine about it.
+poppy: I'd have done four.
+trey: Is anyone going to put me back on the parcel shelf? I'm facing the boot.
+[beat 1.0]
+theo: Thank you. For the sea.
+poppy: It was just Margate.
+theo: It was the first thing I ever saw first.
+[beat 0.8]
+poppy/grump: Shut up. You're making me have a feeling. In a stolen car.
+
+@ kitchen sneaky
++ julian@0.45 theo@0.15 trey@0.93
+julian/grump: Welcome back.
+theo: I'm sorry. About Celeste.
+julian/explain: No, you're not. You enjoyed it. I know you enjoyed it, because I'd have enjoyed it. You're me.
+theo: I'm not you.
+julian: You've got my face, my hands and my wife. What's the difference?
+theo: I said sorry eleven times.
+[sfx honk]
+julian/shock: Don't. Don't look at me like that. It happens when I'm upset. I'm a man with a pig's heart, Theo. Do you know what that's like? I walk past a bacon sandwich and I grieve.
+trey: He cried at a farm shop.
+julian/grump: Nobody asked the jar!
+julian/explain: Here's how it goes. You stay. You stay clean. You keep your heart nice and warm for me. And when the pig wears out, it's yours I'll have. And I'll make it slow.
+[sfx honk]
+julian: Don't laugh. Don't you dare laugh.
+[exit julian]
+[parts THEO, SPARE 4 | kidneys : 1 of 2 | heart : on loan | the sea : mine | Margate : in the book]
+[end]

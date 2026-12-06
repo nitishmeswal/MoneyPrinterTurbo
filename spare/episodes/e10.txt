@@ -1,0 +1,230 @@
+TITLE Last Print
+NUM 10
+
+# ---------------------------------------------------------------- art
+INS soup: a big steaming pot of simple vegetable soup on a hob with a ladle, and a row of mismatched mugs waiting to be filled, warm light
+INS pour: two hands tipping a big glass jar of pale blue liquid into small grey sea waves at the edge of a beach, a metal lid lying on the sand, seagulls
+INS tank6: a dim clinic room with one tall glowing green growth tank, a young man's face floating inside with both eyes shut, and one eye just opening
+INS mem_bus: a cosy 1990s cafe window at night, rain outside, a row of bus drivers in uniform laughing over mugs of soup at the counter, a young chef ladling
+
+GUEST vicar | en-GB-RyanNeural | -4% | -12Hz | a thin nervous young vicar with a bowl haircut, round glasses, a black shirt and white dog collar, holding a prayer book
+GUEST brenda | en-GB-LibbyNeural | +2% | +6Hz | a round cheerful woman of sixty from Stoke with a curly grey perm, a lilac fleece, big glasses and a handbag, waving
+GUEST clive | en-GB-RyanNeural | +0% | -16Hz | a big old London bus driver of seventy in a faded blue uniform jacket and a peaked cap, a white moustache, holding a mug
+
+# ---------------------------------------------------------------- script
+@ kitchen chaos
++ julian@0.45 barry@0.75 trey@0.93
+julian: Barry. Don't panic.
+barry: Why would I panic?
+julian/explain: My finger's come off.
+barry/shock: Your what?
+julian: It was in the risotto. I was stirring, and then I was stirring with less.
+barry: Which finger?
+julian/grump: The ring one. The ring's still on it. In the risotto. Somebody's going to have a very expensive dinner.
+trey: It's the copy, mate. You're coming apart at the seams. Like a cheap suit.
+julian: I am not cheap! I'm eight thousand pounds!
+barry/explain: In ninety-nine money, Jules. That's about the price of a Vespa now.
+julian: Don't tell me what I'm worth in Vespas!
+[sfx thud]
+julian/shock: And that was a tooth.
+[title]
+
+@ recovery tense
++ halloway@0.7 julian@0.4 theo@0.15
+halloway/explain: So! Good news and bad news. Bad news, everything's failing. Liver, lungs, kidneys, pig. The pig's very tired, darling. It's done its best.
+julian: And the good news?
+halloway: The good news is that I can fix all of it, in one lovely long operation. Eleven hours. Full transfer. Every organ he's got.
+theo: Every organ.
+halloway: Every single one. You'll be completely used, darling. Top to bottom. Very green. Nothing goes to waste.
+theo: And me?
+halloway/explain: Well. There's nothing left to put in a jar, sweetheart. Not even the head. He'll need the eyes. Possibly the face, the way it's going.
+julian: And if I say no?
+halloway: Then you die, darling. About a week. It'll be messy. Bits.
+julian: How many bits?
+halloway: All of them, eventually.
+[beat 1.0]
+julian: Give me the weekend.
+halloway/explain: Of course. Lovely. I'll book the theatre for Monday. Don't drink. Don't fall over. And try not to lose anything you'll miss.
+
+@ kitchen sneaky
++ celeste@0.25 poppy@0.45 theo@0.65 trey@0.86 fivejar@0.96
+[enter julian@0.08]
+julian: Family meeting.
+celeste: We don't have family meetings.
+julian/explain: We do now. I've decided. I'm not taking him.
+[beat 1.2]
+celeste/shock: Are you drunk?
+julian: Yes. But also no.
+poppy: You're going to die.
+julian: Yes.
+poppy: On purpose?
+julian/explain: Not on purpose. I'm just not going to stop it. There's a difference. Your mother's been doing it with gin for twenty years.
+celeste: That's fair.
+theo: You don't have to do this.
+julian/grump: Theo, I've had a kidney, a liver and your wife. Well, my wife. Our wife. I'm not having the rest of you. It's not dignified. I'd be a man made of other men's bits, like a sausage.
+fivejar: Technically you've got my liver.
+julian: And it's lovely, Five, it's very roomy. Thank you.
+fivejar/grump: You're welcome. I didn't have a choice.
+julian/explain: And I'm doing a show. One last live show. Sunday at seven. "Julian Vance's Honest Exit."
+poppy: You're turning your death into telly.
+julian: Darling, I turned my mother's funeral into telly. I'm not going to waste my own.
+[enter barry@0.9]
+barry/shock: Did somebody say live death special? Because Channel Four just wet themselves.
+
+@ office chaos
++ barry@0.6 poppy@0.25
+barry/explain: Right. Run of show. Seven o'clock, titles. Seven-oh-five, he cooks. Seven-twenty, emotional speech. Seven-thirty, he dies. Seven-thirty-two, ad break. We've sold the break to a funeral plan company and a gravy.
+poppy: You've sold ads around my dad's death.
+barry: Around it, darling. Never during. I'm not an animal.
+poppy: What if he doesn't die on time?
+barry/explain: Then we go to a clip package. "Julian's Greatest Bits." The nun, the cheese board, the pony.
+poppy: The pony wasn't him.
+barry: The pony was everyone, love. That's the magic of telly.
+poppy/grump: Do you actually like him, Barry? Even a bit?
+barry: Twenty-seven years, Pops. I've seen him at his worst, and I've seen him at his other worst. He's the only client who ever sent my mum flowers.
+poppy: Really?
+barry/explain: Well. I sent them. But he signed the card. "Cheers for everything, big woman." She kept it.
+
+@ tattoo cozy
++ theo@0.35 nadia@0.7
+nadia: You look awful.
+theo: He's going to die. On Sunday. On television. So I don't have to.
+nadia: That's either the nicest or the most selfish thing I've ever heard.
+theo/explain: It's both. That's him. He gets the credit for dying, and I get the bill for living. He wants me to take over. The show, the house, his face.
+nadia: Do you want to be him?
+theo: No.
+nadia: Then don't. Be him on the outside. Wear his face to work. Keep the page blank in here.
+theo: That's not how it works.
+nadia/explain: That's exactly how it works, Theo. Everybody's wearing somebody's face to work. Mine's my mum's. I wear it to the bank.
+theo: Can I have one more? Under the other two.
+nadia: "Mine. Was here." And?
+theo: "Still here."
+nadia: Small?
+theo: Big. I don't care who sees it now.
+[sfx buzz]
+
+@ studio happy
++ julian@0.5
+julian/explain: Good evening, Britain. This is Julian Vance. Or a version of him. I'll explain.
+[sfx applause]
+julian: Tonight I'm going to make soup. Just soup. Carrots, onions, a bit of stock. The cheapest thing in the world. A man I'm a copy of used to give this away to bus drivers on Holloway Road.
+[ins soup 2.4]
+julian/explain: He's dead. He died in nineteen ninety-nine with flowers on the back of his motorbike. And I've been doing his voice for twenty-seven years. Badly. Loudly. In a tan.
+[beat 1.0]
+julian: Clive. Come up, Clive.
+[enter clive@0.85]
+clive: Evening.
+julian: Clive drove the number forty-three for thirty-one years. He used to come into the cafe. Did you know him? The real one?
+clive/explain: Lovely lad. Gave us soup for nothing. Went bust in a year. We all said he was too soft for this world.
+julian: He was.
+clive: You're not him, then?
+julian: No, Clive. I'm the one who wasn't too soft.
+clive: Shame. Soup's good, though.
+[sfx applause]
+[memory mem_bus 3.2 | NOT YOUR MEMORY]
+
+@ studio sad
+[music sad]
++ julian@0.5
+julian/explain: I want to say a thing. I've got a spare. His name's Theo. He's watching backstage, because the court says he's not allowed to show my face, which, after tonight, will be quite difficult for both of us.
+julian: Theo, you're the best thing I ever bought. That's a terrible sentence. It's the best I've got.
+[beat 1.0]
+julian: Britain, I've said "food is love, eat it" eleven thousand times. It isn't. Food is food. Love is the bloke who gives it to you for nothing and goes bust. Eat it anyway.
+[beat 1.4]
+julian: Theo. Make sure Poppy eats. She doesn't. She thinks I haven't noticed.
+[sfx heartbeat]
+julian: And Celeste, the vodka's in the Fairy Liquid. I've always known. I'm sorry I never asked why.
+[sfx heartbeat]
+[beat 1.2]
+julian: Brenda. You don't look like a thumb.
+brenda: I know, love.
+[sfx flatline]
+[beat 2.4]
+[zine honest exit | 23 million watched. the soup recipe was searched for four million times. nobody has made it properly since 1999.]
+
+@ crematorium sad
++ vicar@0.5
+vicar/explain: Twice in a year. I'm starting to feel like your family's caterer.
+vicar: We're here to remember Julian Vance. Television chef, husband, father. And as of last week, I'm informed, legally a sofa.
++ vicar@0.15 celeste@0.4 poppy@0.6 theo@0.82
+celeste: I own him, you know. Legally. He was furniture. I got the furniture.
+theo: So you own his face?
+celeste/explain: I own his face. And I'm licensing it to you. Free. In perpetuity. You can show it anywhere. Margate. The bakery. On the telly.
+theo: Thank you.
+celeste: One condition. You never, ever narrate.
+poppy: Mum.
+celeste: He knows what I mean.
+theo: I'll be quiet.
+celeste/grump: Not too quiet. I'm not doing that again either.
+poppy/explain: I've done a zine for the service. It's called "Dad". Just "Dad". It's one page. It's a photo of him holding the soup.
+theo: Is that it?
+poppy: That's it. I couldn't make it worse.
+
+@ seafront wonder
++ theo@0.4 poppy@0.65 trey@0.52
+trey: Right. Here's fine. Here's perfect.
+theo: Are you sure?
+trey/explain: Mate. I've had four years of hummus. I've seen the sea once, and I've thought about it every day since. I don't want to watch you turn into him from a shelf. I want to be in something big that doesn't care about me.
+poppy: You'll die.
+trey: I died in twenty nineteen, Pops. This is just admin.
+theo: Will it hurt?
+trey: It'll be cold. Then it'll be enormous. That's not a bad way to go. That's practically a holiday.
+[beat 1.0]
+trey: Theo. Don't keep a spare.
+theo: I won't.
+trey: And tell Five the hummus is out of date. I've been lying to him for a month.
+poppy: Ready?
+trey: Pour me in, kid.
+[ins pour 4.0]
+[beat 1.4]
+poppy: Bye, Trey.
+theo: He was the funniest one of all of us.
+poppy/explain: He was a head in a jar.
+theo: Exactly.
+
+@ kitchen_night sad
++ fivejar@0.9
+fivejar: Trey? Trey, are you there?
+[beat 1.2]
+fivejar/grump: Hello? Is anyone going to turn me round? I'm facing the hummus.
+fivejar: It's out of date. Of course it is. He knew. He knew the whole time.
+[beat 1.0]
+fivejar/explain: Fine. I'll talk to the hummus. Hello, hummus. I was going to be the greatest chef in Britain. Now I'm a head next to a dip. Same as everyone else on television, really.
+[enter theo@0.2]
+theo: Five. Do you want the radio on?
+fivejar: Is there anything on about me?
+theo: No.
+fivejar/grump: Then leave it off. And Theo. Turn me towards the window.
+theo: You can't see the garden from there.
+fivejar: I know. I want to see what he was looking at.
+
+@ studio happy
++ theo@0.5 brenda@0.86
+theo/explain: Good evening. I'm Julian Vance. Well. Everyone knows I'm not. But it says it on the door, and the mortgage is in his name.
+[sfx applause]
+theo: Tonight, soup. And before we start, Brenda. How are you? Really.
+brenda/explain: I'm alright, love. I've been seeing someone. He drives the forty-three.
+theo: Clive?
+brenda: Clive.
+theo/explain: Then food is... I don't know what food is. I'm still finding out. Eat it. Or don't. Ask someone how they are while you do.
+[sfx applause]
+[music -]
+
+@ clinic tense
++ halloway@0.65 theo@0.3
+halloway/explain: Mr Vance! Lovely to see you. Congratulations on the show. Now, time to scan you. For your spare.
+theo: No.
+halloway: No?
+theo: No spare. When I break, I break.
+halloway: Darling. Everybody has a spare. It's the done thing.
+theo/explain: Then I'll be the first one who doesn't. Like the man in ninety-nine. Flowers on the back of the bike.
+halloway: That's very old-fashioned.
+theo: I'm a very old copy.
+[exit theo]
+[beat 1.0]
+halloway: Lovely. Lovely answer.
+[ins tank6 3.2]
+halloway/explain: Shame we scanned him in Margate.
+[sfx heartbeat]
+[parts THEO, NOBODY'S SPARE | kidneys : 1 of 2 | heart : mine | face : on licence | spare : no | tattoos : 3]
+[end]

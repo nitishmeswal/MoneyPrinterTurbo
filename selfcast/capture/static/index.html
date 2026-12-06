@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>selfcast studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <b id="brand" data-i="ui.title">selfcast studio</b>
+  <span id="sessInfo"></span>
+  <nav>
+    <button id="tabStudio" class="tab on" data-i="ui.studio">Studio</button>
+    <button id="tabLib" class="tab" data-i="ui.library">Library</button>
+  </nav>
+  <label class="tgl"><input type="checkbox" id="voiceOn" checked> <span data-i="ui.director_voice">Director voice</span></label>
+  <label class="tgl"><input type="checkbox" id="autoAdv" checked> <span data-i="ui.auto_advance">Auto-advance</span></label>
+  <select id="uiLang" title="Director language"></select>
+</header>
+
+<section id="startView" class="view">
+  <div class="card start">
+    <h1 data-i="ui.title">selfcast studio</h1>
+    <div class="grid2">
+      <label><span data-i="ui.plan">Plan</span><select id="planSel"></select></label>
+      <label><span data-i="ui.script_lang">Script language</span><select id="scriptSel"></select></label>
+      <label><span data-i="ui.outfit_name">Outfit</span><input id="outfitIn" value="outfit-1"></label>
+      <label><span data-i="ui.label">Note</span><input id="labelIn" placeholder="e.g. first calibration"></label>
+    </div>
+    <p id="planAbout" class="muted"></p>
+    <button id="startBtn" class="primary big" data-i="ui.new_session">New session</button>
+    <p id="whisperState" class="muted small"></p>
+    <h3 data-i="ui.sessions">Previous sessions</h3>
+    <ul id="sessList"></ul>
+  </div>
+</section>
+
+<section id="studioView" class="view" hidden>
+  <div id="stage">
+    <video id="cam" playsinline muted></video>
+    <canvas id="overlay"></canvas>
+    <div id="prompter" hidden></div>
+    <div id="countdown" hidden></div>
+    <div id="rec" hidden><i></i><span data-i="ui.recording">REC</span> <b id="recTime">0.0</b></div>
+    <div id="flash"></div>
+    <div id="director"></div>
+    <div id="ipPair" hidden></div>
+  </div>
+  <aside id="panel">
+    <div id="stepHead"><span id="stepSection"></span><span id="stepCount"></span></div>
+    <h2 id="stepTitle"></h2>
+    <p id="stepSay"></p>
+    <div id="stepBody"></div>
+    <div id="controls">
+      <button id="actBtn" class="primary"></button>
+      <button id="retakeBtn" data-i="ui.retake">Retake</button>
+      <button id="nextBtn" data-i="ui.next">Next</button>
+      <button id="skipBtn" data-i="ui.skip">Skip</button>
+      <button id="backBtn" data-i="ui.back">Back</button>
+    </div>
+    <div id="hintLine" class="hint"></div>
+    <div id="meters">
+      <div class="meterRow"><canvas id="poseMeter" width="120" height="90"></canvas>
+        <div class="bars">
+          <div class="bar" id="mFace"><label data-i="ui.face_exposure">Face light</label><i><b></b><s></s></i></div>
+          <div class="bar" id="mBal"><label data-i="ui.balance">Even light</label><i><b></b><s></s></i></div>
+          <div class="bar" id="mBack"><label data-i="ui.backlight">Backlight</label><i><b></b><s></s></i></div>
+          <div class="bar" id="mMic"><label data-i="ui.mic_level">Mic</label><i><b></b><s></s></i></div>
+        </div>
+      </div>
+      <div id="blendBars"></div>
+      <div id="camInfo" class="muted small"></div>
+    </div>
+    <div id="result" hidden></div>
+    <div id="takes"></div>
+  </aside>
+  <ol id="stepList"></ol>
+</section>
+
+<section id="libView" class="view" hidden>
+  <div id="libGrid"></div>
+</section>
+
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

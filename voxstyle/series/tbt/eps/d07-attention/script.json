@@ -1,0 +1,57 @@
+{
+ "title": "THE IDEA THAT STARTED THE AI BOOM",
+ "series": "TOKEN BY TOKEN",
+ "day": 7,
+ "level": 1,
+ "format": "UNDER THE HOOD",
+ "fmt": "H",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Vaswani et al., 'Attention Is All You Need' (Google, 2017) introduced the Transformer. 'it was too tired/wide' example from Google AI blog (2017). Query/key/value = scaled dot-product attention.",
+ "hot": [
+  "attention",
+  "it",
+  "it?",
+  "animal.",
+  "street.",
+  "query:",
+  "key:",
+  "value",
+  "heads",
+  "GPUs."
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "In 2017, a Google paper called Attention Is All You Need introduced the Transformer. The T in GPT. Here's the idea."
+  },
+  {
+   "id": 2,
+   "narration": "Read this. The animal didn't cross the street because it was too tired. What's it? The animal. Easy."
+  },
+  {
+   "id": 3,
+   "narration": "Change one word. Because it was too wide. Now it is the street. You switched instantly. Older AI couldn't."
+  },
+  {
+   "id": 4,
+   "narration": "Attention lets every word look at every other word, and decide which ones matter for its meaning."
+  },
+  {
+   "id": 5,
+   "narration": "Each word sends a query: what am I looking for? Every word holds a key: here's what I've got. When a query matches a key, that word's value flows in."
+  },
+  {
+   "id": 6,
+   "narration": "So it asks, tired points to animal, and the meaning of animal flows into it."
+  },
+  {
+   "id": 7,
+   "narration": "Models run dozens of these attention heads at once, on every layer. All parallel math. Which is exactly what GPUs are built for."
+  },
+  {
+   "id": 8,
+   "narration": "Day eight: why the AI race is a race for GPUs."
+  }
+ ]
+}

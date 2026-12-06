@@ -1,0 +1,45 @@
+{
+ "title": "SKILL REPO",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "p03",
+ "kind": "project",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Skill repo (Flayel): vision = plug into any AI tool and surface the skills you are learning; last session = LEARNING RECEIPT #1 made by hand from a month of the founder's Claude Code memory: six hidden skills + the pattern; next action = retrace in, receipt out, test on 5 builders.",
+ "hot": [
+  "receipt",
+  "hidden",
+  "skills",
+  "learning"
+ ],
+ "project": "Skill repo",
+ "score": 18,
+ "src": null,
+ "stage": "idea",
+ "beats": [
+  {
+   "id": 1,
+   "narration": "You're learning skills right now, and you don't even know it."
+  },
+  {
+   "id": 2,
+   "narration": "Skill repo is an idea in Flayel. Plug it into the AI tools you use, and it shows the skills you're quietly picking up."
+  },
+  {
+   "id": 3,
+   "narration": "Its first output was made by hand. A learning receipt, from one month of a founder's AI work."
+  },
+  {
+   "id": 4,
+   "narration": "Hidden skills found: video direction, prompting video models, GPU literacy, growth experiments, product taste, honest feasibility."
+  },
+  {
+   "id": 5,
+   "narration": "And the pattern behind them. Idea. Loop until it works. Brutal review. Write the rule down."
+  },
+  {
+   "id": 6,
+   "narration": "Next step in Flayel: feed a project's history in, get a receipt out, and test it on five builders."
+  }
+ ]
+}

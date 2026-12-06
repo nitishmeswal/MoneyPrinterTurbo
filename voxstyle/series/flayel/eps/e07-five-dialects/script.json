@@ -1,0 +1,47 @@
+{
+ "title": "ONE BRAIN, FIVE DIALECTS",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "e07",
+ "kind": "flayel",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "flayel-api app/domain/context_generator.py: one context block rendered as XML for Claude, markdown bullets for Cursor, prose for ChatGPT/Gemini, plus universal. Formats in the MCP: universal, claude, gpt, cursor, gemini. Block = vision, stack, decisions, progress, last session, Ship Score.",
+ "hot": [
+  "XML",
+  "bullets",
+  "prose",
+  "five",
+  "dialects",
+  "brain"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Every AI tool reads context a little differently."
+  },
+  {
+   "id": 2,
+   "narration": "Claude follows XML tags. Cursor likes markdown bullets. ChatGPT and Gemini read plain prose."
+  },
+  {
+   "id": 3,
+   "narration": "So Flayel writes your project's context block five ways. Universal, Claude, GPT, Cursor and Gemini."
+  },
+  {
+   "id": 4,
+   "narration": "Same brain underneath. Vision, stack, decisions, progress, your last session and your Ship Score."
+  },
+  {
+   "id": 5,
+   "narration": "One click copies the version your tool reads best."
+  },
+  {
+   "id": 6,
+   "narration": "One brain. Five dialects."
+  }
+ ]
+}

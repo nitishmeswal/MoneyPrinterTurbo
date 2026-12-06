@@ -1,0 +1,19 @@
+[
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "summary": "CLOUD BRAIN day 1, part 2: Retrace + MCP thoughts/ships (flayel-api PR #26, not merged). The founder asked that Flayel hold the full memory, vision and processes of their AI work with step-by-step retraceability, read their thoughts and paper ships, and get a 'retrace this project' CTA that rebuilds a project with full context and how they originally thought. Found: the MCP token reaches only 6 tools and captures need a signed-in session, so AI tools could not read or add thoughts/ships. Built on branch feat/mcp-captures: list_captures (owner-only, across projects), add_capture (thought or paper ship, metered one unit, secrets stripped, source 'mcp' with a patch and a safe 'web' fallback before the patch), retrace_project (founder's words + context block, then every session and capture oldest-first, capped at ~60k chars keeping the start and the newest). Pure builder app/domain/retrace.py for a future web button. docs/RETRACE.md = the paper ship: problem (AI work keeps results, loses reasons), the retrace format, next steps (Retrace button with Copy for AI / Rebuild from here / Download; a 'because' on every decision; supersedes links; founder's raw words kept; learning receipts; opt-in published retraces as papers others learn from; a rebuild check that finds memory gaps). 364 tests pass; the SQL test was not run (Docker off). Memory moved today: 6 video-studio BRAIN sessions into Match Match, a renter link into gpu-rewards, learning receipt #1 into Skill repo.",
+      "decisions": [
+        "Retrace = Flayel's strongest form of remembering: the chain, not a summary",
+        "Ship MCP first (retrace_project, list_captures, add_capture), then the web button on the same builder",
+        "Captures from AI tools are metered and secret-stripped like any capture",
+        "Biometric and private data never go into Flayel; published retraces are opt-in"
+      ],
+      "blockers": [
+        "PR #26 needs review, merge, deploy and patch 2026-11-25_captures_mcp_source.sql before AI tools can read or add captures"
+      ],
+      "next_action": "Review + merge flayel-api PR #26, apply the patch, then run brain/sync.py to post the pending thoughts and paper ships; next build the Retrace button in flayel-web"
+    }
+  }
+]

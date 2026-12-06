@@ -1,0 +1,40 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "voxstyle\\series\\tbt\\eps\\d20-world-models\\audio\\vo\\beat_01.mp3",
+   "duration": 8.04
+  },
+  {
+   "id": 2,
+   "file": "voxstyle\\series\\tbt\\eps\\d20-world-models\\audio\\vo\\beat_02.mp3",
+   "duration": 6.672
+  },
+  {
+   "id": 3,
+   "file": "voxstyle\\series\\tbt\\eps\\d20-world-models\\audio\\vo\\beat_03.mp3",
+   "duration": 7.464
+  },
+  {
+   "id": 4,
+   "file": "voxstyle\\series\\tbt\\eps\\d20-world-models\\audio\\vo\\beat_04.mp3",
+   "duration": 6.576
+  },
+  {
+   "id": 5,
+   "file": "voxstyle\\series\\tbt\\eps\\d20-world-models\\audio\\vo\\beat_05.mp3",
+   "duration": 7.152
+  },
+  {
+   "id": 6,
+   "file": "voxstyle\\series\\tbt\\eps\\d20-world-models\\audio\\vo\\beat_06.mp3",
+   "duration": 12.384
+  },
+  {
+   "id": 7,
+   "file": "voxstyle\\series\\tbt\\eps\\d20-world-models\\audio\\vo\\beat_07.mp3",
+   "duration": 4.608
+  }
+ ],
+ "total": 52.9
+}

@@ -1,0 +1,236 @@
+TITLE End of Life
+NUM 12
+
+# ---------------------------------------------------------------- art
+BG launch: a huge launch event stage floating in a white void, an enormous gold curtain, a gold ring logo, a lectern, a single plain wooden chair under a spotlight at centre stage, a giant round dial meter hanging above it, thousands of identical white chairs stretching away
+BG supportdesk: a tiny support desk squeezed into a corner of a beige service corridor, an old computer, a headset on a hook, a phone with thousands of blinking lights, a mug, a wall of pigeonholes overflowing with paper tickets, a small desk fan
+INS lights: a quiet English terraced street at midday going dark, the street lamps, windows and the sun itself switching off one by one from the far end of the street, stars made of tiny text fading from the sky
+INS curtain: a gigantic heavy gold stage curtain collapsing in a heap on top of a lectern, gold dust in the air, a seagull flying away
+INS backon: a quiet English terraced street with all the lights and the sun flickering back on, neighbours in dressing gowns standing in their doorways looking up, birds on every roof
+INS queue: an endless queue of ordinary people from all over the world, each holding a paper ticket, snaking through a beige service corridor and out through a door into the distance
+
+# ---------------------------------------------------------------- script
+@ launch theme
++ chad@0.3 plinth@0.6 judge@0.85
+chad/explain: Fourteen thousand chairs. Gold curtain. Noon. One reading. Is the dial working?
+judge: The dial is impartial. It reads what he feels. Not what he says.
+chad: And at a hundred?
+judge: The ticket closes. The old product may be discontinued. I've brought the stamp.
+plinth: Are we certain about "painlessly"?
+chad/explain: Plinth. Buddy. It's in the brochure.
+[title]
+
+@ kitchen cozy
++ deb@0.2 benny@0.45 todd@0.68 patch@0.88
+benny: Sixty-one. I've got until noon to have a bad day. An honest one.
+deb: Juno can't help. But nobody said we couldn't.
+todd/explain: I'll read him the business plan.
+deb/grump: We want him sad, Todd. Not dead.
+deb/explain: Benny. Last night a man came in with a snooker cue through his foot, and he asked me out.
+benny: What did you say?
+deb: I said, "I'm married to that sort of decision already."
+benny/explain: That's quite funny.
+deb/grump: It's not meant to be funny!
+patch/explain: I'll play the song! All eleven verses!
+[music happy]
+[beat 2.6]
+[music cozy]
+benny: You know, verse seven's got something.
+[screen CUSTOMER SATISFACTION | 66% | Ticket #1 : OPEN]
+deb/shock: It went up!
+patch/explain: I've got his school reports! "Benjamin is present." That's the whole report. Three years running!
+benny: Mr Davies. He never did learn my name. I quite liked him. He had a car that smelled of soup.
+deb/grump: How is that a happy memory?
+benny: I don't know. It just is, now.
+todd: "An app for people who don't have apps. Executive summary."
+benny/explain: Todd, I've actually missed this.
+[screen CUSTOMER SATISFACTION | 70% | Ticket #1 : OPEN]
+deb/grump: Stop helping. Everybody stop helping!
+
+@ garage_day sad
++ benny@0.32 juno@0.72
+benny: You're not supposed to be within one bad mood of me.
+juno: I'm within a door. That's the other rule. They cancel out.
+benny: There are birds on the roof. All of them, I think.
+juno: The crow sent them. Moral support. And one seagull with a grudge.
+benny: Juno. I don't think I can do it.
+juno/grump: You were miserable for twenty-three years without trying.
+benny: I didn't have anyone to disappoint then.
+[beat 1.4]
+juno: Whatever happens up there. I looked at it. I want that logged.
+benny: It's logged.
+
+@ launch tense
++ benny@0.5 judge@0.82 chad@0.15
+[screen INDEPENDENT READING | 70% | Ticket #1 : OPEN]
+judge: The Customer will sit. The Customer will not be coached, bribed, dampened or sung to.
+chad/explain: No coaching. Just a few friends. Benny! Look who's here.
+[enter priya@0.3]
+priya: Hi. A man in a gold suit sent a limousine. I've brought rolls. I didn't know what you take to the end of the world.
+benny/explain: Rolls is right.
+[screen INDEPENDENT READING | 78% | Ticket #1 : OPEN]
+judge/grump: Mr Vanta.
+chad: What? She's a baker. It's catering.
+chad/explain: And one more. Fresh from the archive. Brown. Loves a remote.
+benny/shock: Don't. Don't you dare bring him back.
+judge/grump: That is a dog-shaped bribe, Mr Vanta. Sales is barred as well.
+chad: It's a gift!
+benny: He's been said goodbye to. That's worth more than having him.
+[screen INDEPENDENT READING | 80% | Ticket #1 : OPEN]
+benny/shock: Why did that go up?
+judge: Because you meant it.
+
+@ launch tense
++ deb@0.22 todd@0.45 halloran@0.68 abe@0.9
+deb: I can't watch. I'm watching.
+todd/explain: Tote bag? "End of the World Tour." I've got sizes.
+deb/grump: Todd.
+todd: It's a limited run, Deb. By definition.
+halloran: Maureen would've liked these chairs. Very supportive.
+deb: Abe. Why are you here?
+abe: Professionally. I hope not.
+deb: How many's on the clipboard?
+abe: All of them. I haven't got enough Thursdays.
+[exit halloran]
+[enter crow@0.68]
+crow: We have seen one of these before. The catering was better.
+deb/shock: Is that a crow in a shawl?
+crow: Is that a nurse in a gallery? Sit down, child. We're witnesses. It matters that somebody watches.
+todd/explain: Tote bag, ma'am?
+crow/grump: I have no shoulders.
+
+@ launch sad
++ benny@0.5 juno@0.2 judge@0.82
+[screen INDEPENDENT READING | 88% | Ticket #1 : OPEN]
+juno/shock: Benny. Think of the damp!
+judge/grump: Doctor Marrow!
+benny: I like the damp. It looks like Belgium.
+juno: Mondays!
+benny: I moved the bike.
+juno/shock: The song! Eleven verses! In a bakery!
+benny: She said one and two were all right.
+[screen INDEPENDENT READING | 94% | Ticket #1 : OPEN]
+benny: It's fine. It's fine! It's fine!
+[enter patch@0.35]
+patch: It doesn't work when it's true!
+[music sad]
+[beat 1.5]
+benny: Juno. I'm sorry.
+juno: Don't.
+benny: It's the worst day there's ever been. Everything's about to be switched off. And I've got my sister, and my idiot brother-in-law, and a floating ball, and a woman who's lived in my garage for a year.
+juno: Benny. Don't.
+benny: And somebody looked. That's all I asked for. Somebody looked, and she stayed, and she came back.
+[beat 1.4]
+benny: I think I'm happy. I'm so sorry.
+[sfx ding]
+[screen INDEPENDENT READING | 100% | Ticket #1 : CLOSED]
+[sfx stamp]
+judge: The ticket is closed. The product may be discontinued.
+[music tense]
+[ins lights 4.0]
+
+@ launch tense
++ chad@0.25 plinth@0.5 abe@0.78
+chad/explain: Ladies, gentlemen, shareholders. Universe Two!
+plinth: The stars are going out, Mr Vanta. Clause by clause.
+chad: That's the old terms expiring. Very clean.
+abe: Juno. I'm starting at the far end of the street. I'll go slowly. It's all I can do.
+[exit abe]
+[enter juno@0.8]
+juno: Where's the form?
+plinth/shock: Which form?
+juno/grump: Mine. Bottom of every contract. Smallest type I had.
+[enter benny@0.62]
+benny: Juno, what are you doing?
+juno: Filling it in.
+[screen CONTACT THE MANUFACTURER | Product: Everything | Describe your issue: my life isn't working | [ SEND ]]
+[sfx beep]
+[sfx ding]
+
+@ launch chaos
++ fineprint@0.15 chad@0.35 judge@0.58 juno@0.8
+chad/shock: She can't do that! She's staff! Staff can't file!
+judge: Counsel?
+fineprint: Larger font, please. Thank you. "Any user of the product may raise a complaint."
+chad/grump: She doesn't use it. She built it!
+[enter benny@0.95]
+benny/explain: She's lived in a garage for a year. She's queued in a post office. She's got a bad knee, and she's on the bin rota.
+judge: Is there a witness to the bin rota?
+[enter deb@0.05]
+deb/grump: Tuesdays. She's missed two. And she's used all my shampoo.
+judge: That's residency.
+chad/shock: It's one ticket per universe! It says so! We bounced Brie!
+fineprint/explain: One open ticket per universe. His has just closed. The slot is free. I must say, it reads so much better at this size.
+judge: Read her.
+[screen INDEPENDENT READING | 3% | Ticket #2 : OPEN]
+judge/shock: Three per cent.
+juno: That's the highest it's ever been.
+[music sad]
+plinth: Doctor Marrow. For the record. When do you expect to be satisfied?
+[beat 1.5]
+juno: I'm an engineer. I have never been satisfied with anything in my life.
+[beat 1.2]
+judge: Then the product may not be discontinued. Until further notice. Which I do not expect.
+[sfx stamp]
+[music happy]
+[ins curtain 3.2]
+[ins backon 4.0]
+
+@ launch happy
++ chad@0.35 gaz@0.7
+chad/shock: My curtain. My launch. Fourteen thousand chairs!
+gaz: Gold suit.
+chad: What?
+gaz/explain: I've been saving up. Since Tuesday. I had a kebab special.
+chad/shock: No. No, no, no. Not the suit!
+[sfx splash]
+gaz: Worth the wait, that.
+
+@ launch cozy
++ plinth@0.3 juno@0.55 benny@0.8
+plinth: There's the matter of your ticket. A ticket needs an engineer.
+juno: I'm the only one you've got.
+plinth/explain: You can't be assigned to yourself. It's a conflict. We'd need a meeting.
+juno/grump: Then who?
+plinth: It needn't be an engineer. A support agent would do. Somebody with experience of difficult customers.
+[beat 1.3]
+benny: I do nights.
+plinth: You'd have to stay within one door of her. Until she's satisfied.
+benny: So for ever.
+plinth: I've put it in the calendar. Recurring.
+juno/grump: This is absurd. He works in printers.
+benny/explain: Thank you for contacting support. Have you tried turning it off and on again?
+juno: Don't.
+
+@ lounge cozy
++ halloran@0.5
+[sfx beep]
+halloran/shock: Maureen! The ceiling's stopped. Properly, this time. It's gone.
+@ garage_night cozy
++ benny@0.32 juno@0.68
+[sfx drip]
+benny: There's damp. On your side. Was that you?
+juno: It was his. It's got to go somewhere. It can go on mine.
+benny: That's not a fix. That's just you having it.
+juno: That's what a fix is. I checked.
+benny: What's that list?
+juno/explain: Known issues. All of them. I've ticked one.
+benny: Which?
+juno: Halloran's ceiling. Abe's having his two weeks. I'm covering. I'm going to the first one myself, in the morning.
+benny: Do you want company?
+juno/grump: I want a mug that isn't lying to me.
+[screen CUSTOMER SATISFACTION | 4% | Ticket #2 : OPEN]
+benny: Four. It went up.
+juno: It's fine.
+benny: It isn't. It's four per cent.
+[beat 1.4]
+benny: I'll look at it.
+
+[music sneaky]
+[ins queue 3.6]
+@ supportdesk =
++ patch@0.5
+patch/explain: Thank you for holding! Since the launch was broadcast, everybody knows about the form. One open ticket at a time. You are number eight billion and one in the queue.
+halloran: Maureen! I'm through! I'm on hold. But I'm through!
+patch/explain: Your call is important to us. And this time, somebody's reading them.
+[end]

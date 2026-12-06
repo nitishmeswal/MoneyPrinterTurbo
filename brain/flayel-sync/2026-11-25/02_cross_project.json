@@ -1,0 +1,26 @@
+[
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "163cd18b-de52-436c-a5d6-c110873e58ca",
+      "summary": "CROSS-PROJECT LINK: the founder's video studio is the first real renter (from the video studio brain in Match Match, 2026-11-25). The studio's LTX-2.5 pipeline needs ~23.5 s of RTX 5070 GPU per second of finished video: 150-270 s per 4-7 s clip, a 10-minute episode is hours, and the memelive compilation (77 takes) took ~5 h with ~1 in 4 takes re-rendered after QC. That is exactly the batch-ComfyUI workload gpu-rewards should carry first: queue clip jobs to friends' GPUs overnight and pull results back for QC. Constraints the job type must respect: 12 GB cards cap at ~7 s of 1280x704 per clip; model weights must sit on NVMe (from an HDD one step took 486 s vs 1.2 s); per-take QC runs before anything is stitched; same prompt + seed + still = same motion, so a job is reproducible. Never send test jobs to the founder's personal ComfyUI (8188); the agent already defaults to 8189. GPU Scope reference: this card runs 81-83 C at 100% fan under full load; 7 driver resets were logged Nov 16-22.",
+      "decisions": [
+        "First renter = the founder's own video studio (batch ComfyUI clip jobs)",
+        "Job spec carries prompt + seed + first frame so results are reproducible and verifiable"
+      ],
+      "next_action": "Package one realdrama/memelive clip as a gpu-rewards comfyui job and run it on a friend's GPU end to end"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "1bb561be-af40-466e-9b12-1982e3ce74cb",
+      "summary": "LEARNING RECEIPT #1, made by hand from a month of the founder's Claude Code memory (Nov 2026), as the first sample of what this tool should output. HIDDEN SKILLS SURFACED: (1) Video direction: the founder now names AI-slop tells precisely (cuts inside a clip, jitter, blur drift, neon template UI) and judges hooks, seamless loops and per-beat motion like an editor. (2) Prompting video models: describe only what should be on screen, because negations get drawn; keep prompts versioned so good takes can be re-rendered. (3) GPU and pipeline literacy: VRAM limits, NVMe vs HDD for model weights, decode tiling causing jitter, why a 22B model is slow on 12 GB. (4) Growth experimentation: a 21-day playbook per account with scale/pivot/kill rules and one-variable variants. (5) Product taste: real footage over mocks, one distinct concept per piece, versions kept side by side to compare. (6) Honest feasibility thinking: asks for limits and costs before hype. PATTERN behind all of it: idea -> 'loop until it works' -> brutal review -> the rule gets written down so it is never re-learned. GAP the founder named in a Flayel draft note-to-self: small tasks are a struggle, big projects get picked, and a supervisor would help; a retrace + 'the next small step' after every session is the matching habit.",
+      "decisions": [
+        "A learning receipt = hidden skills with evidence + the pattern behind them + one gap",
+        "Source of truth for receipts = the project's retrace (Flayel retrace_project, PR #26)"
+      ],
+      "next_action": "Turn this format into the Skill repo MVP: feed any Flayel retrace in, get a learning receipt out; test it on 5 builders"
+    }
+  }
+]

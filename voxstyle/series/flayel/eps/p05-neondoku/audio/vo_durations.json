@@ -1,0 +1,30 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\p05-neondoku\\audio\\vo\\beat_01.mp3",
+   "duration": 3.288
+  },
+  {
+   "id": 2,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\p05-neondoku\\audio\\vo\\beat_02.mp3",
+   "duration": 4.56
+  },
+  {
+   "id": 3,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\p05-neondoku\\audio\\vo\\beat_03.mp3",
+   "duration": 5.592
+  },
+  {
+   "id": 4,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\p05-neondoku\\audio\\vo\\beat_04.mp3",
+   "duration": 5.448
+  },
+  {
+   "id": 5,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\p05-neondoku\\audio\\vo\\beat_05.mp3",
+   "duration": 5.136
+  }
+ ],
+ "total": 24.02
+}

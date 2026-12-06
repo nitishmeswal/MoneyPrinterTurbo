@@ -1,0 +1,13 @@
+﻿[write_0] {'wall_s': 34.0, 'prompt_tokens': 2269, 'out_tokens': 1005, 'done_reason': 'stop', 'prompt_tok_s': 805.1, 'gen_tok_s': 33.22}
+writer attempt 0: ['251 narration words; need 150-210', 'last beat must end with flayel.com']
+[write_1] {'wall_s': 30.8, 'prompt_tokens': 3324, 'out_tokens': 1008, 'done_reason': 'stop', 'prompt_tok_s': 9989.7, 'gen_tok_s': 33.12}
+writer attempt 1: ['250 narration words; need 150-210']
+[write_2] {'wall_s': 30.3, 'prompt_tokens': 4371, 'out_tokens': 1008, 'done_reason': 'stop', 'prompt_tok_s': 14078.0, 'gen_tok_s': 33.65}
+writer attempt 2: ['250 narration words; need 150-210']
+.venv\Scripts\python.exe : writer failed after 3 attempts
+At line:1 char:376
++ ... NG='utf-8'; .venv\Scripts\python.exe -u voxstyle\llm\local_director.p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (writer failed after 3 attempts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

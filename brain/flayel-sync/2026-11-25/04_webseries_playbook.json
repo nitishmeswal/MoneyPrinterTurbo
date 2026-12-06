@@ -1,0 +1,68 @@
+[
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "6905bb77-6002-435d-b41e-0f4b6b9e0926",
+      "summary": "WEB SERIES PLAYBOOK 1/5: WHO DOES WHAT (memory import, not new shipping). The photoreal 'AI Drama' web series process, written so any AI tool can run it from Flayel without re-deriving anything. FOUNDER INPUT: the idea (genre to parody, tone, length), the reference vibe (e.g. viral '【AI Drama】' channels), approval at 3 checkpoints (stills sheet, partial cut, final), and brutal critique in plain words ('unreal movement', 'jitter', 'blur'). CLAUDE'S WORK: series bible and cast, the episode script as a Python module, every image and video prompt, running the builds, per-take QC and rerolls, the edit (music, fx, subtitles), the shorts, and writing every lesson back as a rule. WHERE IT LIVES: repo MoneyPrinterTurbo, folder realdrama/ (engine/ build.py comfy.py avcut.py fx.py audio.py facecrop.py; series/<show>/epNN.py; CLAUDE.md = all rules); Claude Code skills ai-webseries (episode -> shorts) and openshorts-clipper; models + ComfyUI on C:\\AI (NVMe). MACHINE + TIME: RTX 5070 12 GB; LTX-2.5 costs ~23.5 s of GPU per second of video (150-270 s per 4-7 s clip), so a 10-minute episode = ~1 h stills + 6-8 h clips + rerolls; shorts take minutes. RESULT SO FAR: POWER LEVEL: 4 ep01 (~10.5 min) and ep02 (9:58), and shorts cut from ep02 that the founder loved.",
+      "decisions": [
+        "The founder gives the idea and the critique; Claude does all production work and records every lesson",
+        "Three checkpoints are mandatory: stills sheet, partial cut, final",
+        "Every new rule goes into realdrama/CLAUDE.md and into Flayel the same day"
+      ],
+      "next_action": "To resume any web-series work cold: read Match Match sessions VIDEO STUDIO BRAIN 1-6 and WEB SERIES PLAYBOOK 1-5 (or retrace_project once flayel-api PR #26 is live), then realdrama/CLAUDE.md"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "6905bb77-6002-435d-b41e-0f4b6b9e0926",
+      "summary": "WEB SERIES PLAYBOOK 2/5: WRITING AN EPISODE. An episode is one Python module, realdrama/series/<show>/epNN.py (template: powerlevel4/ep02.py). Header: ENGINE='ltx', TITLE, EP, NEXT_SUB, YT_TITLE ('【AI Drama】' hook title), ASPECT (1280x576 scope or 1280x704), IMG_STRENGTH=1.0 (first frame locked), IMG_COMPRESSION=10, REALISM=2. CAST: one CAPS token per person per costume/era (KAI, KAITUX, HIRO) with a full visual description; TAG: short on-screen identifier; VOICE: one fixed voice description per person reused in every clip; PLACES + AMBIENCE; LOOK (film-stock line); REFS + IDENTITY for the face pass. SHOTS: id, place, sec (3-8), still (first frame), act (what moves), lines [(WHO, text, delivery)], sound, music, fx (push, crash, flashback, shake, title, end), freeze name cards, lower3 TV banners, reuse, card, fix. WRITING RULES (from the ep01/ep02 reviews): drama first with jokes inside it, a real feeling under every gag; hook in 10 s, cliffhanger at the end; ~1,300-1,450 words of dialogue per 10 min (drafts run 20-25% short, so count); no big physical action in one clip (wind-up -> cut -> reaction); quiet acting, eyelines off the lens; describe ONLY what is on screen because models draw whatever is named, even negated; never write 'tripod' or 'camera'; signs and screens wordless; if an action implies someone off screen write 'X, alone in the frame, looks off to the right'; vary angles; CAPS tokens say exactly who does what to whom.",
+      "decisions": [
+        "Episode = one Python module; ep02.py is the template",
+        "Positive-only prompts; one fixed VOICE line per character",
+        "Original IP only: parody a genre, never copy characters, names, designs or plots"
+      ],
+      "next_action": "New episode: copy ep02.py's structure, write the beat outline first, count dialogue words, then lint prompts with build.py prompt"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "6905bb77-6002-435d-b41e-0f4b6b9e0926",
+      "summary": "WEB SERIES PLAYBOOK 3/5: BUILD AND QC. Commands (repo root, ComfyUI on C:\\AI starts itself): build.py <show>.epNN prompt sNNN (lint) -> stills (2 Z-Image candidates per shot + contact sheet) -> pick s05=b / reroll s11 -> faces (Qwen-Image-Edit-2511 gives each person the face of their reference crop; review faces.jpg; unface where it erased acting) -> clips (LTX-2.5 makes video + dialogue audio in one pass, lip-synced) -> check (Whisper large/small vs script, under 0.6 = reclip) -> reclip sNNN (new motion seed) -> cut (score, fx, subtitles, letterbox -> realdrama/out/). Raw: C:\\AI\\realdrama-raw\\<show>-epNN. FAILURE MODES AND FIXES (all measured): faces/props redrawn mid-shot -> IMG_STRENGTH 1.0 + face pass with face-only crops; invented cuts and extra people -> 'alone in the frame', no implied off-screen people; unreal action -> split into wind-up/cut/reaction; gibberish signs -> wordless signs, text in post; a 3 Hz jitter -> VAEDecodeTiled temporal_size 16 -> 64 (re-renders identical motion if the prompt text is byte-identical, so realism text is versioned); softness mid-clip -> IMG_COMPRESSION 10; out of memory -> keep 1280*704*7 px-seconds, restart ComfyUI after a CUDA OOM. ep02 numbers: 108 shots, 7 rewritten after review, ~1 in 4-7 clips rerolled.",
+      "decisions": [
+        "Never render clips before the founder has seen the stills sheet",
+        "Every clip passes Whisper check + a 5-frame sheet review before the cut",
+        "Approved takes keep byte-identical prompts; prompt-building text is versioned"
+      ],
+      "blockers": [
+        "Speed: the 22B model streams on a 12 GB card; planned upgrades not started: preview-then-final pass, shot linter, character LoRAs, SeedVR2 restore, auto face check"
+      ],
+      "next_action": "Build the preview-then-final pass first: it saves the most GPU hours"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "6905bb77-6002-435d-b41e-0f4b6b9e0926",
+      "summary": "WEB SERIES PLAYBOOK 4/5: SHORTS FROM EPISODES (built and tested 2026-11-25; the founder loved the output). Tool: the founder's openshorts checkout (Desktop\\openshorts, unmodified) run natively with no Docker, through our wrapper openshorts-local/clipper.py and env C:\\AI\\openshorts-env (Python 3.12, CUDA torch for the RTX 5070, ffmpeg in C:\\AI\\tools; av pinned below 16 for faster-whisper). Split of work: openshorts does the mechanics (word-timed transcript, 9:16 crop that follows the speaker with YOLO/MediaPipe, word-snapped cuts, word-by-word captions, hook box); Claude replaces Gemini for the judgment: reads the transcript (for_claude.md) and picks clips with openshorts' own rules: 15-60 s, the 2-second test for a cold viewer, stands alone (move the start earlier, never cut the payoff), one point per clip, plus a hook of 10 words or fewer, YouTube title, TikTok and Instagram copy. Flow: clipper.py prep <episode.mp4> -> Claude writes clips.json -> clipper.py render <job> --no-captions (the episode already burns subtitles; without it text doubles and the bottom line is cropped) -> out/clip_N.mp4 + captions.txt. Test: 3 clips from ep02 (the dragon's prenup, 'he ran the night before our wedding', '3,000 years and a cook asked her this').",
+      "decisions": [
+        "Claude replaces Gemini for clip selection and copy; openshorts code stays untouched",
+        "Shorts from our episodes render with --no-captions (subtitles are already burned in)"
+      ],
+      "next_action": "After each new episode: prep -> pick 4-8 clips -> render -> daily-posts/<date>/ with the seamless loop -> post copy from captions.txt"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "6905bb77-6002-435d-b41e-0f4b6b9e0926",
+      "summary": "WEB SERIES PLAYBOOK 5/5: SHOW STATE, POWER LEVEL: 4 (original shonen power-level parody). Premise: Kai, a burger-shop cook with a power level of 4, is dumped by his fiancee Chloe, whose ring turns out to be the seventh dragon pearl. EP1 'The Seventh Pearl'. EP2 'The Dragon Wants a Prenup' (9:58, 108 shots, 9 parts): Kai's empty wedding; Jade, a dragon, arrives after waiting 50 years for Kai's grandfather Hiro, who summoned her in 1974, said yes, then ran with the seventh pearl the night before their wedding; her prenup (clause three: no microwaving fish); rich Bradley loses everything and becomes a cook; Chloe wants the ring; Pham (the old busboy) explains Hiro ran because marrying a dragon means no aging and no family, so Kai exists because Hiro broke her heart; Bradley steals the ring for Chloe, is caught by Jade and gives it back; Kai returns the pearl to Jade. Cliffhanger: 'Your grandfather didn't die. He made a second wish', and old Hiro is watching from across the rainy street. NEXT: Episode 3 'The Second Wish'. Cast tokens + face refs are in ep02.py (REFS reuse ep01 stills so faces match). Files: realdrama/series/powerlevel4/, finals in realdrama/out/, raw in C:\\AI\\realdrama-raw\\powerlevel4-epNN.",
+      "decisions": [
+        "Returning cast keep their ep01 reference stills so faces match across episodes",
+        "Episode 3 picks up from old Hiro's reveal"
+      ],
+      "next_action": "Episode 3 'The Second Wish': outline with the founder, then the ai-webseries flow"
+    }
+  }
+]

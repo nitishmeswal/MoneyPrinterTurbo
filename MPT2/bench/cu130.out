@@ -1,0 +1,5 @@
+run bench130-1201-0103
+stage             n cached fail     total     avg  swap+GB RAMmin
+C_stats           1      0    0      0.0m    0.5s     0.00   18.3
+C_stage1          1      0    0      1.0m   59.2s     0.64    3.2
+C_stage2          1      0    0      1.0m   62.4s     0.05    1.2

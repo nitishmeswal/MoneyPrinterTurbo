@@ -1,0 +1,15 @@
+[
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "6905bb77-6002-435d-b41e-0f4b6b9e0926",
+      "summary": "WEB SERIES PLAYBOOK 6: FORMATS + STUDIO VIEWER (2026-11-25). Founder feedback: the 9:16 crops of the scope-format episode read as 'out of frame', but the 3-minute LANDSCAPE cut was loved. So deliverables and formats are now decided at the brief: episode 16:9 -> landscape clips = clean cuts of the episode with its own subtitles (best, default); vertical shorts from a landscape episode = cut a subtitle-free master (build.py <ep> cut --clean -> <show>-epNN-clean.mp4) and clip it with the 9:16 face-tracked reframe (good on close-ups, weak on wide/two-person shots); vertical as a main goal = plan short-worthy beats vertical-safe in the script (one person, centred, medium close-up) or re-shoot them natively at 704x1280 (parked: build.py <ep> vertical sNNN); vertical-native series (the selfcast vlog) shoot 9:16 from the start. Clip jobs now output out\\source\\ (the video the clips came from), out\\landscape\\, out\\vertical\\ (+clean), captions.txt, plan.json. STUDIO VIEWER: studio\\view.cmd opens a live terminal dashboard of any production: the founder's brief and deliverables, every stage with live counts probed from disk (stills, face pass, clips with minutes-per-clip and ETA, Whisper check, final/clean cut, clip renders, selfcast capture), approvals waiting with file paths ([a] approve, [o] open, [f] output folder), Claude's activity feed, GPU/ComfyUI/disk, outputs. Claude opens a run per production (studio/run.py new/stage/event/wait/show) and reads approvals before continuing; the founder watches instead of asking.",
+      "decisions": [
+        "Deliverables and formats are decided at the brief; landscape clips are the default for a landscape series",
+        "Vertical shorts come from the clean master, or are planned/re-shot natively when vertical is the goal",
+        "Every production gets a studio run; the founder approves in the viewer or in chat"
+      ],
+      "next_action": "Web series two and the selfcast vlog series: open a studio run at the brief, pick deliverables, then follow the ai-webseries / selfcast-director skills"
+    }
+  }
+]

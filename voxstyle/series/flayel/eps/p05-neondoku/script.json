@@ -1,0 +1,41 @@
+{
+ "title": "NEONDOKU",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "p05",
+ "kind": "project",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Neondoku (Flayel, building, Ship Score 6, no sessions): founder's words: 'Neon colour sudoku ... beam of light through the number is removed one colour so that it's a nice colour sequence and colour combination'. Board on screen is a drawn CONCEPT.",
+ "hot": [
+  "neon",
+  "beam",
+  "colour",
+  "palette"
+ ],
+ "project": "Neondoku",
+ "score": 6,
+ "src": null,
+ "stage": "idea",
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Sudoku. But every number is a neon light."
+  },
+  {
+   "id": 2,
+   "narration": "That's Neondoku, an idea in Flayel, at Ship Score six."
+  },
+  {
+   "id": 3,
+   "narration": "Place a number, and a beam of light crosses it out, and one colour leaves the board."
+  },
+  {
+   "id": 4,
+   "narration": "Solve it, and the colours you cleared become a sequence. A palette you made by solving."
+  },
+  {
+   "id": 5,
+   "narration": "Right now it's one spoken sentence in Flayel. Next: the first playable board."
+  }
+ ]
+}

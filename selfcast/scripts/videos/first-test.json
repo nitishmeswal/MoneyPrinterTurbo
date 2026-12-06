@@ -1,0 +1,14 @@
+{
+  "title": "First test: my AI twin in my own room",
+  "format": "9:16",
+  "lang": "en",
+  "background": "selfcast/me/library/sessions/20261125-163727_calibration/plates/plate__t01.png",
+  "look": {"lighting": "window_day", "outfit": "outfit-1"},
+  "beats": [
+    {"line": "Okay, so this is the first video my AI twin ever made. Same room, same face, same voice.",
+     "shot": "selfie", "act": "he looks into the lens, a little amused, eyebrows up on 'first video'"},
+    {"line": "No way. No way! This actually worked!",
+     "shot": "closeup", "act": "eyes wide in disbelief, then a big grin, shaking his head a little, hands out of frame",
+     "voice": "recorded:selfcast/me/library/sessions/20261125-163727_calibration/voice/voice_line_1__t01.wav"}
+  ]
+}

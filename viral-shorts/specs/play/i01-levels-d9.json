@@ -1,0 +1,33 @@
+{
+ "id": "i01-levels-d9",
+ "idea": "levels",
+ "series": "Stop On Green: 10 Levels",
+ "format": "levels",
+ "engine": "play",
+ "account": "play",
+ "day": 9,
+ "title": "Beat All 10 Levels?",
+ "caption": "Pause on green ⏸️ Every level is faster and the zone gets smaller. What level did you reach? 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 210873,
+ "speedMul": 1.85,
+ "look": {
+  "bg": "#050506",
+  "bg2": "#1A0B26",
+  "glow": "rgba(255,138,28,0.10)",
+  "accent": "#FF8A1C",
+  "needle": "#FF8A1C",
+  "trackBar": [
+   "#3D1660",
+   "#1C0930",
+   "rgba(155,80,230,0.85)"
+  ]
+ }
+}

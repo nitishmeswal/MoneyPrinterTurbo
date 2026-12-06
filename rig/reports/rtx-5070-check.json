@@ -1,0 +1,59 @@
+﻿{
+    "checked":  "2026-12-07T00:38:55",
+    "blockers":  [
+                     "C: has 13 GB free: models + envs need ~130 GB on C: (must be SSD/NVMe, never an HDD)"
+                 ],
+    "warnings":  [
+                     "RAM 31.1 GB works but the pagefile gets used; keep a 32 GB+ pagefile on the NVMe"
+                 ],
+    "gpu":  "NVIDIA GeForce RTX 5070",
+    "vramGB":  11.9,
+    "computeCap":  12,
+    "driver":  "616.92",
+    "pcie":  "Gen4 x16",
+    "powerLimitW":  "250.00",
+    "cudaEnvs":  [
+                     "cu128",
+                     "cu130"
+                 ],
+    "tier":  "nvfp4",
+    "ramGB":  31.1,
+    "cpu":  "AMD Ryzen 5 7600X 6-Core Processor",
+    "os":  "Microsoft Windows 11 Home 26300",
+    "pagefileGB":  23.2,
+    "drives":  [
+                   {
+                       "letter":  "D:",
+                       "freeGB":  74,
+                       "sizeGB":  298,
+                       "media":  "HDD/SATA"
+                   },
+                   {
+                       "letter":  "E:",
+                       "freeGB":  0,
+                       "sizeGB":  0,
+                       "media":  "HDD/SATA"
+                   },
+                   {
+                       "letter":  "C:",
+                       "freeGB":  13,
+                       "sizeGB":  953,
+                       "media":  "SSD/NVMe"
+                   }
+               ],
+    "hasD":  true,
+    "git":  "git version 2.55.0.windows.5",
+    "node":  "v24.19.0",
+    "winget":  "v1.29.380",
+    "python312":  "Python 3.12.10",
+    "claude":  null,
+    "gh":  "gh version 2.100.0 (2026-09-03)",
+    "cudaToolkit":  true,
+    "existing":  {
+                     "comfyui":  true,
+                     "comfyEnv":  true,
+                     "mpt2Env":  true,
+                     "repoVenv":  true,
+                     "MPT_LTX_DIT":  null
+                 }
+}

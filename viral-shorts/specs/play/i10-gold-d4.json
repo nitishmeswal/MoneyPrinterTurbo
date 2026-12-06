@@ -1,0 +1,20 @@
+{
+ "id": "i10-gold-d4",
+ "idea": "gold",
+ "series": "Count The Gold",
+ "format": "gold",
+ "engine": "play",
+ "account": "play",
+ "day": 4,
+ "title": "Can You Keep Count?",
+ "caption": "Count only the GOLD flashes ✨ not the orange ones. Comment your 3 numbers 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 300388
+}

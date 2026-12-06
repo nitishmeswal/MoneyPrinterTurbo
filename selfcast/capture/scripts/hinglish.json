@@ -1,0 +1,22 @@
+{
+  "name": "Hinglish (Roman)",
+  "whisper_lang": "hi",
+  "_doc": "text = what the user reads (Roman script). check = the same words in Devanagari, which is what Whisper writes for Hindi; qc compares against check.",
+  "free_prompt": "Kuch bhi bolo, jaise reels mein bolte ho: aaj kya kiya, kis baat pe gussa aaya, koi tip, koi cheez jiske liye excited ho. Kam se kam ek minute.",
+  "passage": {
+    "text": "Toh dosto, seedhi baat. Maine poora ek hafta subah paanch baje uthne ki koshish ki, aur sach bolun? Pehle din laga main genius hoon. Doosre din bhi theek tha. Lekin Thursday tak main raat ke baarah baje cornflakes kha raha tha, soch raha tha ki yeh sab kyun kar raha hoon. Par ek baat koi nahi batata: alarm se kuch nahi hota. Asli cheez hai pehle bees minute. Phone nahi, email nahi, bas paani, thodi walk, aur ek kaam jo sach mein karna chahta hoon. Bas. Yahi poora secret hai. Dobara karunga? Shayad. Recommend karunga? Agle mahine poochna. Comments mein batao, kya yeh sirf mere saath hota hai?",
+    "check": "तो दोस्तों सीधी बात मैंने पूरा एक हफ्ता सुबह पांच बजे उठने की कोशिश की और सच बोलूं पहले दिन लगा मैं जीनियस हूं दूसरे दिन भी ठीक था लेकिन थर्सडे तक मैं रात के बारह बजे कॉर्नफ्लेक्स खा रहा था सोच रहा था कि यह सब क्यों कर रहा हूं पर एक बात कोई नहीं बताता अलार्म से कुछ नहीं होता असली चीज है पहले बीस मिनट फोन नहीं ईमेल नहीं बस पानी थोड़ी वॉक और एक काम जो सच में करना चाहता हूं बस यही पूरा सीक्रेट है दोबारा करूंगा शायद रिकमेंड करूंगा अगले महीने पूछना कमेंट्स में बताओ क्या यह सिर्फ मेरे साथ होता है"
+  },
+  "lines": [
+    {"emotion": "excited", "text": "Nahi yaar! Sach mein! Yeh toh kaam kar gaya!", "check": "नहीं यार सच में यह तो काम कर गया"},
+    {"emotion": "deadpan", "text": "Haan. Bilkul utna hi bura hua jitna socha tha.", "check": "हां बिल्कुल उतना ही बुरा हुआ जितना सोचा था"},
+    {"emotion": "quiet, close", "text": "Chalo, aaj ek baat batata hoon jo yahan kabhi nahi kahi.", "check": "चलो आज एक बात बताता हूं जो यहां कभी नहीं कही"},
+    {"emotion": "question", "text": "Ruko, kya tumne kabhi yeh notice kiya hai?", "check": "रुको क्या तुमने कभी यह नोटिस किया है"},
+    {"emotion": "laughing", "text": "Mujhse nahi ho raha, sach mein, yeh kitna stupid hai.", "check": "मुझसे नहीं हो रहा सच में यह कितना स्टूपिड है"},
+    {"emotion": "confident", "text": "Yeh raha poora tareeka, ek-ek step.", "check": "यह रहा पूरा तरीका एक एक स्टेप"},
+    {"emotion": "annoyed", "text": "Har baar mere saath hi aisa kyun hota hai?", "check": "हर बार मेरे साथ ही ऐसा क्यों होता है"},
+    {"emotion": "warm", "text": "Thank you, sach mein. Tum log best ho.", "check": "थैंक यू सच में तुम लोग बेस्ट हो"},
+    {"emotion": "fast hook", "text": "Scroll karna band karo, yeh dekhna zaroori hai.", "check": "स्क्रॉल करना बंद करो यह देखना जरूरी है"},
+    {"emotion": "thinking", "text": "Hmm... ruko, ek baar phir se sochta hoon.", "check": "हम्म रुको एक बार फिर से सोचता हूं"}
+  ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "w01-wars-d13",
+ "idea": "wars",
+ "series": "Weapon Wars",
+ "engine": "wars",
+ "account": "wars",
+ "day": 13,
+ "title": "The Final",
+ "caption": "The final 🏆 13 weapons are gone. Who takes the crown? 👇",
+ "hashtags": "#dailysensory #weaponwars #pixelart #satisfying #whowins",
+ "a": "plasma-saber",
+ "b": "morning-star",
+ "alive": [
+  "morning-star",
+  "plasma-saber"
+ ],
+ "out": [
+  "railgun",
+  "flintlock",
+  "viking-axe",
+  "thunder-hammer",
+  "glitch-sword",
+  "trident",
+  "alien-dagger",
+  "katana",
+  "chainsaw",
+  "war-mallet",
+  "frost-spear",
+  "reaper-scythe"
+ ],
+ "seed0": 881703,
+ "result": {
+  "winner": "plasma-saber",
+  "loser": "morning-star",
+  "seed": 886720
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "title": "THE PATH, NOT JUST THE PLAN",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "v09",
+ "kind": "vision",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Sessions (log_session) and captures are stored in order; Retrace (flayel-api PR #26, not merged) replays them oldest-first: labelled IN THE WORKS.",
+ "hot": [
+  "plan",
+  "path",
+  "reason",
+  "Retrace",
+  "proof"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "A plan says where you want to go."
+  },
+  {
+   "id": 2,
+   "narration": "Your vision is also how you got here. Every turn, every reason, every call you made in the real world."
+  },
+  {
+   "id": 3,
+   "narration": "That's the part AI tools throw away."
+  },
+  {
+   "id": 4,
+   "narration": "Flayel logs it. Every session, every thought, every paper ship, in order."
+  },
+  {
+   "id": 5,
+   "narration": "And Retrace, now in the works, will replay it, so any AI can learn how you think, not just what you built."
+  },
+  {
+   "id": 6,
+   "narration": "Your path is the proof of your vision."
+  },
+  {
+   "id": 7,
+   "narration": "Keep the path. Not just the plan."
+  }
+ ]
+}

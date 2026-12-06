@@ -1,0 +1,20 @@
+{
+ "id": "p01-multiplier-d4",
+ "idea": "multiplier",
+ "series": "Ball Multiplier",
+ "format": "multiplier",
+ "engine": "mech",
+ "account": "mech",
+ "day": 4,
+ "title": "Will It Reach 1000?",
+ "caption": "1 ball goes in 🔵 Every gate multiplies it… or not. Guess the final number before it ends 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 710388
+}

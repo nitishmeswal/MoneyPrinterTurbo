@@ -1,0 +1,20 @@
+{
+ "id": "p15-hourglass-d1",
+ "idea": "hourglass",
+ "series": "Hourglass Race",
+ "format": "hourglass",
+ "engine": "mech",
+ "account": "mech",
+ "day": 1,
+ "title": "Which Empties First?",
+ "caption": "Three hourglasses, different necks ⏳ Which one empties first? Pick 1, 2 or 3 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 850097
+}

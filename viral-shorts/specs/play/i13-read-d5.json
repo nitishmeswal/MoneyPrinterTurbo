@@ -1,0 +1,20 @@
+{
+ "id": "i13-read-d5",
+ "idea": "read",
+ "series": "Speed Read",
+ "format": "speed-read",
+ "engine": "play",
+ "account": "play",
+ "day": 5,
+ "title": "Faster Than Your Brain?",
+ "caption": "Read every word 📖 then answer. It gets faster every round. Comment your score 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 330485
+}

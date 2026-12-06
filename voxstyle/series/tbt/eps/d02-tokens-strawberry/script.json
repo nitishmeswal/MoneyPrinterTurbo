@@ -1,0 +1,59 @@
+{
+ "title": "WHY AI CAN'T SPELL STRAWBERRY",
+ "series": "TOKEN BY TOKEN",
+ "day": 2,
+ "level": 0,
+ "format": "UNDER THE HOOD",
+ "fmt": "H",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "tiktoken cl100k_base (GPT-4): 'strawberry' -> [496 'str', 675 'aw', 15717 'berry']; ' strawberry' -> [73700]. OpenAI rule of thumb: 1 token ~ 4 characters ~ 3/4 of an English word.",
+ "hot": [
+  "strawberry",
+  "tokens.",
+  "tokens",
+  "token",
+  "numbers.",
+  "hidden",
+  "four",
+  "currency"
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Ask an AI how many R's are in strawberry, and for years it said two. Wrong."
+  },
+  {
+   "id": 2,
+   "narration": "Here's why. AI doesn't read letters. It reads tokens."
+  },
+  {
+   "id": 3,
+   "narration": "Before your message reaches the model, a tokenizer chops it into chunks. GPT-4's tokenizer cuts strawberry into three: S-T-R, A-W, berry."
+  },
+  {
+   "id": 4,
+   "narration": "Each chunk becomes an ID number. Four ninety-six. Six seventy-five. Fifteen seven seventeen. The model only ever sees the numbers."
+  },
+  {
+   "id": 5,
+   "narration": "And in the middle of a sentence, strawberry is just one token. Number seventy-three thousand seven hundred. The letters are hidden inside."
+  },
+  {
+   "id": 6,
+   "narration": "Counting R's in that is like counting letters in a word you've only ever seen as an emoji."
+  },
+  {
+   "id": 7,
+   "narration": "Rule of thumb: one token is about four characters, or three quarters of a word."
+  },
+  {
+   "id": 8,
+   "narration": "And tokens are the currency of AI. Limits, speed, and prices are all counted in tokens."
+  },
+  {
+   "id": 9,
+   "narration": "Day three: how a pile of numbers went to school."
+  }
+ ]
+}

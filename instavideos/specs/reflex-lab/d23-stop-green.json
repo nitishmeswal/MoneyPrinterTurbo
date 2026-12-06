@@ -1,0 +1,56 @@
+{
+ "id": "d23-stop-green",
+ "idea": "stop-on-green",
+ "variant": 7,
+ "format": "stop-green",
+ "title": "Round 7 Is Only 2°",
+ "rounds": [
+  [
+   1.3,
+   18
+  ],
+  [
+   1.75,
+   13
+  ],
+  [
+   2.2,
+   9
+  ],
+  [
+   2.7,
+   6
+  ],
+  [
+   3.2,
+   4
+  ],
+  [
+   3.7,
+   3
+  ],
+  [
+   4.2,
+   2
+  ]
+ ],
+ "look": {
+  "bg": "#050506",
+  "bg2": "#1A0B26",
+  "glow": "rgba(255,138,28,0.10)",
+  "accent": "#FF8A1C",
+  "needle": "#FF8A1C",
+  "track": "rgba(130,60,210,0.85)"
+ },
+ "account": "reflex-lab",
+ "engine": "reflex",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 169001,
+ "day": 7
+}

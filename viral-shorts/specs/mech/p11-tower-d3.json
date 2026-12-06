@@ -1,0 +1,20 @@
+{
+ "id": "p11-tower-d3",
+ "idea": "tower",
+ "series": "Block Tower",
+ "format": "jenga",
+ "engine": "mech",
+ "account": "mech",
+ "day": 3,
+ "title": "Guess The Fatal Block",
+ "caption": "One block at a time 🧱 Which pull brings it down? Comment the number 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 810291
+}

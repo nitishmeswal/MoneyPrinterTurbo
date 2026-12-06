@@ -1,0 +1,57 @@
+{
+ "title": "HOW AI AGENTS ACTUALLY WORK",
+ "series": "TOKEN BY TOKEN",
+ "day": 19,
+ "level": 3,
+ "format": "TRY IT",
+ "fmt": "T",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Agent loop: tool definitions -> model emits tool call -> runtime executes -> result appended -> repeat. MCP = Model Context Protocol (Anthropic, Nov 2024). This series was produced by Claude Code through tool calls.",
+ "hot": [
+  "loop.",
+  "tools,",
+  "tool",
+  "call.",
+  "result",
+  "Think,",
+  "act,",
+  "observe.",
+  "MCP,",
+  "USB-C,"
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "An LLM can only write text. So how does an AI agent code, search and click? One simple loop."
+  },
+  {
+   "id": 2,
+   "narration": "Step one: the model gets your goal, plus a list of tools. Run a command. Read a file. Search the web."
+  },
+  {
+   "id": 3,
+   "narration": "Step two: instead of answering, it writes a tool call. Basically: please run this."
+  },
+  {
+   "id": 4,
+   "narration": "Step three: the app runs it, and pastes the result back into the context window."
+  },
+  {
+   "id": 5,
+   "narration": "Then the model reads the result and picks the next step. Think, act, observe. Repeat until done."
+  },
+  {
+   "id": 6,
+   "narration": "This series is proof. An AI agent downloaded the model, checked its checksum, ran the tests, and rendered these videos. One tool call at a time."
+  },
+  {
+   "id": 7,
+   "narration": "And MCP, the Model Context Protocol, is a standard plug that lets any app offer tools to any model. Like USB-C, but for AI."
+  },
+  {
+   "id": 8,
+   "narration": "Day twenty, the finale: what comes after LLMs."
+  }
+ ]
+}

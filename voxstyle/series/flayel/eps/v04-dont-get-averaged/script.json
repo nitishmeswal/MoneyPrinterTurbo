@@ -1,0 +1,50 @@
+{
+ "title": "DON'T GET AVERAGED",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "v04",
+ "kind": "vision",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "LLMs predict likely text; Flayel keeps the project's memory and its personality lens (personalities.py) in every context block.",
+ "hot": [
+  "common",
+  "likely",
+  "original",
+  "edge",
+  "average"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Ask an AI for a startup idea, and you'll get the most common one."
+  },
+  {
+   "id": 2,
+   "narration": "That's how these models work. They predict the likely answer."
+  },
+  {
+   "id": 3,
+   "narration": "Likely is the opposite of original."
+  },
+  {
+   "id": 4,
+   "narration": "Your edge is the part nobody else would say."
+  },
+  {
+   "id": 5,
+   "narration": "Flayel holds that edge in your project's memory, and in the lens you pick for it."
+  },
+  {
+   "id": 6,
+   "narration": "So the model works inside your angle, instead of pulling you back to the middle."
+  },
+  {
+   "id": 7,
+   "narration": "Use the average machine. Don't become average."
+  }
+ ]
+}

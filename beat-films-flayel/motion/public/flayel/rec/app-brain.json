@@ -1,0 +1,116 @@
+{
+ "name": "app-brain",
+ "frames": 156,
+ "seconds": 11.679756879806519,
+ "size": null,
+ "events": [
+  {
+   "t": 0.92,
+   "type": "move",
+   "x": 576.4921875,
+   "y": 265.75
+  },
+  {
+   "t": 1.442,
+   "type": "click",
+   "x": 576.4921875,
+   "y": 265.75,
+   "label": "Architecture"
+  },
+  {
+   "t": 1.528,
+   "type": "mark",
+   "label": "bucket:Architecture"
+  },
+  {
+   "t": 2.87,
+   "type": "move",
+   "x": 762.1640625,
+   "y": 265.75
+  },
+  {
+   "t": 3.39,
+   "type": "click",
+   "x": 762.1640625,
+   "y": 265.75,
+   "label": "Progress"
+  },
+  {
+   "t": 3.474,
+   "type": "mark",
+   "label": "bucket:Progress"
+  },
+  {
+   "t": 4.803,
+   "type": "move",
+   "x": 947.828125,
+   "y": 265.75
+  },
+  {
+   "t": 5.33,
+   "type": "click",
+   "x": 947.828125,
+   "y": 265.75,
+   "label": "Decisions"
+  },
+  {
+   "t": 5.414,
+   "type": "mark",
+   "label": "bucket:Decisions"
+  },
+  {
+   "t": 7.003,
+   "type": "move",
+   "x": 1133.4921875,
+   "y": 265.75
+  },
+  {
+   "t": 7.529,
+   "type": "click",
+   "x": 1133.4921875,
+   "y": 265.75,
+   "label": "User Feedback"
+  },
+  {
+   "t": 7.61,
+   "type": "mark",
+   "label": "bucket:User Feedback"
+  },
+  {
+   "t": 8.939,
+   "type": "move",
+   "x": 1319.1640625,
+   "y": 265.75
+  },
+  {
+   "t": 9.461,
+   "type": "click",
+   "x": 1319.1640625,
+   "y": 265.75,
+   "label": "Monetization"
+  },
+  {
+   "t": 9.545,
+   "type": "mark",
+   "label": "bucket:Monetization"
+  },
+  {
+   "t": 10.87,
+   "type": "move",
+   "x": 390.828125,
+   "y": 265.75
+  },
+  {
+   "t": 11.398,
+   "type": "click",
+   "x": 390.828125,
+   "y": 265.75,
+   "label": "Vision"
+  },
+  {
+   "t": 11.48,
+   "type": "mark",
+   "label": "bucket:Vision"
+  }
+ ]
+}

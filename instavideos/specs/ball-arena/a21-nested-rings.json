@@ -1,0 +1,113 @@
+{
+ "id": "a21-nested-rings",
+ "idea": "nested-rings",
+ "variant": 4,
+ "title": "6 Rings. How Many Can It Break?",
+ "durationSec": 38,
+ "hud": "layers",
+ "seeds": 240,
+ "rules": {
+  "gravity": 1100,
+  "rings": [
+   {
+    "R": 130,
+    "w": 12,
+    "n": 720,
+    "gap": [
+     60,
+     34
+    ],
+    "rot": -34
+   },
+   {
+    "R": 185,
+    "w": 12,
+    "n": 720,
+    "gap": [
+     135,
+     30
+    ],
+    "rot": 42
+   },
+   {
+    "R": 240,
+    "w": 12,
+    "n": 720,
+    "gap": [
+     210,
+     27
+    ],
+    "rot": -50
+   },
+   {
+    "R": 295,
+    "w": 12,
+    "n": 720,
+    "gap": [
+     285,
+     24
+    ],
+    "rot": 58
+   },
+   {
+    "R": 350,
+    "w": 12,
+    "n": 720,
+    "gap": [
+     360,
+     22
+    ],
+    "rot": -66
+   },
+   {
+    "R": 405,
+    "w": 12,
+    "n": 720,
+    "gap": [
+     435,
+     20
+    ],
+    "rot": 74
+   }
+  ],
+  "balls": [
+   {
+    "name": "Gold",
+    "hex": "#F2C14E",
+    "r": 15,
+    "speed": 900
+   }
+  ],
+  "win": "all_rings"
+ },
+ "choice": {
+  "label": "Yes or no?",
+  "options": [
+   {
+    "text": "YES",
+    "color": "#3DDC84"
+   },
+   {
+    "text": "NO",
+    "color": "#FF4D4D"
+   }
+  ]
+ },
+ "payoff": {
+  "yes": "ALL {n} RINGS!",
+  "no": "STUCK AT {layers}/{n}",
+  "sub": "Did you call it?"
+ },
+ "account": "ball-arena",
+ "engine": "sim",
+ "music": {
+  "bpm": 120,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.34
+ },
+ "instrument": "marimba",
+ "seed0": 173001,
+ "day": 4
+}

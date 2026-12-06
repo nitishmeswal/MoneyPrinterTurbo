@@ -1,0 +1,55 @@
+{
+ "title": "EVERY ANSWER IS A GUESS",
+ "series": "TOKEN BY TOKEN",
+ "day": 1,
+ "level": 0,
+ "format": "EXPLAINED",
+ "fmt": "E",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "LLM = next-token predictor (GPT = Generative Pre-trained Transformer). Probabilities on screen are ILLUSTRATIVE.",
+ "hot": [
+  "guess",
+  "guess.",
+  "next",
+  "one",
+  "word",
+  "stacked.",
+  "autocomplete",
+  "novel."
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Every answer ChatGPT ever gave you was a guess. One word at a time."
+  },
+  {
+   "id": 2,
+   "narration": "A large language model does exactly one thing. It reads your text and predicts what comes next."
+  },
+  {
+   "id": 3,
+   "narration": "Type: the cat sat on the. It doesn't know the answer. It ranks every possible next word. Mat? Very likely. Sofa? Maybe. Spaceship? Nah."
+  },
+  {
+   "id": 4,
+   "narration": "It picks one, adds it to the text, and asks the same question again. And again. Thousands of times."
+  },
+  {
+   "id": 5,
+   "narration": "That's the whole magic trick. Your essay, your code, your breakup text. All one-word guesses, stacked."
+  },
+  {
+   "id": 6,
+   "narration": "So why does it feel smart? Because guessing well across the whole internet forced it to soak up grammar, facts, and how people think."
+  },
+  {
+   "id": 7,
+   "narration": "Your phone's autocomplete guesses your next word. An LLM is that idea, scaled up until it can write a novel."
+  },
+  {
+   "id": 8,
+   "narration": "Day two: it can't even see words."
+  }
+ ]
+}

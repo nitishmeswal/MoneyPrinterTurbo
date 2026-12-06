@@ -1,0 +1,20 @@
+{
+ "id": "p02-traps-d3",
+ "idea": "traps",
+ "series": "Multiplier vs Traps",
+ "format": "mult-traps",
+ "engine": "mech",
+ "account": "mech",
+ "day": 3,
+ "title": "Will Any Survive?",
+ "caption": "Multiply first, then the traps 🪚 How many make it to the end? Guess 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 720291
+}

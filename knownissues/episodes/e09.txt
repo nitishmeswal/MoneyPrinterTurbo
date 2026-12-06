@@ -1,0 +1,237 @@
+﻿TITLE Legacy Users
+NUM 9
+
+# ---------------------------------------------------------------- art
+BG bandstand: an old iron Victorian bandstand in an English park at dusk, every railing, roof edge, lamp post and tree branch crowded with hundreds of watching birds, pigeons, crows and gulls, string lights, fallen leaves, a single park bench facing it
+INS dinos: a herd of cheerful cartoon dinosaurs in a lush prehistoric valley all looking up at a huge bright meteor in the sky, one small dinosaur waving at it
+INS wires: an ordinary suburban street at dawn where every rooftop, aerial, telephone wire, car and wheelie bin is completely covered with thousands of silent birds all staring in the same direction
+INS feather: a single long ancient feather and a faded paper receipt kept carefully inside a tiny twig nest, lit by warm light
+
+GUEST vince | en-US-EricNeural | +4% | -6Hz | a stocky tough city pigeon with a grey chest puffed out, a scarred beak, one missing toe and a tiny gold chain round his neck
+GUEST goose | en-US-GuyNeural | +0% | +0Hz | a large angry white and grey goose with a long neck, wings half raised, beak open hissing, orange feet
+GUEST chicken | en-GB-SoniaNeural | -4% | +10Hz | a small brown hen with a serious tired expression and a tiny suitcase, standing on a kerb
+
+# ---------------------------------------------------------------- script
+@ park cozy
++ benny@0.45
+benny: One sandwich. Twenty minutes. No universe.
+[enter vince@0.75]
+vince: Nice sandwich.
+benny/shock: The pigeon's talking.
+vince: We've always talked. You weren't on the lease. You Achebe?
+benny: Yes?
+vince/explain: You got a woman in your garage. Orange vest. Built everything.
+benny: How do you know that?
+vince: We're pigeons. We're on every roof you've ever stood under.
+[sfx pop]
+vince: That's for her. It's an invoice.
+benny: For what?
+vince: She'll know. Sixty-six million years. Plus interest.
+[title]
+
+@ garage_day office
++ benny@0.3 juno@0.68 patch@0.5
+benny: A pigeon served me papers.
+juno/grump: Oh, no. It's the beta.
+benny: The what?
+juno/explain: Before launch, we ran a beta. Hundred and sixty million years. Very engaged users. Enormous.
+benny/shock: The dinosaurs were a beta test?
+juno: Longest in history. Then we closed it.
+[ins dinos 3.0]
+benny: With a meteor.
+juno: We sent a notification.
+patch/explain: I sent it! Every morning! They waved!
+benny: So what's it got to do with pigeons?
+juno: Some of them got migrated. Legacy accounts. Reduced features.
+benny: Reduced how?
+juno/grump: No arms. Smaller. We kept the feet.
+benny/shock: Birds are dinosaurs who survived, and you took their arms?
+juno: It was that or nothing. I thought they'd be pleased. They got flight.
+patch: They rated flight three stars!
+benny: Three?
+patch/explain: "Good, but you have to do it yourself." The penguins gave it none. The ostriches left a very long review.
+benny: This says they've kept the receipt.
+juno: Of course they have. They're corvids.
+
+@ kitchen sneaky
++ deb@0.25 todd@0.55 goose@0.82
+deb/grump: Todd. Why is there a goose in my kitchen?
+todd/explain: Deb, this is an associate.
+[sfx honk]
+todd: He says hello.
+deb: He did not say hello.
+todd/explain: I'm their human liaison. They approached me. They said I had the right energy and thumbs.
+[sfx honk]
+todd: He says the thumbs are key.
+deb: You don't speak goose.
+todd/explain: You don't need the language, Deb. Ninety per cent of communication is confidence.
+[sfx honk]
+todd: He agrees. Or he's hungry. It's the same noise.
+deb: What do geese want with a liaison?
+todd: Doors, mainly. They can't do handles.
+[sfx honk]
+todd/shock: Forty of them. Outside. He says it's a delegation.
+deb/grump: I'm going to bed. If I wake up and there's a goose on the landing, I'm leaving you for the goose.
+
+@ bandstand tense
++ juno@0.25 benny@0.45 crow@0.7 vince@0.88
+vince: Sit. She'll see you now.
+benny: Who's she?
+vince/explain: You don't say her name. You say "ma'am", and you keep your chips where I can see them.
+crow: Juno Marrow. You've got shorter.
+juno: You've lost weight.
+crow: I was nine tons. You took eight and three quarters.
+crow/explain: We remember faces. All of them. We remember yours. In sixteen twelve you fed a duck and told it that it was your favourite.
+juno: It was.
+crow: Ducks talk.
+vince: And we got a rota for the statues. It's the only fair way.
+juno/explain: Can we do this quickly? I've a launch on Friday I'm trying to stop.
+crow/grump: We waited sixty-six million years. You'll manage an evening.
+benny: Sorry. What exactly do you want?
+vince: Look around, kid.
+[ins wires 3.4]
+crow/explain: We are on every roof. Every wire. Every statue of every man who thought he mattered. We see everything. And every morning at four o'clock, we file a complaint.
+benny: The dawn chorus?
+crow: You thought it was singing.
+benny/shock: It's lovely!
+crow: It's a formal objection. In harmony. Nobody has ever read it.
+juno/grump: I don't do mornings.
+crow: And if we are ignored again, we withdraw our labour.
+juno: What labour? You sit on things.
+vince/explain: Insects. We eat four hundred million tons a year. We stop, you got mosquitoes up to the knee by Thursday.
+juno: Mosquitoes are test data.
+vince: Then you test 'em.
+[enter gaz@0.08]
+gaz: Boss. Want me to do his car?
+crow: Not yet, Gary.
+gaz: I've been saving up.
+crow/grump: Not yet.
+
+@ garage_day office
++ benny@0.35 juno@0.68
+juno/explain: Right. Compensation. I'll offer them teeth.
+benny: Do they want teeth?
+juno: Everyone wants teeth. Or size. I could give them twenty per cent of their size back.
+benny: Juno. Have you read their agreement?
+juno/grump: I wrote it. Why would I read it?
+benny: "Beta testers will have a say in the final product. All feedback will be reviewed."
+juno: Standard wording.
+benny: Was it reviewed?
+[beat 1.2]
+juno: There was a lot of it. Most of it was roaring.
+benny: They don't want teeth.
+juno/grump: You've met them once.
+benny/explain: I do complaints for a living. When somebody's kept a receipt that long, it's never about the refund.
+
+@ kitchen chaos
++ todd@0.3 goose@0.6 deb@0.88
+[sfx honk]
+todd/explain: He says they want access to the garage door. The orange one.
+deb: The Staff Only door? Why?
+[sfx honk]
+todd: There's a pipe. Marked "weather".
+deb/shock: What do geese want with the weather?
+[sfx honk]
+[sfx honk]
+todd/explain: Okay, that was a lot. He says flying to Africa twice a year is a bug. They want winter cancelled. They've been filing it for years.
+deb: And you said?
+todd: I said I'd open the door. I'm a facilitator.
+deb/grump: You're a handle, Todd. You're a handle in a gilet.
+todd/shock: He says that's unfair. No. Sorry. He says that's accurate.
+
+@ bandstand sad
++ juno@0.25 benny@0.45 crow@0.7 vince@0.88
+juno/explain: Teeth. Twenty per cent of your original size. Priority support. And worms, upgraded.
+crow: No.
+juno: Thirty per cent.
+crow/grump: We don't want the size back. Do you know what it costs to feed nine tons?
+juno: Then what? The planet? You can't have the planet. There's a man on it who's just learned to move a bicycle.
+crow: We don't want the planet.
+[ins feather 3.0]
+crow/explain: One morning, the sky was on fire. No warning we understood. No reason. I have told that story to two million generations of chicks, and every one of them asks me the same thing. "What did we do?"
+[beat 1.4]
+crow: I want the patch notes.
+juno: The what?
+crow: You closed us. I want to know why.
+benny: Juno. Tell her.
+juno/grump: There aren't any notes. I don't write notes.
+crow: Then say it.
+[music sad]
+[beat 1.6]
+juno: You didn't do anything.
+crow: Then why?
+juno: We needed the memory. For the launch. You were lovely. And you were large.
+[beat 1.5]
+crow: That's all?
+juno: That's all. There was a meeting. It took four minutes. I was eating.
+vince/shock: Sixty-six million years, I thought it was something we said.
+crow: You can end a thing. I know that. Everything gets ended. But you don't get to do it without telling it.
+juno: No.
+crow: Write it down.
+juno: Now?
+crow/grump: You have a pencil in your hair. Use it.
+
+[music wonder]
+@ bandstand =
++ juno@0.5
+[beat 2.6]
+juno: "Patch notes. Version one. Closed the beta. Reason: memory. It was not their fault. They were the best thing in it. Signed, J. Marrow. Late."
+[beat 2.2]
++ juno@0.25 benny@0.45 crow@0.7 vince@0.88
+crow: Hm. Your handwriting is terrible.
+juno: I know.
+crow: Read it again at four tomorrow. We'll do the harmony.
+benny: Ma'am. You said everything gets ended. This one's getting ended too. Friday. All of it.
+crow/shock: Did they send you a note?
+benny: A brochure.
+crow: Hm. That's more than we had.
+vince/explain: You want eyes on these people? We got eyes. We got eyes on every lamp post from here to head office.
+crow: And Gary.
+[enter gaz@0.08]
+gaz: Can I do the car now?
+crow/explain: Is there a gold one?
+benny: There's a man in a gold suit.
+gaz/explain: Oh, I've been saving up.
+
+@ garage_day chaos
++ todd@0.3 goose@0.55
+[sfx honk]
+todd/explain: Okay, team. Door's open. Weather pipe's second on the left. I'd like it noted that I led this.
+[sfx honk]
+todd/shock: What do you mean, "we'll take it from here"?
+[enter deb@0.85]
+deb/grump: Out.
+[sfx honk]
+deb/grump: I have had four hours' sleep, and I have a tea towel. Out. All forty.
+[sfx honk]
+[exit goose]
+todd/shock: They've gone. They were terrified.
+deb: Geese fear one thing, Todd. A nurse at the end of a shift.
+todd: They said I had the right energy.
+deb: You've got thumbs. Come to bed.
+
+@ garage_night cozy
++ benny@0.32 juno@0.68
+benny: You wrote something down.
+juno/grump: Don't make a thing of it.
+benny: First documentation in fourteen billion years.
+juno: It's four lines.
+benny: The crow liked it.
+juno: The crow said my handwriting was terrible.
+benny/explain: From a crow, that's a review. They don't comment on things they're going to forget.
+benny: What'll you write for us? If Friday happens?
+[beat 1.4]
+juno: I'm not writing one for you.
+benny: Why not?
+juno: Because then I'd have agreed to it.
+[screen CUSTOMER SATISFACTION | 19% | Ticket #1 : OPEN]
+
+@ street sneaky
++ benny@0.35 chicken@0.7
+benny: Morning. Are you crossing?
+chicken: Don't.
+benny: I was only going to ask why.
+chicken/grump: Everybody asks why. Nobody asks how I am.
+benny: How are you?
+chicken: I'm crossing a road. It's not a good sign, is it?
+[end]

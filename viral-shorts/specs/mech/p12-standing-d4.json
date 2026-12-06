@@ -1,0 +1,20 @@
+{
+ "id": "p12-standing-d4",
+ "idea": "standing",
+ "series": "Last Ball Standing",
+ "format": "last-standing",
+ "engine": "mech",
+ "account": "mech",
+ "day": 4,
+ "title": "Last One Wins",
+ "caption": "The hammer keeps spinning 🔨 Which colour is the last one standing? Pick yours 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 820388
+}

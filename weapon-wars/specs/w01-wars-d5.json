@@ -1,0 +1,37 @@
+{
+ "id": "w01-wars-d5",
+ "idea": "wars",
+ "series": "Weapon Wars",
+ "engine": "wars",
+ "account": "wars",
+ "day": 5,
+ "title": "Who Gets Wiped Off?",
+ "caption": "Every loser is wiped off the wheel ❌ 10 weapons left. Who's your pick to win it all? 👇",
+ "hashtags": "#dailysensory #weaponwars #pixelart #satisfying #whowins",
+ "a": "glitch-sword",
+ "b": "reaper-scythe",
+ "alive": [
+  "war-mallet",
+  "katana",
+  "morning-star",
+  "trident",
+  "reaper-scythe",
+  "chainsaw",
+  "frost-spear",
+  "plasma-saber",
+  "alien-dagger",
+  "glitch-sword"
+ ],
+ "out": [
+  "railgun",
+  "flintlock",
+  "viking-axe",
+  "thunder-hammer"
+ ],
+ "seed0": 880655,
+ "result": {
+  "winner": "reaper-scythe",
+  "loser": "glitch-sword",
+  "seed": 884461
+ }
+}

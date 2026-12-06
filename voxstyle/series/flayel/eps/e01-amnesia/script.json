@@ -1,0 +1,55 @@
+{
+ "title": "YOUR AI HAS AMNESIA",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "e01",
+ "kind": "flayel",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Flayel vision (MCP context): problem = every AI chat starts knowing nothing; re-explain vision, stack, decisions, what broke last week; most thinking sits in notes, DMs and heads; projects die quietly between sessions. Landing copy: 'the 15-min context dump', 'Your AI tools forget. Flayel remembers.'",
+ "hot": [
+  "amnesia",
+  "again",
+  "quiet",
+  "remembers",
+  "Flayel",
+  "memory"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Every AI chat you open starts with amnesia."
+  },
+  {
+   "id": 2,
+   "narration": "It doesn't know your project. Not the vision, not the stack, not what you decided last week."
+  },
+  {
+   "id": 3,
+   "narration": "So you explain it again. And again. The fifteen-minute context dump, every single chat."
+  },
+  {
+   "id": 4,
+   "narration": "And most of your thinking never even reaches the tool. It lives in notes, DMs, and your head."
+  },
+  {
+   "id": 5,
+   "narration": "That's how projects die. Not loudly. They just go quiet between sessions."
+  },
+  {
+   "id": 6,
+   "narration": "Flayel is the memory layer for building with AI."
+  },
+  {
+   "id": 7,
+   "narration": "It holds your vision, stack, decisions and progress, and hands them to Claude, ChatGPT, Cursor or Gemini."
+  },
+  {
+   "id": 8,
+   "narration": "Your AI tools forget. Flayel remembers."
+  }
+ ]
+}

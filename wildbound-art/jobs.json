@@ -1,0 +1,2321 @@
+{
+  "generatedAt": "2026-11-23T21:07:05.147Z",
+  "species": [
+    {
+      "id": "kindlet",
+      "element": "pyre",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "bruiser",
+      "names": [
+        "Kindlet",
+        "Cinderpup",
+        "Blazehound",
+        "Pyreclaw"
+      ],
+      "concept": "a fox pup with ember-orange fur, a flickering flame-tipped tail and soot-black paws, ember-orange and soot palette",
+      "temperament": "Proud",
+      "forms": [
+        "Kindlet's tail flame flickers brighter whenever it feels proud of itself, which is most of the time. It pounces on anything that moves, including its own shadow.",
+        "Cinderpup leaves little scorched paw prints on wooden floors. It gives a sharp yip to Rally itself before every scrap.",
+        "Blazehound's mane catches fire when it runs flat out. It tracks prey by the smell of smoke and never abandons a chase.",
+        "Pyreclaw's claws glow white-hot when it Rampages. Rangers tell of one that held a Hearthhollow gate alone through a whole night of Hunter raids."
+      ]
+    },
+    {
+      "id": "waxwick",
+      "element": "pyre",
+      "rarity": "common",
+      "body": "biped",
+      "archetype": "support",
+      "names": [
+        "Waxwick",
+        "Candlewick",
+        "Waxwarden",
+        "Chandelord"
+      ],
+      "concept": "a little living candle creature of cream wax with a dancing flame on its head and melted-wax drips forming its stubby arms, honey-yellow and cream palette",
+      "temperament": "Kind",
+      "forms": [
+        "Waxwick shares its warmth with lost travellers and burns a little shorter each time. A night's sleep somewhere warm lets it grow back.",
+        "Candlewick cups a second, smaller flame in its waxy hands and uses it to mend its friends' wounds. It hates draughts more than anything.",
+        "Waxwarden's wax hardens into a thick shell when it Guards, then softens again to Regrow. Old chapels kept one to watch through the night.",
+        "Chandelord wears a ring of candle flames around its head. As long as one flame still burns, it can rekindle all the others."
+      ]
+    },
+    {
+      "id": "cokemole",
+      "element": "pyre",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "tank",
+      "names": [
+        "Cokemole",
+        "Clinkermole",
+        "Slagdigger",
+        "Magmolord"
+      ],
+      "concept": "a stout mole made of living coal with a long tapering snout ending in a glowing star of ember tendrils, huge spade-shaped digging paws glowing red-hot at the tips, and black obsidian glass growing along its spine, coal-black and ember-orange palette",
+      "temperament": "Stubborn",
+      "forms": [
+        "Cokemole sniffs out heat with the glowing star of tendrils on its nose. It tunnels toward warmth and leaves tunnels of glass behind it.",
+        "Clinkermole's hide has cracked into plates of clinker rock, and black glass shards are pushing out along its spine. It shrugs off blows that would floor most creatures.",
+        "Slagdigger lowers its glowing snout and charges like a battering ram. The obsidian plates on its shoulders are glass forged by its own body heat.",
+        "Magmolord rears up to show the ridge of obsidian spires on its back. Mining towns in Cinderreach mark their deepest shafts with its claw prints as a warning."
+      ]
+    },
+    {
+      "id": "chilimp",
+      "element": "pyre",
+      "rarity": "common",
+      "body": "biped",
+      "archetype": "sniper",
+      "names": [
+        "Chilimp",
+        "Spiceling",
+        "Habanix",
+        "Infernimp"
+      ],
+      "concept": "a tiny mischievous imp shaped like a glossy red chili pepper with a curly green stem hat and a pointed tail, crimson and leaf-green palette",
+      "temperament": "Mischievous",
+      "forms": [
+        "One nip from Chilimp's tail is said to make a grown warrior cry for a week. It darts in, nips and is gone before anyone can blink.",
+        "Spiceling hides in pepper gardens and pelts passers-by with dried seeds. It is far too fast to catch and far too pleased with itself.",
+        "Habanix's skin heats up the angrier it gets, until it glows like a coal. It always strikes first and laughs at slower foes.",
+        "Infernimp's breath scorches stone. It Hastes around its foe's first swing and answers with a Scorch that keeps burning."
+      ]
+    },
+    {
+      "id": "strikelet",
+      "element": "pyre",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "glass",
+      "names": [
+        "Strikelet",
+        "Strikequill",
+        "Flintspine",
+        "Pyroquill"
+      ],
+      "concept": "a small hedgehog whose spines are grey flint shards that throw sparks, with an ember glow between the spines, stone-grey and spark-orange palette",
+      "temperament": "Jumpy",
+      "forms": [
+        "Strikelet curls up and rolls downhill, scattering sparks that start campfires. It is fragile, so it never stops moving.",
+        "Strikequill rattles its flint spines in warning, throwing off little showers of sparks. When that fails, it fires the spines.",
+        "Flintspine's spines are sharp enough to strike fire from steel. It hits hard and fast, before anything can touch its thin hide.",
+        "Pyroquill launches a volley of burning quills that can set a hillside ablaze. Afterwards it naps, exhausted, in the middle of the fire."
+      ]
+    },
+    {
+      "id": "slagling",
+      "element": "pyre",
+      "rarity": "common",
+      "body": "blob",
+      "archetype": "tank",
+      "names": [
+        "Slagling",
+        "Slagcrawl",
+        "Moltenslug",
+        "Obsidiax"
+      ],
+      "concept": "a squat slug of cooling magma with a crust of dark rock plates, glowing orange cracks and two little eye stalks, basalt-black and molten-orange palette",
+      "temperament": "Patient",
+      "forms": [
+        "Wherever a Slagling rests for the night, the ground stays warm until morning. It is slow, but very little can hurt it.",
+        "Slagcrawl's rock crust thickens every time it is struck. It inches forward, leaving a trail of cooling black glass.",
+        "Moltenslug lets attackers break their claws on its crust, then rolls over them. Its eye stalks glow brighter just before it erupts.",
+        "Obsidiax's crust has cooled into polished obsidian plates, each as hard as a shield. One once sealed a lava flow with its own body to save a village."
+      ]
+    },
+    {
+      "id": "kettlekin",
+      "element": "pyre",
+      "rarity": "common",
+      "body": "biped",
+      "archetype": "support",
+      "names": [
+        "Kettlekin",
+        "Boilkin",
+        "Steamwright",
+        "Forgegiant"
+      ],
+      "concept": "a small round brass kettle golem with a steam-spout nose, a riveted belly with a little fire glowing in its grate and short stubby legs, polished brass and soot palette",
+      "temperament": "Cheerful",
+      "forms": [
+        "Kettlekins whistle when they are happy, so their burrows sound like a busy kitchen. A breath of their warm steam soothes a sore throat.",
+        "Boilkin's belly grate glows hotter as it wraps its friends in healing steam. It rattles its lid at anyone rude.",
+        "Steamwright vents steam from its joints to hide its team, then patches them up behind the cloud. Hearthhollow's bakers swear by its company.",
+        "Forgegiant's furnace belly can keep a whole village warm through winter. In battle it is a wall of brass that keeps everyone behind it alive."
+      ]
+    },
+    {
+      "id": "pyrefly",
+      "element": "pyre",
+      "rarity": "common",
+      "body": "insect",
+      "archetype": "sniper",
+      "names": [
+        "Pyrefly",
+        "Blazefly",
+        "Cinderwing",
+        "Solflare"
+      ],
+      "concept": "a firefly with a glowing magma-orange abdomen, amber stained-glass wings and a fluffy black thorax, amber and ember palette",
+      "temperament": "Restless",
+      "forms": [
+        "Swarms of Pyreflies drift up from volcano vents like rising sparks. They dart in fast and sting with a pinch of fire.",
+        "Blazefly's stained-glass wings throw amber light on the ground below. It strikes before its foe has even found it.",
+        "Cinderwing leaves a ribbon of sparks wherever it flies. It Focuses high above, then dives straight through its target.",
+        "Solflare's abdomen burns as bright as a small sun. Sailors have mistaken a passing swarm for the dawn."
+      ]
+    },
+    {
+      "id": "ashlop",
+      "element": "pyre",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "debuffer",
+      "names": [
+        "Ashlop",
+        "Smoulderlop",
+        "Cinderhare",
+        "Ashenharrow"
+      ],
+      "concept": "a lop-eared rabbit with soft ash-grey fur, ear tips that smoulder like dying embers and sleepy half-lidded red eyes, ash-grey and ember-red palette",
+      "temperament": "Sleepy",
+      "forms": [
+        "Ashlop's smouldering ears leave a trail of smoke that confuses anything chasing it. It always looks half asleep, but it never gets caught.",
+        "Smoulderlop thumps the ground to raise clouds of ash, then slips away in the haze. Its ember brand keeps burning long after it has gone.",
+        "Cinderhare's red eyes glow through its own smoke. It saps strong foes with Menace and Smoke Screen until even a Brimtyrant stumbles.",
+        "Ashenharrow walks through wildfires unharmed, its long ears trailing grey smoke like banners. Wherever it passes, the air tastes of ash for days."
+      ]
+    },
+    {
+      "id": "anvilcrab",
+      "element": "pyre",
+      "rarity": "common",
+      "body": "crab",
+      "archetype": "tank",
+      "names": [
+        "Anvilcrab",
+        "Forgeclaw",
+        "Hammerclaw",
+        "Anvilord"
+      ],
+      "concept": "a sturdy crab with an iron-grey shell and claws shaped like small blacksmith anvils glowing red-hot at the edges, iron and forge-red palette",
+      "temperament": "Gruff",
+      "forms": [
+        "Smiths once kept Anvilcrabs to hammer blades on their red-hot claws. Anvilcrabs still love the ring of metal.",
+        "Forgeclaw beats its anvil claws together to heat them before a fight. Its shell carries a dent for every hammer blow it has taken.",
+        "Hammerclaw's claws glow red-hot at the edges and can flatten an iron bar. It digs in and lets enemies wear themselves out on its shell.",
+        "Anvilord's shell is forged plate, layered thick. Cinderreach swordsmiths say a blade tempered on its claw will never break."
+      ]
+    },
+    {
+      "id": "brimlet",
+      "element": "pyre",
+      "rarity": "rare",
+      "body": "quadruped",
+      "archetype": "bruiser",
+      "names": [
+        "Brimlet",
+        "Brimram",
+        "Brimhorn",
+        "Brimtyrant"
+      ],
+      "concept": "a young ram with dark volcanic wool and curling horns made of cooling lava rock with glowing seams, basalt and lava palette",
+      "temperament": "Headstrong",
+      "forms": [
+        "Brimlet headbutts everything it meets, from trees to its own reflection. Its lava-rock horns are still soft and warm.",
+        "Two Brimrams clashing horns can be heard across the whole caldera. They fight for fun and are best friends afterwards.",
+        "Brimhorn's horns have hardened into glowing basalt. It Rallies with a snort, then charges hard enough to crack boulders.",
+        "Brimtyrant rules the high ledges of the caldera. Its horns smoke after every charge, and nothing in front of one stays standing."
+      ]
+    },
+    {
+      "id": "rocketail",
+      "element": "pyre",
+      "rarity": "rare",
+      "body": "avian",
+      "archetype": "sniper",
+      "names": [
+        "Rocketail",
+        "Sparkswift",
+        "Fuseswift",
+        "Skyburst"
+      ],
+      "concept": "a swallow-like bird with red and gold plumage whose long tail feathers are rolled like firework tubes with sparking fuse tips, crimson, gold and white palette",
+      "temperament": "Showy",
+      "forms": [
+        "Rocketail celebrates every win by bursting into a shower of coloured sparks. Then it needs a lie-down.",
+        "Sparkswift's tail feathers fizz like lit fuses whenever it is excited. It is one of the fastest flyers in Cinderreach.",
+        "Fuseswift streaks across the sky trailing coloured smoke. It strikes from far away and is gone before the smoke clears.",
+        "Skyburst fires its tail feathers like rockets that burst in red and gold. Hearthhollow's midsummer festival starts when the first Skyburst flies over."
+      ]
+    },
+    {
+      "id": "fizzletoad",
+      "element": "pyre",
+      "rarity": "rare",
+      "body": "quadruped",
+      "archetype": "mixed",
+      "names": [
+        "Fizzletoad",
+        "Calderatoad",
+        "Magmacroak",
+        "Vulcroak"
+      ],
+      "concept": "a plump crouching frog with bubbling lava-orange skin, a small crater on its back that puffs smoke and round golden eyes, lava-orange and basalt palette",
+      "temperament": "Lazy",
+      "forms": [
+        "When Fizzletoad croaks, the crater on its back spits tiny burning pebbles. It spends whole days soaking in hot springs.",
+        "Calderatoad's crater is now wide enough to hold a little pool of lava. It fights just as happily with its tongue as with fire.",
+        "Magmacroak swells its throat until it glows, then croaks out a burst of molten pebbles. It enjoys a wrestle just as much.",
+        "Vulcroak is a small volcano that hops. When it erupts, the whole marsh steams."
+      ]
+    },
+    {
+      "id": "emberjelly",
+      "element": "pyre",
+      "rarity": "rare",
+      "body": "floating",
+      "archetype": "debuffer",
+      "names": [
+        "Emberjelly",
+        "Glowjelly",
+        "Pyrojelly",
+        "Infernomedusa"
+      ],
+      "concept": "a floating jellyfish of translucent molten glass with flame-like trailing tendrils and a glowing core, amber-orange and rose palette",
+      "temperament": "Dreamy",
+      "forms": [
+        "Emberjelly drifts on hot air currents and stings with tendrils of living fire. The burn lasts much longer than the sting.",
+        "Glowjelly gathers in glowing clouds above lava lakes. Its tendrils leave burns that keep smouldering.",
+        "Pyrojelly's tendrils trail flames metres long. It wears foes down with burns and smoke rather than meeting them head-on.",
+        "Infernomedusa's halo of fiery tendrils can light up the whole night sky. Anything it stings feels the burn for days."
+      ]
+    },
+    {
+      "id": "shardkin",
+      "element": "pyre",
+      "rarity": "epic",
+      "body": "biped",
+      "archetype": "wall",
+      "names": [
+        "Shardkin",
+        "Glassguard",
+        "Obsidguard",
+        "Obsidicolos"
+      ],
+      "concept": "a small sturdy golem made of glossy black obsidian chunks held together by glowing magma veins, with a single bright amber eye, obsidian-black and magma-gold palette",
+      "temperament": "Watchful",
+      "forms": [
+        "Volcano tribes believed Shardkin were the first guardians of their forges. Its single amber eye never blinks.",
+        "Glassguard locks its obsidian chunks together to Guard its friends. It glows brighter the more damage it soaks up.",
+        "Obsidguard can stand in a lava flow for hours. Its magma veins seal the cracks in its armour mid-fight.",
+        "Obsidicolos is a moving wall of black glass. Legends say the first forge-keepers of Aster Reach built it rather than hatched it."
+      ]
+    },
+    {
+      "id": "coalchick",
+      "element": "pyre",
+      "rarity": "epic",
+      "body": "avian",
+      "archetype": "mixed",
+      "names": [
+        "Coalchick",
+        "Cinderhawk",
+        "Blazeraptor",
+        "Solpyre"
+      ],
+      "concept": "a fluffy chick with charcoal-grey down whose feather tips glow like live coals and a tiny flame crest, charcoal and coal-glow orange palette",
+      "temperament": "Fierce",
+      "forms": [
+        "Coalchick's feathers never cool, and old nests leave scorched rings in the cliff faces. When it peeps, it peeps sparks.",
+        "Cinderhawk dives from great heights with its feathers glowing like live coals. It fights with talons and fire alike.",
+        "Blazeraptor's wingbeats send out waves of heat that make the air shimmer. One dive can turn a fight.",
+        "Solpyre burns like the sun at noon. They say it has been reborn from its own ashes three times."
+      ]
+    },
+    {
+      "id": "caldrakit",
+      "element": "pyre",
+      "rarity": "mythic",
+      "body": "quadruped",
+      "archetype": "mixed",
+      "names": [
+        "Caldrakit",
+        "Calderling",
+        "Calderwyrm",
+        "Calderath"
+      ],
+      "concept": "a baby wingless magma dragon with a small smoking crater on its back, stubby legs and glowing molten belly scales, basalt-black and molten-gold palette",
+      "temperament": "Drowsy",
+      "forms": [
+        "Caldrakit is a wingless baby dragon that sleeps in warm ash. The crater on its back puffs smoke while it dreams.",
+        "Calderling's belly scales glow molten gold. It is equally skilled with its bite and its fire breath.",
+        "Calderwyrm's back crater rumbles before it attacks. Every few years it erupts in a column of fire.",
+        "Legends say Calderath sleeps inside the largest volcano, and its breathing is the eruption. Only the Summon Altar can call its echo."
+      ]
+    },
+    {
+      "id": "emberheart",
+      "element": "pyre",
+      "rarity": "legendary",
+      "body": "biped",
+      "archetype": "bruiser",
+      "names": [
+        "Emberheart",
+        "Forgeheart",
+        "Sunforge",
+        "Solforgeon"
+      ],
+      "concept": "a small sturdy beast-knight with bronze armour plates, a short ember mane and a glowing sun-furnace core in its chest, bronze, gold and sun-orange palette",
+      "temperament": "Noble",
+      "forms": [
+        "Emberheart is an echo of the forge that first shaped the Prism Heart, called through the Summon Altar. The furnace in its chest never goes out.",
+        "Forgeheart strikes its bronze fists together to stoke its inner furnace. It fights as if a whole city stood behind it.",
+        "Sunforge's armour plates glow sun-orange when it charges. Every blow lands like a smith's hammer.",
+        "Solforgeon's furnace heart burns hot enough to melt Impacted corruption. Vexaroth fears it more than any Titan."
+      ]
+    },
+    {
+      "id": "mossling",
+      "element": "grove",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "support",
+      "names": [
+        "Mossling",
+        "Bramblet",
+        "Thornback",
+        "Grovewarden"
+      ],
+      "concept": "a small round pangolin covered in overlapping moss-green leaf scales with a tiny sprout on its head, moss-green and bark-brown palette",
+      "temperament": "Calm",
+      "forms": [
+        "Mosslings curl into a ball and quietly soak up sunlight for days. A sleeping one is easily mistaken for a mossy stone.",
+        "Bramblet's leaf scales sprout tiny thorns when it is scared. It heals its friends with a slow pulse of green light.",
+        "Thornback rolls into a thorny ball to shield its team, then Regrows its scales within minutes. Hearthhollow's gardeners adore it.",
+        "Grovewarden's back is a small meadow, with wildflowers growing between its scales. It can keep a whole team on its feet through the longest fight."
+      ]
+    },
+    {
+      "id": "sporelet",
+      "element": "grove",
+      "rarity": "common",
+      "body": "blob",
+      "archetype": "debuffer",
+      "names": [
+        "Sporelet",
+        "Puffcap",
+        "Fungoyle",
+        "Myceliarch"
+      ],
+      "concept": "a little mushroom creature with a big spotted violet-and-cream cap, puffs of glittering spores and stubby root feet, violet, cream and moss palette",
+      "temperament": "Giggly",
+      "forms": [
+        "Sneezing near a Sporelet is the fastest way to fall asleep in the forest. It bounces about on its root feet, giggling.",
+        "Puffcap fills the air with glittering Spore that blurs its enemies' sight. Then it sings them to sleep.",
+        "Fungoyle's cap has grown into a heavy dome that sheds clouds of spores. Foes who breathe in too much forget what they were fighting.",
+        "Myceliarch is linked by threads underground to every mushroom in the forest. It knows the moment anyone sets foot in its woods."
+      ]
+    },
+    {
+      "id": "acornet",
+      "element": "grove",
+      "rarity": "common",
+      "body": "biped",
+      "archetype": "tank",
+      "names": [
+        "Acornet",
+        "Nutguard",
+        "Oakwarden",
+        "Oakenking"
+      ],
+      "concept": "a tiny squirrel knight wearing an acorn-cap helmet and holding a leaf shield, with a fluffy russet tail, russet, oak-brown and leaf-green palette",
+      "temperament": "Brave",
+      "forms": [
+        "Acornets guard hollow trees and their buried treasure of seeds. Its acorn-cap helmet is too big and keeps slipping over its eyes.",
+        "Nutguard lacquers its leaf shield with tree sap until it is as hard as wood. It plants itself in front of smaller creatures.",
+        "Oakwarden's acorn helmet has grown into solid oak. It can hold a narrow path all day and still swing a mean tail.",
+        "Oakenking has guarded the same ancient oak for a hundred years. Every squirrel in the Mossveil Wilds answers its chatter."
+      ]
+    },
+    {
+      "id": "vinewig",
+      "element": "grove",
+      "rarity": "common",
+      "body": "serpent",
+      "archetype": "debuffer",
+      "names": [
+        "Vinewig",
+        "Vinecrawler",
+        "Bloomwyrm",
+        "Floraserpent"
+      ],
+      "concept": "a caterpillar-like creature made of twisting green vines with two pink flower-bud antennae and little leaf feet, vine-green and blossom-pink palette",
+      "temperament": "Shy",
+      "forms": [
+        "Vinewig wraps around branches so neatly that most walkers never notice it. Its flower-bud antennae open when it is happy.",
+        "Vinecrawler drops from branches onto its prey and lashes it with vines. Its sap leaves foes drowsy.",
+        "Bloomwyrm is covered in pink blossoms that release sleeping pollen. It squeezes its foes until they nod off.",
+        "Floraserpent can coil around a whole tree and vanish into its leaves. Travellers who rest under the wrong tree wake up a day later."
+      ]
+    },
+    {
+      "id": "petalbee",
+      "element": "grove",
+      "rarity": "common",
+      "body": "insect",
+      "archetype": "sniper",
+      "names": [
+        "Petalbee",
+        "Pollenbee",
+        "Bloomhornet",
+        "Queenblossom"
+      ],
+      "concept": "a chubby bee with four rose-petal wings, a fuzzy golden body and a daisy-shaped collar, golden-yellow and rose palette",
+      "temperament": "Busy",
+      "forms": [
+        "Petalbees carry pollen between flowers that only bloom at dawn. They are faster than any bee has a right to be.",
+        "Pollenbee's legs are always heavy with golden pollen, which it flings into foes' eyes. It strikes first and buzzes off.",
+        "Bloomhornet's sting carries a jolt of Grove energy. It patrols flower meadows like a soldier on watch.",
+        "Queenblossom commands a whole meadow of bees. Its petal wings are as wide as a parasol."
+      ]
+    },
+    {
+      "id": "barkcub",
+      "element": "grove",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "bruiser",
+      "names": [
+        "Barkcub",
+        "Barkbruin",
+        "Timberbear",
+        "Elderbark"
+      ],
+      "concept": "a bear cub whose fur grows like bark plates on its shoulders and back, with small leaves sprouting behind the ears, bark-brown and leaf-green palette",
+      "temperament": "Playful",
+      "forms": [
+        "Barkcubs scratch their backs on trees so hard that the trees grow new rings. They will wrestle anything.",
+        "Barkbruin's shoulders are thick bark plates that can take a heavy hit. It Rallies with a deep, rumbling growl.",
+        "Timberbear can fell a tree with one swipe. It stays gentle unless its forest is threatened.",
+        "Elderbark's back has sprouted a small grove of saplings. When it Rampages, leaves fall from every tree for a mile."
+      ]
+    },
+    {
+      "id": "lilyhop",
+      "element": "grove",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "support",
+      "names": [
+        "Lilyhop",
+        "Padfrog",
+        "Lotuscroak",
+        "Lotusage"
+      ],
+      "concept": "a small round crouching frog with a lily pad growing on its back like a little umbrella and a pink lotus bud on top, teal-green and lotus-pink palette",
+      "temperament": "Gentle",
+      "forms": [
+        "Lilyhop shelters smaller creatures from the rain under its lily pad. Its soothing croak helps scratches heal.",
+        "Padfrog's lily pad has grown big enough to shade three friends. It mends wounds with cool pond water.",
+        "Lotuscroak's lotus opens mid-battle and fills the air with a healing scent. It keeps its team fighting long after they should have fallen.",
+        "Lotusage meditates on a giant lily pad in the middle of still ponds. Hearthhollow's healers visit it to learn its songs."
+      ]
+    },
+    {
+      "id": "pricklet",
+      "element": "grove",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "tank",
+      "names": [
+        "Cactlet",
+        "Spinedillo",
+        "Cactodillo",
+        "Saguardian"
+      ],
+      "concept": "a small armadillo whose shell is a green cactus with soft white spines and a few yellow flowers, cactus-green and sand palette",
+      "temperament": "Generous",
+      "forms": [
+        "Cactlets store water in their shells and share it during droughts. When frightened, they curl into a spiky ball.",
+        "Spinedillo's spines have hardened enough to break teeth. It rolls into enemies like a spiked boulder.",
+        "Cactodillo can go a whole season without a drink. Anything that strikes it gets a pawful of spines.",
+        "Saguardian stands as tall as a desert cactus and flowers once a year. Travellers lost in the dunes follow its yellow blossoms to water."
+      ]
+    },
+    {
+      "id": "fluffseed",
+      "element": "grove",
+      "rarity": "common",
+      "body": "floating",
+      "archetype": "glass",
+      "names": [
+        "Fluffseed",
+        "Wispseed",
+        "Breezebloom",
+        "Galefluff"
+      ],
+      "concept": "a tiny round dandelion-seed puff creature floating in the air with a cheerful face and leaf-shaped feet, white fluff and pale-green palette",
+      "temperament": "Carefree",
+      "forms": [
+        "On windy days whole meadows of Fluffseed drift off to find new homes. It is fragile, so it strikes hard and early.",
+        "Wispseed rides the breeze and pelts its foes with sharp seeds. A strong gust sends it tumbling.",
+        "Breezebloom's head has burst into a cloud of seed puffs. It Hastes on the wind and strikes before foes can react.",
+        "Galefluff can whip up a gale of seeds that cuts like hail. One sneeze and it scatters across the whole valley."
+      ]
+    },
+    {
+      "id": "gourdling",
+      "element": "grove",
+      "rarity": "common",
+      "body": "blob",
+      "archetype": "tank",
+      "names": [
+        "Gourdling",
+        "Gourdshell",
+        "Pumpkinite",
+        "Harvestking"
+      ],
+      "concept": "a round creature whose body is a ribbed orange gourd with a curly vine tail, a leaf hat and tiny stubby legs, pumpkin-orange and vine-green palette",
+      "temperament": "Content",
+      "forms": [
+        "Farmers welcome Gourdlings because their fields grow twice as big. It sleeps buried up to its eyes.",
+        "Gourdshell's rind has thickened into tough armour. It rolls in front of its friends to take the hits.",
+        "Pumpkinite's carved grin glows with candlelight at night. It is very, very hard to crack.",
+        "Harvestking is wrapped in its own thick vines and wears a crest of broad leaves. At harvest festivals, the biggest gourd is always laid at its feet."
+      ]
+    },
+    {
+      "id": "thornfox",
+      "element": "grove",
+      "rarity": "rare",
+      "body": "quadruped",
+      "archetype": "sniper",
+      "names": [
+        "Thornfox",
+        "Briarfox",
+        "Wildbriar",
+        "Verdantail"
+      ],
+      "concept": "a slender fox with green-tinted fur, a long bramble tail covered in tiny thorns and berry-red eyes, moss-green and berry palette",
+      "temperament": "Cunning",
+      "forms": [
+        "Thornfox hides in bramble thickets and leaps out faster than the eye can follow. Only its berry-red eyes give it away at night.",
+        "Briarfox's tail has grown long and thorny, and it whips it like a flail. It loves to ambush from cover.",
+        "Wildbriar moves through thorn hedges without a scratch. It Focuses before every strike and rarely misses.",
+        "Verdantail's tail is a living briar that can lash from ten paces away. Only the bravest Binders ever earn its trust."
+      ]
+    },
+    {
+      "id": "leafling",
+      "element": "grove",
+      "rarity": "rare",
+      "body": "insect",
+      "archetype": "sniper",
+      "names": [
+        "Leafling",
+        "Leafmantis",
+        "Scythorn",
+        "Verdantis"
+      ],
+      "concept": "a small praying-mantis creature with forearms shaped like sharp leaf blades and a leaf-veined body, emerald and lime palette",
+      "temperament": "Patient",
+      "forms": [
+        "Leafling stands perfectly still among the leaves until prey brushes past, then strikes with its leaf blades.",
+        "Leafmantis sharpens its forearms on bark every morning. Its strikes come out of nowhere.",
+        "Scythorn's blades have hardened into green scythes that can cut through rope. It always strikes first.",
+        "Verdantis is the silent hunter of the deep forest. Its blades shine like emeralds, and its patience never runs out."
+      ]
+    },
+    {
+      "id": "fawnbloom",
+      "element": "grove",
+      "rarity": "rare",
+      "body": "quadruped",
+      "archetype": "support",
+      "names": [
+        "Fawnbloom",
+        "Bloomstag",
+        "Blossomstag",
+        "Springhart"
+      ],
+      "concept": "a gentle fawn with white spots and tiny antlers growing pink cherry blossoms, fawn-brown, white and blossom-pink palette",
+      "temperament": "Timid",
+      "forms": [
+        "Wherever a Fawnbloom walks, flowers open a week early. It is shy and hides behind bigger creatures.",
+        "Bloomstag's antlers burst into cherry blossom every spring. Its gentle touch closes wounds.",
+        "Blossomstag shakes petals from its antlers that heal its friends as they fall. It can keep a whole team in the fight.",
+        "Springhart's arrival ends winter in the Mossveil Wilds. Farmers wait for its first hoofprints before they plant."
+      ]
+    },
+    {
+      "id": "snapsprout",
+      "element": "grove",
+      "rarity": "rare",
+      "body": "plant",
+      "archetype": "bruiser",
+      "names": [
+        "Snapsprout",
+        "Snapjaw",
+        "Trapmaw",
+        "Devourbloom"
+      ],
+      "concept": "a small carnivorous-plant creature with a toothy flytrap head, leaf arms and walking roots, lime-green and deep-red palette",
+      "temperament": "Hungry",
+      "forms": [
+        "Snapsprout is friendly, but it snaps at anything that buzzes. It wobbles when it walks on its root feet.",
+        "Snapjaw's jaws can crack a walnut. It Rallies by gnashing its teeth.",
+        "Trapmaw's mouth is big enough to swallow a sheep. It lunges with surprising speed for a plant.",
+        "Devourbloom's sweet scent lures prey from miles away. When it Rampages, nothing within reach is safe."
+      ]
+    },
+    {
+      "id": "rootling",
+      "element": "grove",
+      "rarity": "epic",
+      "body": "crab",
+      "archetype": "wall",
+      "names": [
+        "Rootling",
+        "Rootkin",
+        "Rootwarden",
+        "Elderoot"
+      ],
+      "concept": "a squat hollow tree stump that scuttles sideways on a tangle of many thin root legs like a crab, no arms and no face on the bark, lantern fungi glowing inside its hollow and a fringe of moss around its rim, bark-brown, moss-green and fungus-glow palette",
+      "temperament": "Ancient",
+      "forms": [
+        "Rootling is a little stump that scuttles about on a tangle of root legs. Lantern fungi glow in its hollow, and it hides inside when scared.",
+        "Rootkin anchors its root legs into the ground before a fight, and almost nothing can knock it over. Its fungi glow brighter while it heals.",
+        "Rootwarden spreads its roots under the battlefield and drinks from the earth to mend itself. Moss hangs from its rim like a shaggy mane.",
+        "Elderoots are said to be older than the first map of Aster Reach. Their hollows hold whole glowing gardens of fungi, and small creatures shelter inside."
+      ]
+    },
+    {
+      "id": "mossowl",
+      "element": "grove",
+      "rarity": "epic",
+      "body": "avian",
+      "archetype": "debuffer",
+      "names": [
+        "Mossowl",
+        "Hollowl",
+        "Sageowl",
+        "Grovesage"
+      ],
+      "concept": "a round owl with moss-green feathers, leaf-shaped ear tufts and large amber eyes framed by a ring of tiny ferns, moss and amber palette",
+      "temperament": "Wise",
+      "forms": [
+        "Mossowl's hoot is so low that it makes everything nearby feel drowsy. Its fern-ringed eyes see well in the dark.",
+        "Hollowl nests in hollow trees and only comes out at dusk. Its soft call puts foes to sleep mid-swing.",
+        "Sageowl knows every path in the Mossveil Wilds. It weakens its enemies with spores before it ever strikes.",
+        "Grovesage is said to have watched over the forest since before the Shattering. Under its gaze, foes slow to a crawl."
+      ]
+    },
+    {
+      "id": "gryphseed",
+      "element": "grove",
+      "rarity": "mythic",
+      "body": "avian",
+      "archetype": "mixed",
+      "names": [
+        "Gryphseed",
+        "Verdigryph",
+        "Thicketgryph",
+        "Sylvagryph"
+      ],
+      "concept": "a baby griffin with a golden eagle beak, a lion-cub body and wings made of layered green leaves, leaf-green and gold palette",
+      "temperament": "Eager",
+      "forms": [
+        "Gryphseed is a baby griffin with an eagle's beak and wings of leaves. It tries to fly long before its wings can carry it.",
+        "Verdigryph's leaf wings now lift it above the treetops. It fights with both talons and Grove power.",
+        "Thicketgryph dives from the canopy to strike, then vanishes into the trees. Its feathers bristle with thorns.",
+        "Sylvagryph is said to guard the oldest forest in the world from the sky. Its cry carries across the whole of the Mossveil Wilds."
+      ]
+    },
+    {
+      "id": "arborseed",
+      "element": "grove",
+      "rarity": "legendary",
+      "body": "quadruped",
+      "archetype": "support",
+      "names": [
+        "Arborseed",
+        "Arborfawn",
+        "Arborelk",
+        "Arborath"
+      ],
+      "concept": "a tiny deer spirit with a glowing seed on its forehead, a body of soft moss and antlers of young branches, moss-green and glowing white-green palette",
+      "temperament": "Serene",
+      "forms": [
+        "Arborseed is an echo of the great tree that once grew from the Prism Heart, called through the Summon Altar. The seed on its forehead glows with life.",
+        "Arborfawn's antlers have grown into young branches with tiny leaves. Wounds near it heal on their own.",
+        "Arborelk's antlers spread like a canopy. Its touch can turn back even stubborn Impacted corruption.",
+        "Arborath's antlers are a whole living tree. Wherever it walks, the land recovers from the Shattering."
+      ]
+    },
+    {
+      "id": "brinny",
+      "element": "abyss",
+      "rarity": "common",
+      "body": "crab",
+      "archetype": "tank",
+      "names": [
+        "Brinny",
+        "Shellbrine",
+        "Tidewall",
+        "Abyssking"
+      ],
+      "concept": "a small hermit crab living in a tall spiral seashell crusted with pink coral and barnacles, with two big eyes on stalks and chunky claws, turquoise and coral-pink palette",
+      "temperament": "Careful",
+      "forms": [
+        "Brinny moves into a bigger shell every winter and decorates it with pebbles. It tucks inside whenever it is hit.",
+        "Shellbrine grows pink coral on its shell on purpose. When it Shells Up, attacks simply bounce off.",
+        "Tidewall's shell has become a spiral fortress of coral and stone. It can hold a beach against a storm.",
+        "Abyssking's shell is as big as a hut and full of the treasure it has collected. Divers leave it gifts in exchange for safe passage."
+      ]
+    },
+    {
+      "id": "rimekit",
+      "element": "abyss",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "sniper",
+      "names": [
+        "Rimekit",
+        "Frosthop",
+        "Glacihare",
+        "Hoarfrost"
+      ],
+      "concept": "a small arctic hare with snow-white fur, long ears tipped with clear icicles and pale blue eyes, white and ice-blue palette",
+      "temperament": "Skittish",
+      "forms": [
+        "Rimekit runs so fast across frozen lakes that it leaves a trail of frost. Its icicle ears tinkle as it goes.",
+        "Frosthop can clear a frozen river in one bound. It strikes first and Chills its foe to slow it down.",
+        "Glacihare's ears have grown into long, sharp icicles. It vanishes into the falling snow between strikes.",
+        "Hoarfrost leaves winter behind it wherever it runs. Its frozen breath turns rain into hail."
+      ]
+    },
+    {
+      "id": "lurelet",
+      "element": "abyss",
+      "rarity": "common",
+      "body": "aquatic",
+      "archetype": "debuffer",
+      "names": [
+        "Lurelet",
+        "Lurefin",
+        "Anglerdeep",
+        "Abyssangler"
+      ],
+      "concept": "a baby anglerfish with a round navy body, an oversized grin of soft teeth and a glowing teal lantern lure on its head, navy and glowing teal palette",
+      "temperament": "Sly",
+      "forms": [
+        "Lurelet's lantern lure hypnotises curious fish in the darkest trenches. For now, its grin is all soft teeth.",
+        "Lurefin dangles its lure to dazzle foes and lower their guard. Then it bites.",
+        "Anglerdeep's lure shines brighter than a ship's lamp. Foes who stare at it forget to defend themselves.",
+        "Abyssangler hunts the deepest trenches of the Brinefall Deep. Its lure is the last light many creatures ever see."
+      ]
+    },
+    {
+      "id": "bubblot",
+      "element": "abyss",
+      "rarity": "common",
+      "body": "blob",
+      "archetype": "support",
+      "names": [
+        "Bubblot",
+        "Foambloat",
+        "Seafroth",
+        "Tidalbloat"
+      ],
+      "concept": "a round pufferfish creature made of shimmering sea foam and soap bubbles with little fins and a happy face, pale aqua and pearl palette",
+      "temperament": "Bubbly",
+      "forms": [
+        "When frightened, Bubblot puffs into a cloud of bubbles and floats away. Its bubbles soothe aching wounds.",
+        "Foambloat wraps its friends in healing foam during battle. When it is hit, it just pops back into shape.",
+        "Seafroth's sea-foam body glows softly at night. It patches up its team with bubbles faster than foes can hurt them.",
+        "Tidalbloat can swell to the size of a boat and carry a whole team to safety. Sailors call it a good omen."
+      ]
+    },
+    {
+      "id": "floepup",
+      "element": "abyss",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "tank",
+      "names": [
+        "Floepup",
+        "Floeseal",
+        "Tuskfloe",
+        "Glacitusk"
+      ],
+      "concept": "a chubby seal pup with grey-white fur, frosty whiskers and a small floe of ice stuck to its back, pale grey and ice-blue palette",
+      "temperament": "Lazy",
+      "forms": [
+        "Floepups sleep on floating ice and never seem to feel the cold. They flop onto their backs when they laugh.",
+        "Floeseal's ice floe has fused to its back like a shield. It shrugs off blows with a lazy grunt.",
+        "Tuskfloe's tusks have grown long and icy. It guards its colony from anything that comes up the beach.",
+        "Glacitusk carries a glacier of its own on its back. It can break an ice sheet just by flopping onto it."
+      ]
+    },
+    {
+      "id": "tentot",
+      "element": "abyss",
+      "rarity": "common",
+      "body": "aquatic",
+      "archetype": "debuffer",
+      "names": [
+        "Tentot",
+        "Tentacurl",
+        "Krakenite",
+        "Krakenor"
+      ],
+      "concept": "a small squid with a big round head, curling indigo tentacles and starry pale spots, indigo and lilac palette",
+      "temperament": "Curious",
+      "forms": [
+        "Tentot squirts glittering ink that makes the water sparkle like a night sky, then hides in the cloud.",
+        "Tentacurl wraps foes in its curling tentacles and chills them to the bone. It always seems to be smiling.",
+        "Krakenite's ink can blind a whole ship's crew. It weakens foes before going in for the grab.",
+        "Krakenor is big enough to wrap around a ship. Captains steer well clear of the places where it sleeps."
+      ]
+    },
+    {
+      "id": "hornfin",
+      "element": "abyss",
+      "rarity": "common",
+      "body": "aquatic",
+      "archetype": "bruiser",
+      "names": [
+        "Hornfin",
+        "Lancefin",
+        "Glacilance",
+        "Polarlance"
+      ],
+      "concept": "a baby narwhal-like fish with a short spiral ice horn, a round white-and-blue body and stubby flippers, white and arctic-blue palette",
+      "temperament": "Bold",
+      "forms": [
+        "Hornfins break thin ice from below to make breathing holes for others. Their horns are still short and blunt.",
+        "Lancefin's horn has grown long and sharp. It rams its enemies with great enthusiasm.",
+        "Glacilance's horn is a spiral of ice that never melts. It charges straight through ice floes to reach its foes.",
+        "Polarlance's horn can pierce a ship's hull. Herds of them guard the ice fields of the far north."
+      ]
+    },
+    {
+      "id": "corallet",
+      "element": "abyss",
+      "rarity": "common",
+      "body": "biped",
+      "archetype": "support",
+      "names": [
+        "Corallet",
+        "Reefkin",
+        "Reefwarden",
+        "Atollord"
+      ],
+      "concept": "a tiny reef sprite whose body is branching pink coral with a sea-anemone hair tuft and big pearl eyes, coral-pink and sea-green palette",
+      "temperament": "Nurturing",
+      "forms": [
+        "Wherever a Corallet settles, a new reef begins to grow. Its pearl eyes shine in the shallows.",
+        "Reefkin's coral branches have grown into a shady canopy that little fish live in. It soothes its friends' wounds with sea water.",
+        "Reefwarden's anemone hair stings foes and heals friends. Whole villages of fish follow it around.",
+        "Atollord is a living reef, home to hundreds of creatures. Islands are said to grow wherever it settles to sleep."
+      ]
+    },
+    {
+      "id": "sleetling",
+      "element": "abyss",
+      "rarity": "common",
+      "body": "blob",
+      "archetype": "wall",
+      "names": [
+        "Sleetling",
+        "Sleetsnail",
+        "Hailshell",
+        "Glacimonarch"
+      ],
+      "concept": "a slow snail with a translucent shell of faceted ice crystal and a soft pale-blue body, ice-crystal and pale-blue palette",
+      "temperament": "Unhurried",
+      "forms": [
+        "Sleetling's ice shell never melts, even in the hottest summer. It is very, very slow.",
+        "Sleetsnail retreats into its crystal shell and simply waits. Its foes usually give up first.",
+        "Hailshell's shell has grown jagged crystal spikes. It can outlast almost anything.",
+        "Glacimonarch's shell is a small glacier, and a cold wind blows wherever it goes."
+      ]
+    },
+    {
+      "id": "floatter",
+      "element": "abyss",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "sniper",
+      "names": [
+        "Floatter",
+        "Glideotter",
+        "Frostotter",
+        "Blizzotter"
+      ],
+      "concept": "a playful otter with glossy dark-blue fur, frosty white whiskers and a long tail ending in a flat ice blade, dark-blue and ice palette",
+      "temperament": "Playful",
+      "forms": [
+        "Floatters slide down glaciers on their bellies just for fun. Their ice-blade tails make perfect skates.",
+        "Glideotter skims across the water faster than a boat. It strikes with its ice-blade tail and is gone.",
+        "Frostotter's whiskers freeze into sharp spikes in winter. It is always the first to strike.",
+        "Blizzotter rides blizzards the way others ride waves. Its tail blade can slice through an iceberg."
+      ]
+    },
+    {
+      "id": "mallefin",
+      "element": "abyss",
+      "rarity": "rare",
+      "body": "aquatic",
+      "archetype": "bruiser",
+      "names": [
+        "Mallefin",
+        "Mallshark",
+        "Hammerjaw",
+        "Tsunamaw"
+      ],
+      "concept": "a young hammerhead-shark creature with a broad mallet-shaped head, steel-blue skin and a white belly with wave stripes, steel-blue and white palette",
+      "temperament": "Reckless",
+      "forms": [
+        "Mallefin rams icebergs head-first and swims away unharmed. It is very proud of its head.",
+        "Mallshark's head has widened into a heavy mallet. It charges at anything in its waters.",
+        "Hammerjaw headbutts its foes, then bites. It can break through a ship's hull.",
+        "Tsunamaw's charge pushes a wave ahead of it. Fishers in the Brinefall Deep sing to keep it away."
+      ]
+    },
+    {
+      "id": "deepcoil",
+      "element": "abyss",
+      "rarity": "rare",
+      "body": "serpent",
+      "archetype": "debuffer",
+      "names": [
+        "Deepcoil",
+        "Coilfin",
+        "Trenchcoil",
+        "Leviacoil"
+      ],
+      "concept": "a long deep-sea eel with dark violet-blue skin, glowing cyan dots along its sides and frilled fins, abyss-violet and cyan palette",
+      "temperament": "Mysterious",
+      "forms": [
+        "Divers who see Deepcoil's glowing dots never quite remember the way back up. It hides in deep crevices.",
+        "Coilfin ripples its frilled fins to confuse its foes, then saps their strength with a cold touch.",
+        "Trenchcoil coils around its prey and freezes it in place, dazzling it with its glowing dots.",
+        "Leviacoil is as long as a river. Its dots glow in patterns nobody has ever managed to read."
+      ]
+    },
+    {
+      "id": "ponyfin",
+      "element": "abyss",
+      "rarity": "rare",
+      "body": "aquatic",
+      "archetype": "mixed",
+      "names": [
+        "Ponyfin",
+        "Tidesteed",
+        "Seacharger",
+        "Abyssteed"
+      ],
+      "concept": "a small seahorse creature with a mane of flowing teal fins, a curled tail and a shell-plate saddle, teal and sand-gold palette",
+      "temperament": "Loyal",
+      "forms": [
+        "Ponyfin's mane of flowing fins ripples like seaweed. It trots across the seabed on its curled tail.",
+        "Tidesteed gallops through currents faster than any fish. It fights with both hooves and water.",
+        "Seacharger's shell-plate saddle is said to fit a Binder perfectly. It charges into battle without fear.",
+        "Ancient sailors rode Abyssteeds into battle beneath the waves. Its mane of fins billows like a war banner."
+      ]
+    },
+    {
+      "id": "raylet",
+      "element": "abyss",
+      "rarity": "rare",
+      "body": "aquatic",
+      "archetype": "sniper",
+      "names": [
+        "Raylet",
+        "Glideray",
+        "Abyssray",
+        "Mantaregent"
+      ],
+      "concept": "a small manta ray with wide navy wings, a white underside, a glowing blue rim and a cute face, navy, white and glowing blue palette",
+      "temperament": "Graceful",
+      "forms": [
+        "Raylet glides along the currents so smoothly that it barely moves its wings. Its blue rim glows when it is happy.",
+        "Glideray soars through the water like a bird through the sky. It strikes from above before its prey looks up.",
+        "Abyssray's wings span a fishing boat. It only surfaces at night.",
+        "Mantaregent's glowing rim lights the sea like a moving lamp. Its strikes are fast and precise."
+      ]
+    },
+    {
+      "id": "bergcalf",
+      "element": "abyss",
+      "rarity": "epic",
+      "body": "aquatic",
+      "archetype": "wall",
+      "names": [
+        "Bergcalf",
+        "Bergwhale",
+        "Glacierwhale",
+        "Leviaberg"
+      ],
+      "concept": "a baby whale with a small iceberg growing on its back, soft blue-grey skin and gentle eyes, blue-grey and ice-white palette",
+      "temperament": "Gentle",
+      "forms": [
+        "Bergcalf's iceberg grows a little bigger every winter. It is gentle and loves a good scratch.",
+        "Bergwhale lets small creatures ride its iceberg across the sea. Its thick hide can take any blow.",
+        "Glacierwhale's iceberg has grown into a cliff of ice. It can soak up damage all day long.",
+        "Fully grown, a Leviaberg is often mistaken for a floating island. More than one ship has dropped anchor on one by mistake."
+      ]
+    },
+    {
+      "id": "yetling",
+      "element": "abyss",
+      "rarity": "epic",
+      "body": "biped",
+      "archetype": "bruiser",
+      "names": [
+        "Yetling",
+        "Frostyeti",
+        "Blizzyeti",
+        "Avalanchor"
+      ],
+      "concept": "a small shaggy yeti cub with thick white fur, a blue face and hands, tiny tusks and frost-crusted shoulders, white and glacier-blue palette",
+      "temperament": "Rowdy",
+      "forms": [
+        "Yetling is a shaggy cub with tiny tusks and a blue face. It throws snowballs at anything that moves.",
+        "Frostyeti beats its chest to Rally before a fight. Frost crusts its shoulders.",
+        "Blizzyeti can shrug off an avalanche. It charges through snowdrifts as if they weren't there.",
+        "A single stomp from an Avalanchor can bring down a mountainside of snow. It guards the high passes of the north."
+      ]
+    },
+    {
+      "id": "thalakit",
+      "element": "abyss",
+      "rarity": "mythic",
+      "body": "serpent",
+      "archetype": "mixed",
+      "names": [
+        "Thalakit",
+        "Thalasling",
+        "Thalassor",
+        "Thalassarch"
+      ],
+      "concept": "a baby sea-serpent dragon with smooth deep-blue scales, a frilled crest shaped like a breaking wave and a pearl-white belly, deep blue and pearl palette",
+      "temperament": "Curious",
+      "forms": [
+        "Thalakit is a baby sea dragon, curious about everything. Its wave-shaped crest ripples as it swims.",
+        "Thalasling's crest now curls like a breaking wave. It can whip up a splash big enough to soak a crowd.",
+        "Thalassor is long enough to coil around a ship. It commands the currents with a flick of its tail.",
+        "Thalassarch is said to stir the tides with every slow turn of its body. Only the Summon Altar can call its echo."
+      ]
+    },
+    {
+      "id": "glacibud",
+      "element": "abyss",
+      "rarity": "legendary",
+      "body": "floating",
+      "archetype": "support",
+      "names": [
+        "Glacibud",
+        "Glaciette",
+        "Glaciora",
+        "Glacioryn"
+      ],
+      "concept": "a small floating ice-crystal spirit shaped like a manta with snowflake wings, a calm face and a glowing heart crystal, crystal-white and aurora-blue palette",
+      "temperament": "Tranquil",
+      "forms": [
+        "Glacibud is an echo of the frozen heart of the deep, called through the Summon Altar. Its heart crystal glows calm and steady.",
+        "Glaciette scatters healing frost over its friends from its snowflake wings. It drifts above the waves.",
+        "Glaciora can freeze a crashing wave in mid-air. Its calm light cools corruption.",
+        "Glacioryn's wings span a frozen lake. Wherever it passes, Impacted creatures grow still and calm."
+      ]
+    },
+    {
+      "id": "lynxlet",
+      "element": "storm",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "sniper",
+      "names": [
+        "Lynxlet",
+        "Voltail",
+        "Thunderlynx",
+        "Stormfang"
+      ],
+      "concept": "a lynx cub with pale grey fur, lightning-bolt shaped ear tufts and a short striped tail with a crackling tip, storm-grey and electric-yellow palette",
+      "temperament": "Alert",
+      "forms": [
+        "Lynxlet's ear tufts twitch moments before thunder strikes. It pounces before anyone sees it move.",
+        "Voltail's striped tail crackles when it is excited. Its Static Fur stuns anything that touches it.",
+        "Thunderlynx moves in flashes, like lightning across a dark sky. It almost always strikes first.",
+        "Stormfang's fangs crackle with electricity. It hunts during storms and strikes in the same instant as the thunder."
+      ]
+    },
+    {
+      "id": "ampite",
+      "element": "storm",
+      "rarity": "common",
+      "body": "insect",
+      "archetype": "tank",
+      "names": [
+        "Ampite",
+        "Ampbeetle",
+        "Voltcarapax",
+        "Teslaroth"
+      ],
+      "concept": "a stocky beetle with a shiny copper shell banded like a battery and two coil-spring antennae crackling with sparks, copper and electric-blue palette",
+      "temperament": "Steady",
+      "forms": [
+        "Ampites gather under lightning-struck trees to recharge. Their coil-spring antennae bounce as they walk.",
+        "Ampbeetle's copper shell takes a hit without a dent. It stores lightning for later.",
+        "Voltcarapax's shell crackles with stored power, so anything that strikes it gets a jolt.",
+        "Teslaroth's antennae arc with blue lightning. It can power a whole village through a storm."
+      ]
+    },
+    {
+      "id": "kidgale",
+      "element": "storm",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "bruiser",
+      "names": [
+        "Kidgale",
+        "Galegoat",
+        "Stormhorn",
+        "Tempestag"
+      ],
+      "concept": "a young mountain goat with white fur, a little beard like a wisp of cloud and short horns crackling with static, white, slate and electric-yellow palette",
+      "temperament": "Daring",
+      "forms": [
+        "Kidgale climbs cliffs during storms just to be closer to the lightning. Its little horns spark.",
+        "Galegoat headbutts with a crack like thunder. Its cloud beard grows thicker with every storm.",
+        "Stormhorn's static-charged horns can split rock. It Rallies by bleating at the sky.",
+        "Tempestag rules the cliffs of the Stormspire Peaks. Lightning strikes wherever it lands."
+      ]
+    },
+    {
+      "id": "kitekin",
+      "element": "storm",
+      "rarity": "common",
+      "body": "avian",
+      "archetype": "sniper",
+      "names": [
+        "Kitekin",
+        "Kitefoil",
+        "Galekite",
+        "Stormkite"
+      ],
+      "concept": "a bird whose body is shaped like a diamond paper kite with a long ribbon tail and bright painted patterns, sky-blue, yellow and red palette",
+      "temperament": "Free-spirited",
+      "forms": [
+        "Children fly real kites to attract curious Kitekins. Their ribbon tails dance in the wind.",
+        "Kitefoil rides the strongest winds without a single flap. It dives on its foes like a falling kite.",
+        "Galekite's painted patterns flash in the sun and dazzle its foes. It strikes faster than the wind.",
+        "Stormkite flies so high that it catches lightning in its ribbon tail. Then it dives."
+      ]
+    },
+    {
+      "id": "rodslo",
+      "element": "storm",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "wall",
+      "names": [
+        "Rodslo",
+        "Rodsloth",
+        "Gridsloth",
+        "Voltsloth"
+      ],
+      "concept": "a sleepy sloth with fluffy grey-green fur, a slow smile and a little metal lightning rod growing from its head, grey-green and steel palette",
+      "temperament": "Mellow",
+      "forms": [
+        "Rodslo hangs in tall trees and catches lightning so the forest does not burn. It moves very, very slowly.",
+        "Rodsloth soaks up lightning and stores it in its fur. It rarely moves, and it rarely falls.",
+        "Gridsloth's lightning rod has grown tall and branched. It shields its team behind its thick fur.",
+        "Voltsloth can hold a whole storm's worth of lightning. Villages build their houses near its tree."
+      ]
+    },
+    {
+      "id": "gustling",
+      "element": "storm",
+      "rarity": "common",
+      "body": "floating",
+      "archetype": "glass",
+      "names": [
+        "Breezlet",
+        "Whirlwisp",
+        "Galespin",
+        "Vortexion"
+      ],
+      "concept": "a tiny swirling whirlwind spirit with a cheeky face and leaves and sparks caught in its spiral, pale sky-blue and white palette",
+      "temperament": "Cheeky",
+      "forms": [
+        "Breezlets spin laundry off washing lines just to hear people shout. They are fragile, but very quick.",
+        "Whirlwisp spins faster and faster until it is just a blur. It strikes before foes know what hit them.",
+        "Galespin is a small whirlwind with a cheeky grin. It picks up sparks and throws them.",
+        "Vortexion is a full storm with a face. It can tear the roof off a barn and then apologise."
+      ]
+    },
+    {
+      "id": "chirpbolt",
+      "element": "storm",
+      "rarity": "common",
+      "body": "avian",
+      "archetype": "sniper",
+      "names": [
+        "Chirpbolt",
+        "Boltwren",
+        "Thunderwren",
+        "Stormwren"
+      ],
+      "concept": "a small round wren with a zigzag yellow crest, dark grey feathers and electric-blue wing tips, grey, yellow and electric-blue palette",
+      "temperament": "Chatty",
+      "forms": [
+        "Chirpbolt's song crackles like static. It flits from branch to branch faster than a blink.",
+        "Boltwren's wing tips spark as it flies. It strikes first, then sings about it.",
+        "Thunderwren's song can shake the leaves from trees. It hits hard for such a small bird.",
+        "Stormwren's song calls the rain, and farmers welcome it in dry summers."
+      ]
+    },
+    {
+      "id": "buzzlet",
+      "element": "storm",
+      "rarity": "common",
+      "body": "insect",
+      "archetype": "debuffer",
+      "names": [
+        "Buzzlet",
+        "Ozonwasp",
+        "Arcwasp",
+        "Tempestwasp"
+      ],
+      "concept": "a small wasp with a glowing violet-blue stinger, a black and electric-yellow striped body and translucent crackling wings, yellow, black and violet palette",
+      "temperament": "Grumpy",
+      "forms": [
+        "A Buzzlet's sting leaves a tingle that lasts all afternoon. It is always angry about something.",
+        "Ozonwasp's wings crackle and smell like a coming storm. Its stings stun foes for a moment.",
+        "Arcwasp's stinger glows violet before it strikes. It wears foes down with stings and shocks.",
+        "A swarm of Tempestwasps sounds like an approaching storm. Even big creatures run from it."
+      ]
+    },
+    {
+      "id": "cirrusling",
+      "element": "storm",
+      "rarity": "common",
+      "body": "floating",
+      "archetype": "support",
+      "names": [
+        "Cirrusling",
+        "Cumulite",
+        "Nimbusoul",
+        "Stratoqueen"
+      ],
+      "concept": "a small fluffy cloud creature with tiny lightning-bolt hands, rosy cheeks and a rainbow shimmer on its edges, white and soft-grey palette with yellow sparks",
+      "temperament": "Sensitive",
+      "forms": [
+        "When a Cirrusling cries, it rains on everyone nearby. Its rosy cheeks glow when it is happy.",
+        "Cumulite heals its friends with a gentle warm rain. It puffs up when it is proud.",
+        "Nimbusoul's cloud body darkens before it lets loose a bolt. Its rain heals as much as it hurts.",
+        "Stratoqueen floats high above the peaks, trailing a rainbow. Its rain can heal a whole field."
+      ]
+    },
+    {
+      "id": "zapemur",
+      "element": "storm",
+      "rarity": "common",
+      "body": "biped",
+      "archetype": "mixed",
+      "names": [
+        "Zapemur",
+        "Arcemur",
+        "Surgemur",
+        "Thundemur"
+      ],
+      "concept": "a lemur with a ringed grey-and-yellow tail that coils like a spring, huge orange eyes and crackling fingertips, grey, yellow and orange palette",
+      "temperament": "Clever",
+      "forms": [
+        "Zapemurs leap between treetops riding arcs of their own static. Their huge orange eyes never seem to blink.",
+        "Arcemur's ringed tail coils like a spring and launches it into the air. It fights with fists and sparks.",
+        "Surgemur can jump a whole valley on a single arc of lightning. It is clever and very quick.",
+        "Thundemur leads troops of lemurs across the Stormspire Peaks. Lightning crackles along its tail."
+      ]
+    },
+    {
+      "id": "jackbolt",
+      "element": "storm",
+      "rarity": "rare",
+      "body": "quadruped",
+      "archetype": "sniper",
+      "names": [
+        "Jackbolt",
+        "Boltjackal",
+        "Arcjackal",
+        "Fulgurjackal"
+      ],
+      "concept": "a lean jackal pup with sandy-grey fur, oversized ears with lightning-bolt markings and a crackling streak along its spine, sand, grey and electric-yellow palette",
+      "temperament": "Wild",
+      "forms": [
+        "Jackbolt hunts during thunderstorms, striking at the same instant as the lightning. Its ears catch thunder from miles away.",
+        "Boltjackal's spine crackles as it runs. It is one of the fastest creatures in the Peaks.",
+        "Arcjackal moves in streaks of light. It strikes first, every time.",
+        "Fulgurjackal's howl arrives before the thunder. Hunters fear its packs."
+      ]
+    },
+    {
+      "id": "heronspark",
+      "element": "storm",
+      "rarity": "rare",
+      "body": "avian",
+      "archetype": "sniper",
+      "names": [
+        "Heronspark",
+        "Archeron",
+        "Voltheron",
+        "Tempeheron"
+      ],
+      "concept": "a young heron with slate-blue feathers, long legs, a dagger beak with an electric-blue tip and a crest of sparks, slate-blue and electric palette",
+      "temperament": "Focused",
+      "forms": [
+        "Heronspark spears fish with a jolt from its beak. It can stand on one leg for hours.",
+        "Archeron's crest of sparks rises when it hunts. Its beak strikes like lightning.",
+        "Voltheron can stun a fish from across a pond. It Focuses, then strikes with perfect aim.",
+        "Tempeheron's wingbeats call storms over the marshes. Its beak crackles like a bolt."
+      ]
+    },
+    {
+      "id": "rhinamp",
+      "element": "storm",
+      "rarity": "rare",
+      "body": "quadruped",
+      "archetype": "bruiser",
+      "names": [
+        "Rhinamp",
+        "Coilrhino",
+        "Dynarhino",
+        "Megarhyno"
+      ],
+      "concept": "a rhino calf with steel-grey hide, a copper coil-shaped horn humming with electricity and yellow warning stripes, steel, copper and yellow palette",
+      "temperament": "Hot-headed",
+      "forms": [
+        "Rhinamp's copper horn hums with electricity. It charges at anything that looks at it wrong.",
+        "Coilrhino's horn has grown into a sparking copper coil. It Rallies with a snort.",
+        "Dynarhino's charge leaves sparks and scorch marks behind it. Once it starts, it never stops.",
+        "A charging Megarhyno sounds like a passing thunderstorm. Its horn can split a boulder."
+      ]
+    },
+    {
+      "id": "spinlet",
+      "element": "storm",
+      "rarity": "rare",
+      "body": "insect",
+      "archetype": "debuffer",
+      "names": [
+        "Spinlet",
+        "Voltspinner",
+        "Arcweaver",
+        "Teslaweaver"
+      ],
+      "concept": "a small round spider with a glossy indigo body, glowing yellow eyes and webs of thin crackling electric threads, indigo and electric-yellow palette",
+      "temperament": "Crafty",
+      "forms": [
+        "Spinlet's glowing webs light up the night like strings of lanterns. It is small, but its threads sting.",
+        "Voltspinner's webs carry a current that stuns anything caught in them. It weaves very fast.",
+        "Arcweaver traps foes in crackling webs and weakens them with shocks. Its yellow eyes glow in the dark.",
+        "Teslaweaver can web a whole valley in a single night. Its threads hum like power lines."
+      ]
+    },
+    {
+      "id": "calfbolt",
+      "element": "storm",
+      "rarity": "epic",
+      "body": "quadruped",
+      "archetype": "wall",
+      "names": [
+        "Calfbolt",
+        "Stormox",
+        "Thunderbison",
+        "Tempestbison"
+      ],
+      "concept": "a stocky bison calf with a dark grey shaggy mane, short horns and a hump that holds a small crackling storm cloud, charcoal and electric-blue palette",
+      "temperament": "Stubborn",
+      "forms": [
+        "Calfbolt's hump holds a little storm cloud that rumbles when it is grumpy. It is very stubborn.",
+        "Stormox's hump cloud flashes with lightning. It stands its ground against any charge.",
+        "Thunderbison's mane crackles with static. It can shrug off almost any blow.",
+        "Herds of Tempestbison drive the summer storms across the plains. The ground shakes as they pass."
+      ]
+    },
+    {
+      "id": "skyvernlet",
+      "element": "storm",
+      "rarity": "epic",
+      "body": "avian",
+      "archetype": "sniper",
+      "names": [
+        "Skyvernlet",
+        "Skyvern",
+        "Stormvern",
+        "Zenithvern"
+      ],
+      "concept": "a baby wyvern with sleek sky-blue scales, a white belly, two wings with lightning-bolt shaped membranes and a long thin tail, sky-blue and white palette",
+      "temperament": "Fearless",
+      "forms": [
+        "Skyvernlet's lightning-bolt wings are too small to fly, but it keeps trying. It is very fast on the ground.",
+        "Skyvern flies above the clouds and dives on its foes. Its tail cracks like a whip.",
+        "Stormvern's wing membranes crackle with electricity. It strikes from above before its prey can look up.",
+        "Zenithverns nest above the clouds and are rarely seen from the ground. Their dive is faster than sound."
+      ]
+    },
+    {
+      "id": "cloudcalf",
+      "element": "storm",
+      "rarity": "mythic",
+      "body": "floating",
+      "archetype": "mixed",
+      "names": [
+        "Cloudcalf",
+        "Skywhale",
+        "Stormcetus",
+        "Aerocetus"
+      ],
+      "concept": "a baby whale made of soft storm clouds floating in the air, with lightning-blue stripes and kind eyes, cloud-white and storm-blue palette",
+      "temperament": "Dreamy",
+      "forms": [
+        "Cloudcalf is a baby whale made of storm clouds. It floats through the air, singing softly.",
+        "Skywhale swims through the sky as if it were the sea. Lightning flashes along its stripes.",
+        "Stormcetus can carry a whole storm inside its body. It strikes with rain and lightning together.",
+        "Aerocetus swims through the sky, and its song is heard as distant thunder. Only the Summon Altar can call its echo."
+      ]
+    },
+    {
+      "id": "nimbcub",
+      "element": "storm",
+      "rarity": "legendary",
+      "body": "quadruped",
+      "archetype": "sniper",
+      "names": [
+        "Nimbcub",
+        "Nimblion",
+        "Galemane",
+        "Nimbusrex"
+      ],
+      "concept": "a lion cub with pale gold fur, bright blue eyes and a mane that is a small swirling storm cloud with golden sparks, gold, cloud-white and electric-blue palette",
+      "temperament": "Valiant",
+      "forms": [
+        "Nimbcub is an echo of the storm that cracked the sky the day the Prism Heart shattered. Its mane is a small storm cloud.",
+        "Nimblion's mane crackles with golden sparks. It runs faster than the wind.",
+        "Galemane's roar brings a gale with it. It strikes before its foes can move.",
+        "Nimbusrex's mane is a living storm. It has sworn to scatter the clouds of corruption over Aster Reach."
+      ]
+    },
+    {
+      "id": "gloomoth",
+      "element": "umbra",
+      "rarity": "common",
+      "body": "insect",
+      "archetype": "debuffer",
+      "names": [
+        "Gloomoth",
+        "Duskwing",
+        "Nightveil",
+        "Eclipsira"
+      ],
+      "concept": "a fluffy moth with deep violet wings patterned with crescent moons, soft lavender fur and big dark eyes, violet and lavender palette",
+      "temperament": "Dreamy",
+      "forms": [
+        "Gloomoths dust their wings over sleeping villages to bring gentle dreams. The same dust, used in anger, curses.",
+        "Duskwing's wing dust stops wounds from healing. It flutters around a foe until the foe is worn out.",
+        "Nightveil's wings cast a shadow like a veil, and nothing inside it can heal.",
+        "Eclipsira's wings can blot out the moon. Its dust weakens even the strongest foes."
+      ]
+    },
+    {
+      "id": "nocturlet",
+      "element": "umbra",
+      "rarity": "common",
+      "body": "avian",
+      "archetype": "sniper",
+      "names": [
+        "Nocturlet",
+        "Nocturbat",
+        "Eclipsebat",
+        "Umbrabat"
+      ],
+      "concept": "a small bat with midnight-blue fur, crescent-moon shaped ears, golden lantern eyes and star-speckled wings, midnight-blue and gold palette",
+      "temperament": "Quiet",
+      "forms": [
+        "Nocturlet finds its way by the faint glow of the stars on its own wings. Its golden eyes miss nothing.",
+        "Nocturbat dives out of the dark faster than eyes can follow. It strikes, then vanishes.",
+        "Eclipsebat's wings spread wide enough to block the moonlight. It Focuses, then strikes from above.",
+        "Umbrabat's star-speckled wings look like a piece of the night sky. It strikes first, and in silence."
+      ]
+    },
+    {
+      "id": "glyphkit",
+      "element": "umbra",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "debuffer",
+      "names": [
+        "Glyphkit",
+        "Glyphcat",
+        "Hexpanther",
+        "Sigilynx"
+      ],
+      "concept": "a slim hairless kitten with dark slate skin covered in glowing violet rune tattoos and large green eyes, slate and violet-glow palette",
+      "temperament": "Aloof",
+      "forms": [
+        "The runes on Glyphkit's skin rearrange themselves just before it curses. It watches everything with large green eyes.",
+        "Glyphcat's runes glow as it weakens its foes. Its hexes stop wounds from healing.",
+        "Hexpanther stalks through the dark with its runes glowing. Its curses weaken even the strongest foes.",
+        "Sigilynx's runes are said to spell out secrets of the Prism Heart. Few dare to read them."
+      ]
+    },
+    {
+      "id": "inkblot",
+      "element": "umbra",
+      "rarity": "common",
+      "body": "blob",
+      "archetype": "support",
+      "names": [
+        "Inkblot",
+        "Inkspill",
+        "Inkwraith",
+        "Inkmonarch"
+      ],
+      "concept": "a living blob of glossy black ink with drippy edges, a cute white face and a quill feather stuck in its head, ink-black and white palette with a purple sheen",
+      "temperament": "Imitative",
+      "forms": [
+        "Inkblots copy the shapes of whatever they see, but never quite right. They heal their friends by covering wounds in ink.",
+        "Inkspill spreads into a puddle to dodge attacks, then pulls itself back together. Its quill writes healing runes.",
+        "Inkwraith's body flows like spilled ink. It shields its friends and patches their wounds.",
+        "Inkmonarch writes living runes in the air with its quill. Scholars say it wrote the first spellbook."
+      ]
+    },
+    {
+      "id": "bandikit",
+      "element": "umbra",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "mixed",
+      "names": [
+        "Bandikit",
+        "Bandicoon",
+        "Shadowcoon",
+        "Phantomcoon"
+      ],
+      "concept": "a raccoon kit with a dark bandit mask that wisps like smoke, grey-purple fur and a ringed tail, grey, purple and black palette",
+      "temperament": "Sneaky",
+      "forms": [
+        "Bandikits steal shiny things and hide them in pockets of shadow. Its mask wisps like smoke.",
+        "Bandicoon slips through shadows to snatch things from under people's noses. It fights with claws and curses.",
+        "Shadowcoon can step into one shadow and out of another. It strikes from wherever foes least expect.",
+        "Phantomcoon has stolen from every town in Aster Reach. Nobody has ever caught it."
+      ]
+    },
+    {
+      "id": "maskit",
+      "element": "umbra",
+      "rarity": "common",
+      "body": "floating",
+      "archetype": "debuffer",
+      "names": [
+        "Maskit",
+        "Mumask",
+        "Duskmask",
+        "Umbramask"
+      ],
+      "concept": "a floating porcelain-white theatre mask with a small shadowy body and ribbon-like arms behind it, white, black and violet palette",
+      "temperament": "Enigmatic",
+      "forms": [
+        "No one has ever seen what is behind a Maskit's mask. Its ribbon-like arms flutter as it floats.",
+        "Mumask's mask has two faces, one laughing and one crying. It curses each foe with whichever face it fears most.",
+        "Duskmask's mask has cracks that glow violet. Its gaze alone weakens foes.",
+        "Umbramask is said to keep a face for every creature it has cursed. Its mask never stops changing."
+      ]
+    },
+    {
+      "id": "webling",
+      "element": "umbra",
+      "rarity": "common",
+      "body": "insect",
+      "archetype": "tank",
+      "names": [
+        "Webling",
+        "Webshade",
+        "Weavedark",
+        "Arachnox"
+      ],
+      "concept": "a round fuzzy spider with a dark plum body, a white moon-shaped mark on its back and many small shiny eyes, plum and pale-silver palette",
+      "temperament": "Patient",
+      "forms": [
+        "Webling's silk is so strong that shadow-weavers make armour from it. Webling itself is round, fuzzy and slow.",
+        "Webshade wraps itself in silk armour before a fight, so blows bounce off.",
+        "Weavedark's silver moon mark glows as it fights. It can take a beating and keep going.",
+        "Arachnox's silk armour is as hard as steel. It guards the deep caves of the Gloamwood."
+      ]
+    },
+    {
+      "id": "runelet",
+      "element": "umbra",
+      "rarity": "common",
+      "body": "serpent",
+      "archetype": "sniper",
+      "names": [
+        "Runelet",
+        "Runeadder",
+        "Hexviper",
+        "Glyphwyrm"
+      ],
+      "concept": "a slender snake with matte black scales, glowing teal rune bands along its body and pale gold eyes, black and teal-glow palette",
+      "temperament": "Secretive",
+      "forms": [
+        "The runes on Runelet's scales spell a different word every night. It strikes quickly.",
+        "Runeadder's runes glow brighter just before it strikes. Its fangs carry curses.",
+        "Hexviper strikes first and curses its foes. Its golden eyes never blink.",
+        "Glyphwyrm is covered in the runes of a forgotten language. Its strikes are fast and precise."
+      ]
+    },
+    {
+      "id": "strawling",
+      "element": "umbra",
+      "rarity": "common",
+      "body": "biped",
+      "archetype": "support",
+      "names": [
+        "Strawling",
+        "Strawshade",
+        "Strawsentry",
+        "Harvestwraith"
+      ],
+      "concept": "a small living scarecrow made of straw and patched cloth with a stem hat and button eyes glowing faint violet, straw-gold and patch-purple palette",
+      "temperament": "Wistful",
+      "forms": [
+        "Strawlings wander off the fields after harvest to look for new crops to guard. Their button eyes glow faint violet.",
+        "Strawshade's patched cloth flaps in the wind. It mends its friends with its own straw.",
+        "Strawsentry is lanky and floppy, with straw poking out of every seam. It guards its team from harm.",
+        "Harvestwraith haunts empty fields after the harvest. Its glowing eyes scare off even Hunters."
+      ]
+    },
+    {
+      "id": "mirrimp",
+      "element": "umbra",
+      "rarity": "common",
+      "body": "biped",
+      "archetype": "sniper",
+      "names": [
+        "Mirrimp",
+        "Shardimp",
+        "Mirrorfiend",
+        "Specterglass"
+      ],
+      "concept": "a tiny grinning imp with dusky purple skin and small horns carrying a cracked silver hand-mirror that glows, purple and silver palette",
+      "temperament": "Smug",
+      "forms": [
+        "Mirrimp shows travellers their reflection, and the reflection winks back. Its cracked mirror glows.",
+        "Shardimp throws shards of its mirror at its foes. It always strikes first.",
+        "Mirrorfiend can step into its mirror and out of another. Its strikes are fast and precise.",
+        "Specterglass is made of a thousand mirror shards, and each one shows a different reflection."
+      ]
+    },
+    {
+      "id": "duskpup",
+      "element": "umbra",
+      "rarity": "rare",
+      "body": "quadruped",
+      "archetype": "bruiser",
+      "names": [
+        "Duskpup",
+        "Duskwolf",
+        "Nightfang",
+        "Eclipsewolf"
+      ],
+      "concept": "a wolf pup with charcoal fur that fades into violet smoke at the paws and tail and pale silver eyes, charcoal and violet palette",
+      "temperament": "Fierce",
+      "forms": [
+        "Duskpup's paws fade into violet smoke. It howls at the moon, even in daylight.",
+        "Duskwolf hunts in packs at dusk. It strikes hard with fang and claw.",
+        "Packs of Nightfangs howl only during lunar eclipses. Their bite can break bone.",
+        "Eclipsewolf's coat is darker than night. Its howl makes the bravest creatures freeze."
+      ]
+    },
+    {
+      "id": "stonegarg",
+      "element": "umbra",
+      "rarity": "rare",
+      "body": "biped",
+      "archetype": "wall",
+      "names": [
+        "Stonegarg",
+        "Gargoyl",
+        "Gargolith",
+        "Cathedrix"
+      ],
+      "concept": "a small stone gargoyle creature with stubby bat wings, grey cracked stone skin, little horns and glowing violet eyes, stone-grey and violet palette",
+      "temperament": "Vigilant",
+      "forms": [
+        "By day Stonegarg sits perfectly still on old rooftops; by night it patrols them. Its little wings can't lift it yet.",
+        "Gargoyl turns to stone when it is hit, and attacks bounce off. Its violet eyes glow at night.",
+        "Gargolith can sit on a rooftop for a hundred years without moving. Nothing gets past it.",
+        "Cathedrix is said to guard the ruins of the oldest temple in the Gloamwood. Old carvings cover its stone skin."
+      ]
+    },
+    {
+      "id": "umbrapod",
+      "element": "umbra",
+      "rarity": "rare",
+      "body": "floating",
+      "archetype": "debuffer",
+      "names": [
+        "Umbrapod",
+        "Umbrapus",
+        "Voidpus",
+        "Gloomopus"
+      ],
+      "concept": "a small floating octopus of deep purple shadow with starry speckles and a single large glowing eye, purple-black and starlight palette",
+      "temperament": "Eerie",
+      "forms": [
+        "Umbrapods float through the night air as if it were water. Their single eye glows.",
+        "Umbrapus wraps foes in shadowy tentacles and curses them. Its eye sees through the darkness.",
+        "Voidpus's tentacles drain the strength from its foes. It floats silently through the night.",
+        "Gloomopus can blot out the stars with its tentacles. Its eye glows like a dark moon."
+      ]
+    },
+    {
+      "id": "gloomfoal",
+      "element": "umbra",
+      "rarity": "rare",
+      "body": "quadruped",
+      "archetype": "mixed",
+      "names": [
+        "Gloomfoal",
+        "Duskmare",
+        "Voidmare",
+        "Eclipsemare"
+      ],
+      "concept": "a foal with a midnight-black coat, a mane and tail of drifting violet smoke and pale glowing hooves, black, violet and silver palette",
+      "temperament": "Elusive",
+      "forms": [
+        "Gloomfoal's hoofbeats make no sound, even on cobblestones. Its mane drifts like violet smoke.",
+        "Duskmare gallops through the night without a sound. It fights with hooves and curses.",
+        "Voidmare can run through the shadows from one side of a valley to the other. It strikes fast and hard.",
+        "Eclipsemare's mane trails like the tail of a comet. Riders say it can outrun the dawn."
+      ]
+    },
+    {
+      "id": "umbracub",
+      "element": "umbra",
+      "rarity": "epic",
+      "body": "quadruped",
+      "archetype": "wall",
+      "names": [
+        "Umbracub",
+        "Ursumbra",
+        "Duskursa",
+        "Noctursa"
+      ],
+      "concept": "a bear cub with deep navy fur, a white crescent-moon marking on its chest and a faint starfield in its fur, navy and moon-white palette",
+      "temperament": "Sleepy",
+      "forms": [
+        "Umbracub has a white crescent moon on its chest and a faint starfield in its fur. It sleeps all day.",
+        "Ursumbra's starfield fur grows brighter at night. It takes blows without flinching.",
+        "Duskursa guards its forest from dusk until dawn. Its moon mark glows as it fights.",
+        "Noctursa sleeps all day and guards the forest all night. No Hunter has ever got past one."
+      ]
+    },
+    {
+      "id": "tickshade",
+      "element": "umbra",
+      "rarity": "epic",
+      "body": "biped",
+      "archetype": "debuffer",
+      "names": [
+        "Tickshade",
+        "Clockshade",
+        "Hourwraith",
+        "Chronowraith"
+      ],
+      "concept": "a small haunted clockwork creature with a pocket-watch face, brass gears visible in its chest and a wispy shadow cloak, brass and shadow-violet palette",
+      "temperament": "Unsettling",
+      "forms": [
+        "Standing near a Tickshade makes minutes feel like hours. Its pocket-watch face never shows the right time.",
+        "Clockshade's gears grind louder just before it slows its foes. Its shadow lags behind it.",
+        "Hourwraith can make a single moment last forever for its foes. The gears in its chest glow violet.",
+        "Chronowraith is said to have watched the Prism Heart shatter. It is still counting down to something."
+      ]
+    },
+    {
+      "id": "nyxling",
+      "element": "umbra",
+      "rarity": "mythic",
+      "body": "serpent",
+      "archetype": "mixed",
+      "names": [
+        "Nyxling",
+        "Nyxcoil",
+        "Nyxwyrm",
+        "Nyxarion"
+      ],
+      "concept": "a baby eclipse dragon with a long black body, scales speckled with tiny stars and a glowing crescent-moon horn, black, violet and starlight palette",
+      "temperament": "Brooding",
+      "forms": [
+        "Nyxling is a baby eclipse dragon with a crescent-moon horn. It hides from the sun.",
+        "Nyxcoil coils through the night sky, glittering like the stars. It strikes with fangs and darkness.",
+        "Nyxwyrm's horn glows like the moon. Its coils could wrap around a mountain.",
+        "Nyxarion is said to swallow the moon whenever the sky goes dark at noon. Only the Summon Altar can call its echo."
+      ]
+    },
+    {
+      "id": "voidseed",
+      "element": "umbra",
+      "rarity": "legendary",
+      "body": "floating",
+      "archetype": "debuffer",
+      "names": [
+        "Voidseed",
+        "Voidkin",
+        "Voidregent",
+        "Umbrathys"
+      ],
+      "concept": "a small floating crowned spirit wrapped in a cloak made of the night sky, with two glowing eyes and tiny star motes orbiting it, night-sky violet and silver palette",
+      "temperament": "Solemn",
+      "forms": [
+        "Voidseed is an echo of the darkness sealed inside the Prism Heart, called through the Summon Altar. Star motes orbit around it.",
+        "Voidkin wraps itself in a cloak of night sky. Its curses weaken even the strongest foes.",
+        "Voidregent's eyes glow like distant stars. Vexaroth once tried to claim it, and failed.",
+        "Umbrathys is darkness that chose the side of light. It is the one power in Aster Reach that Vexaroth cannot corrupt."
+      ]
+    },
+    {
+      "id": "lumibug",
+      "element": "lumen",
+      "rarity": "common",
+      "body": "insect",
+      "archetype": "support",
+      "names": [
+        "Lumibug",
+        "Glowbeetle",
+        "Haloscarab",
+        "Solarch"
+      ],
+      "concept": "a round beetle whose shell is a glowing golden lantern dome with a tiny halo above it, cream and soft-gold palette",
+      "temperament": "Helpful",
+      "forms": [
+        "Travellers follow Lumibugs home through dark forests. Their lantern shells glow softly.",
+        "Glowbeetle's light soothes wounds and calms fears. It shines brighter when its friends are hurt.",
+        "Haloscarab's halo spins faster while it heals. It shields its friends with light.",
+        "Solarch's shell glows like the sun at dawn. Its light can heal a whole team."
+      ]
+    },
+    {
+      "id": "halopup",
+      "element": "lumen",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "support",
+      "names": [
+        "Halopup",
+        "Halohound",
+        "Seraphound",
+        "Archonhound"
+      ],
+      "concept": "a fluffy white puppy with soft golden ear tips, a small floating halo and gentle blue eyes, white and soft-gold palette",
+      "temperament": "Loyal",
+      "forms": [
+        "A Halopup stays by the side of anyone who is lost or sad. Its halo glows when it wags its tail.",
+        "Halohound's halo shields its friends from harm. It barks to warn of danger.",
+        "Seraphound's golden ear tips glow while it heals. It is loyal to the very end.",
+        "Archonhound's halo shines like a lighthouse, and lost travellers follow it home."
+      ]
+    },
+    {
+      "id": "larklet",
+      "element": "lumen",
+      "rarity": "common",
+      "body": "avian",
+      "archetype": "sniper",
+      "names": [
+        "Larklet",
+        "Dawnlark",
+        "Solarlark",
+        "Auroralark"
+      ],
+      "concept": "a small songbird with sunrise-coloured feathers fading from peach to gold and a crest like rays of light, peach, gold and pink palette",
+      "temperament": "Cheerful",
+      "forms": [
+        "Larklet sings the first song of every morning. Its crest fans out like rays of light.",
+        "Dawnlark's feathers glow like the sunrise. It strikes first, in a burst of light.",
+        "Solarlark's song carries across a whole valley. It dives on its foes in a flash.",
+        "Auroralark's wings shimmer with every colour of the dawn. Its strikes are quick and bright."
+      ]
+    },
+    {
+      "id": "prismlet",
+      "element": "lumen",
+      "rarity": "common",
+      "body": "blob",
+      "archetype": "wall",
+      "names": [
+        "Prismlet",
+        "Prismsnail",
+        "Gemshell",
+        "Crystarch"
+      ],
+      "concept": "a gentle snail with a shell made of a clear faceted prism that scatters rainbows and a pale cream body, clear crystal and rainbow-glint palette",
+      "temperament": "Placid",
+      "forms": [
+        "On sunny days a Prismlet leaves rainbows on every wall it passes. It is very slow.",
+        "Prismsnail's prism shell bends attacks away. It shines brighter whenever it is hit.",
+        "Gemshell's shell has grown into a cluster of crystals. It can take a beating and keep going.",
+        "Crystarch's shell is a cathedral of crystal, and the light inside it never fades."
+      ]
+    },
+    {
+      "id": "lumbkin",
+      "element": "lumen",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "tank",
+      "names": [
+        "Lumbkin",
+        "Lambent",
+        "Halowool",
+        "Aurorram"
+      ],
+      "concept": "a fluffy lamb with softly glowing white wool, tiny golden horns and a sleepy smile, white and gold palette",
+      "temperament": "Sleepy",
+      "forms": [
+        "Lumbkin's wool glows faintly, so shepherds never lose their flock at night. It wears a sleepy smile.",
+        "Lambent's glowing wool softens every blow. Its tiny golden horns are growing.",
+        "Halowool's wool is thick enough to stop a sword. It charges with surprising force.",
+        "Aurorram's horns glow like the aurora, and its wool can light a whole valley."
+      ]
+    },
+    {
+      "id": "quartzling",
+      "element": "lumen",
+      "rarity": "common",
+      "body": "biped",
+      "archetype": "tank",
+      "names": [
+        "Quartzling",
+        "Quartzguard",
+        "Geodeknight",
+        "Geodarch"
+      ],
+      "concept": "a small chubby golem made of pale pink quartz crystals with a geode belly showing amethyst inside, rose-quartz and amethyst palette",
+      "temperament": "Sturdy",
+      "forms": [
+        "Quartzlings grow a new crystal every year, like the rings of a tree. Their geode bellies sparkle.",
+        "Quartzguard's crystals have hardened into a shield. It takes hits for its friends.",
+        "Geodeknight's geode belly glows violet as it fights. It is very hard to crack.",
+        "Geodarch's body is a mountain of rose quartz. Miners say it guards the richest veins in Aster Reach."
+      ]
+    },
+    {
+      "id": "finlight",
+      "element": "lumen",
+      "rarity": "common",
+      "body": "aquatic",
+      "archetype": "support",
+      "names": [
+        "Finlight",
+        "Seraphin",
+        "Haloangel",
+        "Archfin"
+      ],
+      "concept": "a small angelfish with long flowing white-and-gold fins like wings and a glowing halo ring, white, gold and pale-aqua palette",
+      "temperament": "Gentle",
+      "forms": [
+        "Finlights swim near the surface where the sunbeams reach. Their halo rings glow softly.",
+        "Seraphin's flowing fins scatter healing light. It swims in circles around its friends.",
+        "Haloangel's halo glows brighter when its friends are hurt, and its light heals their wounds.",
+        "Archfin's fins spread like wings in the water. Its light can heal a whole school of fish."
+      ]
+    },
+    {
+      "id": "glimtail",
+      "element": "lumen",
+      "rarity": "common",
+      "body": "quadruped",
+      "archetype": "sniper",
+      "names": [
+        "Glimtail",
+        "Gleamtail",
+        "Radiantail",
+        "Solartail"
+      ],
+      "concept": "a squirrel with cream fur, amber eyes and a huge fluffy tail that sparkles with golden light, cream and sparkling gold palette",
+      "temperament": "Quick",
+      "forms": [
+        "Glimtail flicks its glittering tail to dazzle hawks, then darts away. It is very quick.",
+        "Gleamtail's tail sparkles so brightly that foes look away. Then it strikes.",
+        "Radiantail's tail glows like a lamp. It almost always strikes first.",
+        "Solartail's tail shines like a small sun. Hawks have learned to leave it alone."
+      ]
+    },
+    {
+      "id": "paperling",
+      "element": "lumen",
+      "rarity": "common",
+      "body": "avian",
+      "archetype": "debuffer",
+      "names": [
+        "Paperling",
+        "Foldcrane",
+        "Origrane",
+        "Sunfold"
+      ],
+      "concept": "a small crane made of folded cream paper with golden ink patterns and a soft glow from inside, cream paper and gold-ink palette",
+      "temperament": "Hopeful",
+      "forms": [
+        "Paperlings are said to be wishes that folded themselves into birds. They glow softly from inside.",
+        "Foldcrane's golden ink writes runes that weaken its foes. It flies without a sound.",
+        "Origrane can refold itself into new shapes to dodge attacks. Its ink dazzles foes.",
+        "Sunfold's wings are covered in golden-ink prayers. It is said to grant one wish to the Binder who earns it."
+      ]
+    },
+    {
+      "id": "gleamgoo",
+      "element": "lumen",
+      "rarity": "common",
+      "body": "blob",
+      "archetype": "debuffer",
+      "names": [
+        "Gleamgoo",
+        "Glossgoo",
+        "Mirrorooze",
+        "Silverooze"
+      ],
+      "concept": "a shiny blob of liquid silver with a mirror-like surface reflecting light and a cheerful face, silver and pale-gold palette",
+      "temperament": "Jolly",
+      "forms": [
+        "Looking into a Gleamgoo shows you smiling, even when you are not. It is always cheerful.",
+        "Glossgoo's mirror body dazzles foes and spoils their aim. It wobbles happily.",
+        "Mirrorooze reflects light into its foes' eyes and weakens them before they can strike.",
+        "Silverooze flows like liquid silver. Some say its surface shows the future."
+      ]
+    },
+    {
+      "id": "lumifoal",
+      "element": "lumen",
+      "rarity": "rare",
+      "body": "quadruped",
+      "archetype": "sniper",
+      "names": [
+        "Lumifoal",
+        "Lumicorn",
+        "Radiacorn",
+        "Celesticorn"
+      ],
+      "concept": "a white foal with a small spiral crystal horn, a mane of pale-gold light and lilac eyes, white, gold and lilac palette",
+      "temperament": "Graceful",
+      "forms": [
+        "Lumifoal's spiral crystal horn sparkles in the sun. It runs faster than any foal.",
+        "Lumicorn's mane glows with pale gold light. It strikes with its horn before foes can move.",
+        "Radiacorn's horn fires beams of light. It almost always strikes first.",
+        "A Celesticorn's horn can mend a broken crystal with a single touch. It is rarely seen."
+      ]
+    },
+    {
+      "id": "monklet",
+      "element": "lumen",
+      "rarity": "rare",
+      "body": "biped",
+      "archetype": "bruiser",
+      "names": [
+        "Monklet",
+        "Haloape",
+        "Sunmonk",
+        "Zenithape"
+      ],
+      "concept": "a small golden-furred monkey in simple saffron monk robes with a halo and wrapped fists, gold and saffron palette",
+      "temperament": "Disciplined",
+      "forms": [
+        "Monklets meditate on mountaintops until their halos shine. Their wrapped fists hit surprisingly hard.",
+        "Haloape trains every morning at sunrise. It Rallies with one deep breath, then strikes.",
+        "Sunmonk's fists glow with sunlight. It can break a boulder with one blow.",
+        "Zenithape has meditated for a hundred years. Its fists strike like the sun."
+      ]
+    },
+    {
+      "id": "glintwing",
+      "element": "lumen",
+      "rarity": "rare",
+      "body": "insect",
+      "archetype": "sniper",
+      "names": [
+        "Glintwing",
+        "Prismfly",
+        "Spectrafly",
+        "Iridrake"
+      ],
+      "concept": "a dragonfly with long crystal wings that split light into rainbows and a slender pearl-white body, pearl and iridescent palette",
+      "temperament": "Flighty",
+      "forms": [
+        "Glintwing's wings scatter light so brightly that it seems to vanish mid-flight. It is very fast.",
+        "Prismfly's crystal wings split light into rainbows. It strikes first, then vanishes.",
+        "Spectrafly darts around its foes in a blur of colour. Its strikes are fast and precise.",
+        "Iridrake's wings shine like a rainbow. It is said to be the fastest creature in the Halo Sanctum."
+      ]
+    },
+    {
+      "id": "koilet",
+      "element": "lumen",
+      "rarity": "rare",
+      "body": "aquatic",
+      "archetype": "mixed",
+      "names": [
+        "Koilet",
+        "Lumikoi",
+        "Sunkoi",
+        "Celestikoi"
+      ],
+      "concept": "a small koi fish with white and gold scales, flowing ribbon fins and a pearl on its forehead, white, gold and red-orange palette",
+      "temperament": "Lucky",
+      "forms": [
+        "Catching a Koilet is said to bring a whole year of good fortune. It wears a pearl on its forehead.",
+        "Lumikoi's ribbon fins flow like silk. It fights with both fins and light.",
+        "Sunkoi's scales glow like the sun, and its pearl shines brighter as it fights.",
+        "Celestikoi is said to have swum up a waterfall into the sky. Its pearl holds a piece of light."
+      ]
+    },
+    {
+      "id": "calfglow",
+      "element": "lumen",
+      "rarity": "epic",
+      "body": "quadruped",
+      "archetype": "wall",
+      "names": [
+        "Calfglow",
+        "Lumiphant",
+        "Solphant",
+        "Celestiphant"
+      ],
+      "concept": "a baby elephant with pale white-gold skin, glowing golden filigree markings and a small crystal on its forehead, white-gold palette",
+      "temperament": "Steadfast",
+      "forms": [
+        "Calfglow is a gentle baby elephant whose golden filigree markings glow at dawn.",
+        "Lumiphant's crystal glows as it shields its friends. It is very hard to knock down.",
+        "Solphant's filigree spreads across its body like sunlight. It soaks up damage.",
+        "Celestiphants march slowly toward the sunrise every morning, and nothing can stop them."
+      ]
+    },
+    {
+      "id": "squirelight",
+      "element": "lumen",
+      "rarity": "epic",
+      "body": "biped",
+      "archetype": "mixed",
+      "names": [
+        "Squirelight",
+        "Mirrorsquire",
+        "Mirrorknight",
+        "Paragon"
+      ],
+      "concept": "a small living suit of polished silver armour with a tiny cape and a glowing light core visible through the visor, silver, white and gold palette",
+      "temperament": "Valiant",
+      "forms": [
+        "No one knows who wore Squirelight's armour before the light moved in. Its tiny cape flutters proudly.",
+        "Mirrorsquire's armour shines like a mirror. It fights with blade and light alike.",
+        "Mirrorknight's light core glows through its visor. It is brave to a fault.",
+        "Paragon is the shining champion of the Halo Sanctum. Its light core burns brighter than a star."
+      ]
+    },
+    {
+      "id": "aurling",
+      "element": "lumen",
+      "rarity": "mythic",
+      "body": "serpent",
+      "archetype": "mixed",
+      "names": [
+        "Aurling",
+        "Auroracoil",
+        "Aurorawyrm",
+        "Aurorion"
+      ],
+      "concept": "a baby sky dragon with a pearl-white body and translucent fins rippling with green and violet aurora colours, pearl and aurora palette",
+      "temperament": "Wondering",
+      "forms": [
+        "Aurling is a baby sky dragon whose fins ripple with the colours of the aurora. It loves the cold.",
+        "Auroracoil's fins paint the night sky. It fights with fangs and light.",
+        "Aurorawyrm's fins shine like the aurora. Its coils could wrap around a mountain.",
+        "Aurorion's flight across the polar sky paints the aurora. Only the Summon Altar can call its echo."
+      ]
+    },
+    {
+      "id": "halcygnet",
+      "element": "lumen",
+      "rarity": "legendary",
+      "body": "avian",
+      "archetype": "support",
+      "names": [
+        "Halcygnet",
+        "Halcyswan",
+        "Halcyon",
+        "Halcyonis"
+      ],
+      "concept": "a fluffy cygnet with white down, a soft golden halo and a gentle glow around its wings, white and gold palette",
+      "temperament": "Pure",
+      "forms": [
+        "Halcygnet is an echo of the light that first filled the Prism Heart, called through the Summon Altar. Its down glows softly.",
+        "Halcyswan's wings shine with a gentle glow that heals its friends.",
+        "Halcyon's halo glows brighter when its friends are hurt. Its light can purify corruption.",
+        "Halcyonis can heal a whole valley with one beat of its wings. Vexaroth's Impacted fall still in its light."
+      ]
+    }
+  ],
+  "avatars": {
+    "bodies": [
+      "male",
+      "female"
+    ],
+    "outfits": [
+      {
+        "id": "traveler",
+        "name": "Traveler",
+        "look": "a simple travelling outfit: cream linen shirt, brown leather vest, dark trousers, sturdy leather boots and a crossbody satchel"
+      },
+      {
+        "id": "ranger",
+        "name": "Ranger",
+        "look": "a forest ranger outfit: moss-green hooded cloak, leather bracers, tan trousers and tall brown boots"
+      },
+      {
+        "id": "ember",
+        "name": "Ember Jacket",
+        "look": "a red-orange leather jacket with flame-shaped trim, black trousers, fingerless gloves and red sneakers"
+      },
+      {
+        "id": "tidecaller",
+        "name": "Tidecaller",
+        "look": "a navy sailor-style coat with white trim and brass buttons, a rope belt, a sea-blue scarf and white trousers"
+      },
+      {
+        "id": "stormchaser",
+        "name": "Stormchaser",
+        "look": "a yellow-and-black windbreaker with lightning-bolt stripes, aviator goggles pushed up on the head, cargo shorts and sneakers"
+      },
+      {
+        "id": "shade",
+        "name": "Shade Coat",
+        "look": "a long dark charcoal hooded coat with glowing violet rune embroidery, a silver clasp and dark boots"
+      },
+      {
+        "id": "radiant",
+        "name": "Radiant Robe",
+        "look": "a white and gold ceremonial robe with a golden sash and a thin halo-shaped circlet"
+      },
+      {
+        "id": "festival",
+        "name": "Festival",
+        "look": "a bright festival outfit: a short red jacket with a paper-lantern pattern, a wide golden sash, loose trousers and sandals"
+      }
+    ]
+  }
+}

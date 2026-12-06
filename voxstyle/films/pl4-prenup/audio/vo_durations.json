@@ -1,0 +1,65 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "voxstyle\\films\\pl4-prenup\\audio\\vo\\beat_01.mp3",
+   "duration": 7.464
+  },
+  {
+   "id": 2,
+   "file": "voxstyle\\films\\pl4-prenup\\audio\\vo\\beat_02.mp3",
+   "duration": 5.256
+  },
+  {
+   "id": 3,
+   "file": "voxstyle\\films\\pl4-prenup\\audio\\vo\\beat_03.mp3",
+   "duration": 8.568
+  },
+  {
+   "id": 4,
+   "file": "voxstyle\\films\\pl4-prenup\\audio\\vo\\beat_04.mp3",
+   "duration": 5.352
+  },
+  {
+   "id": 5,
+   "file": "voxstyle\\films\\pl4-prenup\\audio\\vo\\beat_05.mp3",
+   "duration": 5.064
+  },
+  {
+   "id": 6,
+   "file": "voxstyle\\films\\pl4-prenup\\audio\\vo\\beat_06.mp3",
+   "duration": 6.912
+  },
+  {
+   "id": 7,
+   "file": "voxstyle\\films\\pl4-prenup\\audio\\vo\\beat_07.mp3",
+   "duration": 7.152
+  },
+  {
+   "id": 8,
+   "file": "voxstyle\\films\\pl4-prenup\\audio\\vo\\beat_08.mp3",
+   "duration": 5.136
+  },
+  {
+   "id": 9,
+   "file": "voxstyle\\films\\pl4-prenup\\audio\\vo\\beat_09.mp3",
+   "duration": 8.64
+  },
+  {
+   "id": 10,
+   "file": "voxstyle\\films\\pl4-prenup\\audio\\vo\\beat_10.mp3",
+   "duration": 9.096
+  },
+  {
+   "id": 11,
+   "file": "voxstyle\\films\\pl4-prenup\\audio\\vo\\beat_11.mp3",
+   "duration": 3.624
+  },
+  {
+   "id": 12,
+   "file": "voxstyle\\films\\pl4-prenup\\audio\\vo\\beat_12.mp3",
+   "duration": 7.512
+  }
+ ],
+ "total": 79.78
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "tool": "add_capture",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "kind": "paper_ship",
+      "body": "RETRACE BUTTON. On every project page, next to 'Copy context': 'Retrace this project'. It opens the project's whole path as a readable page, oldest first: where it started (the founder's own words), where it is now (context block), then every session (done / decided / blocked / next) and every thought and paper ship as one numbered timeline. Three actions: Copy for an AI (plain text), Rebuild from here (the retrace + 'rebuild this project step by step with me'), Download (Markdown). Backend already built in flayel-api PR #26: app/domain/retrace.py (pure builder) + MCP retrace_project. Paper: flayel-api docs/RETRACE.md."
+    }
+  },
+  {
+    "tool": "add_capture",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "kind": "paper_ship",
+      "body": "FLAYEL AS THE CLOUD BRAIN FOR ALL AI TOOLS (what is still missing after PR #26). Memory-native MCP tools: remember(project?, type user|feedback|project|reference, name, body with why + how-to-apply), recall(query), list_memories, forget, create_project, update_context(vision|architecture|progress|decisions). Two-way sync with Claude Code memory files (one typed note per fact, linked by [[name]]), so a memory written in any tool appears in every other tool. Today a whole brain has to be squeezed into 2,000-character session logs."
+    }
+  },
+  {
+    "tool": "add_capture",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "kind": "thought",
+      "body": "Decisions need a 'because' and a 'supersedes'. A retrace that only says what was decided cannot explain why; and when the look went pixel -> cartoon -> photoreal, two old decisions contradict the new one unless the link is recorded. Let each decision carry its reason and optionally the capture it came from, and mark which older decision it replaces."
+    }
+  },
+  {
+    "tool": "add_capture",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "kind": "thought",
+      "body": "Published retraces as papers. A builder can publish a retrace (opt-in, private parts stripped) as a readable paper: 'how this project was really built'. Others learn the real process (dead ends included), investors see proof of work, and every paper is community content pointing back to flayel.com."
+    }
+  },
+  {
+    "tool": "add_capture",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "kind": "thought",
+      "body": "Rebuild check: hand the retrace to a fresh AI session and ask it to state the plan back. Where it cannot (no decision recorded for a change, a blocker with no resolution), Flayel points at the gap and asks the founder to fill it. Memory quality becomes measurable."
+    }
+  },
+  {
+    "tool": "add_capture",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "kind": "paper_ship",
+      "body": "Small web follow-up to PR #26: in capture-item.tsx show a badge for source 'mcp' ('from an AI tool', like the bird's 'from the bird'), and widen lib/types.ts Capture.source to 'web' | 'bird' | 'mcp'."
+    }
+  },
+  {
+    "tool": "add_capture",
+    "args": {
+      "project_id": "6905bb77-6002-435d-b41e-0f4b6b9e0926",
+      "kind": "paper_ship",
+      "body": "CLONE CALIBRATOR AS A PLATFORM (from the Flayel draft 'after finishing the clone me video maker...'). Step 1 exists: selfcast capture studio (guided calibration of face angles, expressions, body, movement, voice, lighting, with QC per take). Step 2: package a calibration as a portable 'person pack' (hero refs, motion clips, voice data, tags) that any video model can be conditioned on. Step 3: let creators drive controllable, script-exact humans (YouTubers, vloggers, artists) from a pack. Guardrails: consent of the person in the pack, AI-content labels, packs never leave the owner's machine without permission. Compute for rendering comes from the GPU network (gpu-rewards)."
+    }
+  },
+  {
+    "tool": "add_capture",
+    "args": {
+      "project_id": "1bb561be-af40-466e-9b12-1982e3ce74cb",
+      "kind": "thought",
+      "body": "The Skill repo's input can be a Flayel retrace: every session and capture in order is exactly the evidence a learning receipt needs (what was tried, what was decided, what was learned the hard way). Receipt #1 was made by hand from the video studio memory; automate it on top of retrace_project."
+    }
+  }
+]

@@ -1,0 +1,75 @@
+{
+ "name": "app-captures",
+ "frames": 98,
+ "seconds": 10.374051094055176,
+ "size": null,
+ "events": [
+  {
+   "t": 0.811,
+   "type": "move",
+   "x": 465.1484375,
+   "y": 257
+  },
+  {
+   "t": 1.34,
+   "type": "click",
+   "x": 465.1484375,
+   "y": 257,
+   "label": "paper-ship"
+  },
+  {
+   "t": 1.943,
+   "type": "move",
+   "x": 654.9453125,
+   "y": 345
+  },
+  {
+   "t": 2.463,
+   "type": "click",
+   "x": 654.9453125,
+   "y": 345,
+   "label": "textarea"
+  },
+  {
+   "t": 2.542,
+   "type": "type",
+   "text": "Let agencies send reminders from their own Gmail"
+  },
+  {
+   "t": 5.31,
+   "type": "move",
+   "x": 912.875,
+   "y": 432
+  },
+  {
+   "t": 5.827,
+   "type": "click",
+   "x": 912.875,
+   "y": 432,
+   "label": "capture"
+  },
+  {
+   "t": 5.909,
+   "type": "mark",
+   "label": "captured"
+  },
+  {
+   "t": 7.726,
+   "type": "move",
+   "x": 892.3359375,
+   "y": 580.25
+  },
+  {
+   "t": 8.258,
+   "type": "click",
+   "x": 892.3359375,
+   "y": 580.25,
+   "label": "fold"
+  },
+  {
+   "t": 8.34,
+   "type": "mark",
+   "label": "fold-open"
+  }
+ ]
+}

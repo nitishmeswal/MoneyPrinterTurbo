@@ -1,0 +1,129 @@
+{
+ "name": "live-formats",
+ "frames": 162,
+ "seconds": 18.52003788948059,
+ "size": null,
+ "events": [
+  {
+   "t": 0.793,
+   "type": "move",
+   "x": 436,
+   "y": 821.5
+  },
+  {
+   "t": 1.358,
+   "type": "click",
+   "x": 436,
+   "y": 821.5,
+   "label": "vision"
+  },
+  {
+   "t": 1.448,
+   "type": "type",
+   "text": "Invoices that chase themselves. For freelancers who hate chasing late payments."
+  },
+  {
+   "t": 5.022,
+   "type": "move",
+   "x": 356.2109375,
+   "y": 489.75
+  },
+  {
+   "t": 5.624,
+   "type": "click",
+   "x": 356.2109375,
+   "y": 489.75,
+   "label": "Claude (XML)"
+  },
+  {
+   "t": 5.701,
+   "type": "mark",
+   "label": "format:Claude (XML)"
+  },
+  {
+   "t": 8,
+   "type": "move",
+   "x": 444.9140625,
+   "y": 489.75
+  },
+  {
+   "t": 8.646,
+   "type": "click",
+   "x": 444.9140625,
+   "y": 489.75,
+   "label": "ChatGPT"
+  },
+  {
+   "t": 8.728,
+   "type": "mark",
+   "label": "format:ChatGPT"
+  },
+  {
+   "t": 10.288,
+   "type": "move",
+   "x": 513.8203125,
+   "y": 489.75
+  },
+  {
+   "t": 10.929,
+   "type": "click",
+   "x": 513.8203125,
+   "y": 489.75,
+   "label": "Cursor"
+  },
+  {
+   "t": 11.009,
+   "type": "mark",
+   "label": "format:Cursor"
+  },
+  {
+   "t": 12.582,
+   "type": "move",
+   "x": 579.4296875,
+   "y": 489.75
+  },
+  {
+   "t": 13.244,
+   "type": "click",
+   "x": 579.4296875,
+   "y": 489.75,
+   "label": "Gemini"
+  },
+  {
+   "t": 13.33,
+   "type": "mark",
+   "label": "format:Gemini"
+  },
+  {
+   "t": 14.915,
+   "type": "move",
+   "x": 260.90625,
+   "y": 489.75
+  },
+  {
+   "t": 15.648,
+   "type": "click",
+   "x": 260.90625,
+   "y": 489.75,
+   "label": "Universal"
+  },
+  {
+   "t": 15.737,
+   "type": "mark",
+   "label": "format:Universal"
+  },
+  {
+   "t": 17.318,
+   "type": "move",
+   "x": 1219.796875,
+   "y": 112
+  },
+  {
+   "t": 17.895,
+   "type": "click",
+   "x": 1219.796875,
+   "y": 112,
+   "label": "copy"
+  }
+ ]
+}

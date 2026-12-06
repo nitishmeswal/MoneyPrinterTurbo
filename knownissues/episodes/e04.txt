@@ -1,0 +1,235 @@
+﻿TITLE Mute All
+NUM 4
+
+# ---------------------------------------------------------------- art
+BG bakery: a small warm English high street bakery interior, glass counter full of loaves, iced buns and sausage rolls, a chalkboard menu, a till, baskets of bread, a queue rope, morning light through the shop window
+BG networking: a bleak hotel conference room set up for a business networking breakfast, round tables with name badges, a pull-up banner, a table of croissants and coffee urns, patterned carpet
+INS kettle: close-up of a hand resting flat on a red-hot steaming kettle on a kitchen counter, steam and a faint glow, cartoon style
+INS queue: a towering stack of thousands of unopened red notification envelopes piling up to the ceiling of a small garage bedroom, about to topple
+
+GUEST delegate | en-GB-MaisieNeural | +0% | -16Hz | a nervous thin businessman in a cheap grey suit with a huge name badge, a comb-over, holding a croissant and a coffee cup
+
+# ---------------------------------------------------------------- script
+@ garage_day cozy
++ benny@0.4 juno@0.72
+[sfx thud]
+benny/shock: Ow! Every morning! That bike!
+juno: Move the bike.
+benny: No, I mean why does it hurt? Why did you make it hurt? What's that for?
+juno: It's a notification. "Your toe is being damaged." That's all pain is. A little alert.
+benny: It's a very loud alert.
+juno/explain: You can mute it.
+benny/shock: You can what?
+juno: It's in settings. It's always been in settings. Nobody ever looks in settings.
+[title]
+
+@ garage_day office
++ benny@0.3 juno@0.7 patch@0.5
+[screen NOTIFICATIONS | Pain : ON | Hunger : ON | Embarrassment : ON | Guilt : ON]
+benny: Pain. Hunger. Embarrassment. Guilt. They're all just switches?
+juno: They're there for a reason.
+benny: What reason?
+juno/grump: I wrote them at four in the morning. I assume I had one.
+benny: Mute pain.
+[sfx beep]
+[sfx thud]
+benny/explain: I just kicked the bike. Nothing! Do it again. Nothing! This is the best day of my life.
+[screen CUSTOMER SATISFACTION | 31% | Ticket #1 : OPEN]
+juno/shock: Thirty-one! Finally. A feature he likes. Mute whatever you want. Mute the lot.
+benny: What else is in here?
+[screen NOTIFICATIONS  (page 2) | Hiccups : ON | Deja vu : ON | "Did I leave the oven on?" : ON | Song stuck in head : ON]
+juno/explain: Hiccups. Deja vu. "Did I leave the oven on." That last one doesn't check the oven. It's just for fun.
+benny: You made that for fun?
+juno/grump: It was a long sprint.
+patch: Question! What is it like? Having them?
+benny: Feelings? You don't have any?
+patch/explain: I have a list of them! I've never had one on.
+benny: That's so sad. Juno, is there a switch for Patch?
+juno: Obviously.
+benny: Turn his on. Fair's fair.
+juno/grump: This will not end the way you think.
+[sfx beep]
+[beat 1.2]
+patch/shock: Oh. Oh, no. I've been popping up. For fourteen billion years. Uninvited!
+
+@ kitchen cozy
++ deb@0.25 benny@0.55 todd@0.82
+deb/shock: Benny. Your hand is on the kettle.
+benny: Is it?
+[ins kettle 2.4]
+benny/explain: Oh, yeah. Look at that.
+deb/grump: I'm a nurse. That is my least favourite sentence.
+benny: I muted pain. It's a setting.
+deb: Pain is how you know to take your hand off the kettle.
+benny: I've also muted hunger. I've saved forty minutes today.
+todd/shock: You can mute hunger? That's intermittent fasting, but with commitment.
+deb/grump: Do not tell him where the settings are.
+todd: Where are the settings?
+benny: Garage.
+todd/explain: I'd mute doubt first.
+deb: You've never had doubt.
+todd: Then it'll be quick.
+deb: Benny!
+benny/explain: Sorry. I'd feel bad, but I'm thinking of muting that as well.
+
+@ bakery happy
++ benny@0.3 priya@0.7
+priya: Morning! The usual? One roll, and standing there slightly too long?
+benny: Priya. I've muted embarrassment.
+priya: You've what?
+benny/explain: So I'm going to say this. You gave me a free roll in March. I've thought about it every single day. I wrote a song.
+priya/shock: Please don't.
+benny/explain: It's got a key change.
+[music happy]
+[beat 2.6]
+priya: Is this still verse one?
+benny/explain: This is the bridge.
+[enter halloran@0.9]
+halloran/grump: I only came in for a bloomer.
+[beat 2.2]
+[music -]
+priya: ...That was a lot of verses.
+benny: Eleven. Would you like to get a coffee some time?
+priya: I'd have said yes at verse two. I need a minute now.
+benny: Take your time. I feel absolutely fine about it.
+
+@ garage_day sneaky
++ patch@0.38 todd@0.68
+patch/shock: I've filed four thousand complaints.
+todd: Against who?
+patch: Me! I told the dinosaurs about the meteor every morning. They used to wave. Then they stopped waving. I didn't know what that meant. I know now!
+todd/explain: Patch. Buddy. Feelings are just data. I felt shame once. I turned it into a newsletter.
+patch: How many people read it?
+todd: It's not about numbers.
+patch/explain: That's what the dinosaurs said.
+patch: I've had eleven feelings since lunch. One of them was about a spoon.
+todd: What's the spoon one?
+patch/shock: I don't know! It hasn't got a label. It's just there. Near the fear.
+todd/explain: That's nostalgia. Or hunger. I get those two mixed up.
+todd: Okay. Where's this mute button?
+
+@ kitchen office
++ deb@0.22 benny@0.5 todd@0.78
+[enter juno@0.92]
+benny/explain: I've muted guilt.
+deb: Why would you mute guilt?
+benny: Because I forgot your birthday, and it kept going off.
+deb/shock: You forgot my birthday?
+benny/explain: Yes. And honestly, your casserole tastes like a grudge.
+deb/shock: Excuse me?
+benny: Todd. You're not an entrepreneur. You're unemployed, with a logo.
+todd/shock: It's a strong logo!
+benny/explain: And Juno. You didn't run out of time. Nobody runs out of time for fourteen billion years. You got bored.
+[beat 1.3]
+benny/explain: And me! I'm twenty-three, I live in a garage, and I say "it's fine" because if I said it wasn't, I'd have to do something about it. Wow. That one's huge. I feel nothing!
+juno/grump: I preferred him at nine per cent.
+deb: He's not being cruel. He's just got no brakes.
+benny: That's it exactly! I can see everything I've done, and none of it's mine. It's fantastic.
+
+@ garage_day tense
++ juno@0.6 patch@0.35
+juno: Something's off. Where are they going?
+patch: Where are what going?
+juno/explain: The alerts. I never built a delete. I built "do not disturb".
+[sfx beep]
+[screen NOTIFICATIONS | Muted : 4 | Unread : 3,412 | Queue limit : 10,000]
+juno/shock: They're queued. Every stubbed toe, every skipped lunch, every word he's said to his sister. Unread.
+patch: What happens at ten thousand?
+juno: It delivers. All of it. At once.
+[ins queue 3.0]
+patch/shock: I'm frightened! I think. Is this frightened? It's got a taste.
+juno: What does it taste of?
+patch: Coins! And a little bit of Tuesday.
+juno/grump: That's frightened.
+patch/explain: I've filed a complaint about it. To me. I've marked it urgent, and I'm ignoring it.
+
+@ kitchen tense
++ benny@0.3 juno@0.55 deb@0.8
+benny: So I just never unmute.
+juno: You're at six thousand. You added a thousand at breakfast.
+benny/shock: By doing what?
+deb/grump: The casserole.
+benny: Then I'll stay in bed! I'll do nothing!
+juno/explain: You'll get hungry. That's a notification. You'll feel bad about lying there. That's two.
+benny: Oven gloves, then. I'll wear oven gloves. Everywhere. For ever.
+juno: And how does that make you feel?
+benny: A bit silly.
+juno: Six thousand and one.
+deb: What's in the queue? Physically?
+juno: A toe. A burned hand. Two days of hunger. And what looks like a broken ankle.
+benny/shock: When did I break my ankle?
+deb/grump: You've been walking like a pirate since Tuesday.
+[beat 1.0]
+deb/explain: Right. It's a dressing change. You don't rip it off, and you don't leave it on. You go slowly, in order, and you swear. I'll hold your hand. She'll press the button.
+juno: That will take all night.
+deb: Then put the kettle on. Not you, Benny.
+
+[music sad]
+@ garage_night =
++ benny@0.45 deb@0.25 juno@0.75
+[sfx beep]
+benny/shock: Ow! Toe!
+[sfx beep]
+benny/shock: Hand! Hand, hand, hand!
+[sfx beep]
+benny: I'm so hungry I can hear it.
+deb: Eat this.
+benny: What is it?
+deb/grump: Casserole.
+benny/explain: Oh, that's incredible. That's the best thing I've ever eaten.
+deb: You've not eaten for two days.
+benny: It's really good when you're starving!
+deb: That is the nicest thing anyone's said about it.
+[sfx beep]
+benny/shock: Ankle!
+[beat 1.4]
+[sfx beep]
+benny: Oh. Deb. Your birthday. I'm so sorry.
+deb: I know.
+[sfx beep]
+benny: And the casserole. It's a good casserole. It's just angry.
+deb/grump: It's allowed to be.
+[sfx beep]
+benny: Todd, I'm sorry. It is a strong logo.
+[sfx beep]
+benny: Juno. I'm sorry about "bored".
+juno: Don't be. That one was right.
+[beat 1.4]
+benny: Why would you build guilt? Of all the things to finish.
+juno: I didn't have time to build people who'd be good. So I built a thing that tells you when you weren't. It was a workaround.
+benny: It's horrible.
+juno: It isn't a design flaw. It's the only part I'm sure works.
+[beat 1.5]
+[sfx beep]
+benny/shock: Oh, no. Oh, no, no, no. I sang. I sang to her. I did the key change!
+deb: There it is.
+juno: That's the last one.
+benny: Eleven verses, Deb!
+
+@ garage_day cozy
++ juno@0.65 patch@0.4
+juno: I can switch yours off again. If you want.
+patch: Can I keep one?
+juno: Which?
+patch: The dinosaurs one. Somebody ought to have it.
+[beat 1.3]
+juno: All right.
+patch/explain: And smugness! Todd says it's free.
+
+@ bakery cozy
++ benny@0.3 priya@0.7
+benny/grump: Hi. I'm here to apologise. For the song. I have embarrassment back, and it's all arrived at once, so I may fall over.
+priya: Which bit are you sorry for?
+benny: Verses three to eleven.
+priya/explain: Good. One and two were all right. Coffee's Thursday. No instruments.
+[screen CUSTOMER SATISFACTION | 13% | Ticket #1 : OPEN]
+
+@ networking sneaky
++ todd@0.38 delegate@0.72
+todd/explain: Todd. Founder of Mute. It's a mindset. I haven't felt pain, hunger or shame since Wednesday. Pain is just weakness that hasn't found a market.
+delegate/shock: Sir. Your ankle is pointing the wrong way.
+todd: That's disruption.
+[screen NOTIFICATIONS | Customer : Todd | Unread : 9,999 | Queue limit : 10,000]
+todd: Did anybody else hear a little ding?
+[sfx ding]
+[end]

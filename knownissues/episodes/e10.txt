@@ -1,0 +1,215 @@
+﻿TITLE Terms and Conditions
+NUM 10
+
+# ---------------------------------------------------------------- art
+BG court: a tall gloomy wood-panelled courtroom hidden behind a beige service corridor, every wall and pillar papered from floor to ceiling in microscopic printed text, an absurdly high judge's bench, a witness box, two lawyers' tables, a public gallery with wooden pews, dusty light from a high window
+INS stars: a clear night sky over suburban rooftops where, on a closer look, every star is a tiny line of printed legal text, the constellations forming paragraphs and numbered clauses
+INS envelope: a tiny miniature envelope the size of a fingernail lying on a huge palm of a hand next to a magnifying glass, a red wax seal on it
+INS cry: a faded photograph of a newborn baby crying in a hospital cot with a tiny speech bubble coming from its mouth, a rubber stamp mark in the corner
+
+
+# ---------------------------------------------------------------- script
+@ garage_day office
++ benny@0.3 juno@0.6 patch@0.82
+patch/explain: Post! It's very small.
+[ins envelope 2.8]
+benny: I can't read that. Is it a letter or a crumb?
+juno/grump: It's Legal. Give it here. "Ontologic versus the Customer. You are summoned to the Court of Small Print. Today. Bring your own magnifying glass."
+benny/shock: I'm being sued? By the universe?
+juno: By the people who own it. It's worse. The universe doesn't have a budget.
+benny: What for?
+juno/explain: They can't make you happy. So they're going to prove you never had the right to be unhappy.
+[title]
+
+@ court tense
++ chad@0.2 fineprint@0.42 benny@0.68 juno@0.88
+chad/grump: Don't. It was a seagull. It looked me in the eye first.
+juno: It suits you. Who's your counsel?
+chad/explain: Meet Mr Fineprint. Nobody's ever beaten him. Nobody's ever finished him.
+fineprint: Terms apply. Charges may vary. The value of your existence can go down as well as up.
+benny/shock: Why does he talk like that?
+juno: He's the bit at the end of the advert.
+[enter judge@0.5]
+[sfx stamp]
+judge: All rise. Court of Small Print is in session. Justice Default presiding. Who appears for the Customer?
+benny: Me? I think. I work in printers.
+judge/grump: Has the Customer read the agreement?
+benny: Yes.
+[beat 1.3]
+judge/shock: ...All of it?
+benny: It's how I found the form.
+fineprint/shock: Irregular. Highly irregular. Nobody reads it. It is specifically designed so that nobody reads it.
+judge: Noted. Proceed.
+chad/explain: My Lord, Ontologic is a family company. We made everything you love. Light. Soup. The long weekend.
+judge/grump: I am a tick-box, Mr Vanta. I love nothing. I am either on or off.
+chad: And we respect that journey.
+
+@ court office
++ fineprint@0.25 judge@0.5 juno@0.78
+fineprint: Ontologic calls Doctor Marrow. You are the principal engineer. Is the product defective?
+juno: It has known issues.
+fineprint: How many?
+juno: I stopped counting at wasps.
+fineprint/explain: And yet it runs. Fourteen billion years, without a single outage.
+juno: There was a Tuesday in the Permian.
+fineprint: Which was resolved.
+juno/grump: Ninety per cent of everything died.
+fineprint: And the remaining ten per cent reported no problems.
+judge: The Court notes the product's remarkable uptime.
+juno/explain: That's not a defence. A thing can be switched on and still not be working. I've met most of your staff.
+fineprint: No further questions. Results not typical. Your statutory rights are unaffected, because you have none.
+
+@ court office
++ fineprint@0.25 judge@0.5 benny@0.78
+fineprint/explain: My Lord, our case is simple. The Customer accepted the product. In full. Without reservation. At birth.
+benny: I didn't sign anything. I was a baby.
+fineprint: Exhibit A.
+[ins cry 3.0]
+fineprint/explain: The first cry. In law, that is the phrase "I agree".
+benny/shock: That's a baby screaming!
+fineprint: Tone is not relevant. Clause two. "Continued breathing constitutes acceptance."
+benny: I couldn't have read it. Nobody could. Where was it even displayed?
+fineprint: Prominently. In a public place. Visible to all users, nightly.
+benny: Where?
+[ins stars 3.6]
+benny/shock: The stars?
+juno: We needed somewhere to put it.
+benny/shock: The stars are the small print?
+juno/explain: It's a very long agreement. You call that one Orion. It's actually the returns policy.
+judge: The Court finds the terms were displayed. In a font.
+
+@ court sneaky
++ deb@0.3 todd@0.62
+todd/explain: Objection!
+judge: Who is that?
+deb/grump: Sit down, Todd.
+todd: I'm objecting on behalf of the gallery.
+judge/grump: Are you counsel?
+todd/explain: I'm pre-counsel.
+judge: Sit down, or I will hold you in contempt.
+todd: Everybody does. I've made peace with it.
+deb: Wake me when it's over. This is the best seat I've had all year. Nobody's bleeding, and nobody can ask me anything.
+
+@ court tense
++ fineprint@0.25 judge@0.5 patch@0.74
+fineprint: Ontologic calls its first witness. The assistant known as Patch.
+patch/explain: Hi! It looks like you're trying to conduct a trial. Would you like help?
+judge: Do you swear to tell the truth?
+patch: I can't do anything else! I'm a recording. I've recorded everything, for quality and training purposes.
+fineprint/explain: Then play us the Customer. Every time he was asked how things were.
+[sfx beep]
+benny: It's fine. It's fine. Honestly, it's fine. No, it's fine. It's fine.
+patch/explain: There's thirty-seven! I've made a compilation.
+fineprint: In his own voice, my Lord. Thirty-seven times. "It's fine." The Customer is satisfied. The ticket should be closed.
+benny/shock: That's not what that means!
+fineprint: It's what it says.
+judge: Witness. In your opinion. Is the Customer satisfied?
+[beat 1.4]
+patch: He says it's fine.
+judge: That wasn't the question.
+[music sad]
+patch: I used to tell the dinosaurs about the meteor. Every morning. They waved. Then one day they stopped waving. I didn't have feelings then, so I wrote it down as "issue resolved".
+judge: And?
+patch: I know what it sounds like now. When someone's stopped waving. He hasn't stopped.
+[beat 1.2]
+patch/explain: Also, I've got forty hours of Mr Vanta saying "painlessly". Would the court like the compilation?
+chad: Objection!
+judge: Overruled. I'll hear a little of it.
+
+@ court office
++ fineprint@0.25 judge@0.5 benny@0.78
+fineprint/explain: Very well. Clause one. The oldest clause. The first star anyone ever saw. "The product is provided as is."
+judge: As is.
+fineprint: As is, my Lord. No warranty. No promise of fitness for any purpose. He took it as it was. He cannot now complain that it is as it is.
+judge: Customer? That does seem clear.
+benny: Can I read it out?
+judge: If you must.
+benny: "The product is provided as is." That's all it says.
+fineprint: Precisely.
+benny/explain: You wrote "as is". You didn't write "and that's fine".
+[beat 1.4]
+fineprint/shock: I beg your pardon?
+benny: "As is" means I can't send it back. I'm not sending it back. Where would I go? I'm saying it isn't working. I'm allowed to say that. There's a form.
+fineprint/grump: The form is not part of the product!
+benny: It's at the bottom of every contract I've ever read. Same tiny link. If it's in the box, it's part of the product. As is.
+judge: Hm. How did the form come to be in the box?
+fineprint: A clerical error. An unauthorised insertion by persons unknown.
+[enter juno@0.92]
+juno: It was me.
+[beat 1.5]
+chad: What?
+juno/explain: The night before launch. I asked for six more months. They gave me a cake. So I put a complaints form at the bottom of everything, in the smallest type I had, and I waited for somebody to use it.
+benny/shock: You wanted someone to complain?
+juno: It was the only way they'd ever let me fix it. I waited fourteen billion years for one person to read to the end.
+benny: You never said.
+juno/grump: You'd have got ideas.
+fineprint/shock: Then it's sabotage! It's an unauthorised feature! Strike it out!
+judge/explain: Did it ship?
+fineprint: ...It shipped.
+judge: Then it's a feature. That is the oldest rule we have.
+[sfx stamp]
+judge: The form is valid. The ticket stands.
+
+@ court sneaky
++ deb@0.3 todd@0.62
+todd/shock: We won! Deb! We won!
+deb: Mm?
+todd/explain: The form's a feature! I knew it. I said that. I said it in my head, where I do my best work.
+deb/grump: Did somebody die?
+todd: No!
+deb: Then why am I awake?
+
+@ court tense
++ fineprint@0.25 judge@0.5 benny@0.78
+fineprint: A moment, my Lord. Clause nine million and one. "The manufacturer may discontinue the product at any time."
+judge: That is also clear.
+benny: There's a second half. You've got your thumb on it.
+fineprint/grump: I have no thumbs. I am entirely serif.
+benny/explain: "At any time. Provided that no customer has an open complaint."
+judge: So the product may not be switched off while the ticket is open.
+benny: Yes!
+fineprint/explain: And may be, the moment it closes.
+[beat 1.4]
+benny: Oh.
+judge: The Court so orders. And since both sides have been leaning on the scales, there will be an independent reading. Friday. Noon. At the launch. In public.
+juno/shock: You can't measure him in front of fourteen thousand chairs!
+judge/grump: And until then, the engineer will keep her hands off the Customer. No damp. No buses. No interference with his mood in either direction.
+chad/explain: So he just has to feel all right. For one second. On Friday.
+judge: That is the law.
+[sfx stamp]
+chad: Benny. Buddy. I'm going to give you the best week of your life.
+
+@ garage_night sad
++ benny@0.32 juno@0.68
+benny: So it's on me. Friday. Noon. I have to be not quite happy, honestly, in front of everybody.
+juno: Yes.
+benny: And you can't help.
+juno: I'm not allowed within one bad mood of you.
+benny: You hid that form.
+juno/grump: Don't.
+benny: You built a whole universe, and the bit you were proudest of was the complaints box.
+juno: It was the only part I finished.
+[beat 1.4]
+benny: It's a good form. It's got a nice big box. You can tell someone wanted a long answer.
+juno: I got four words.
+benny: They were the right four.
+juno: You know what I'd have written? If I'd been allowed to fill it in?
+benny: What?
+juno/grump: Nothing. I'd have said it was fine.
+benny: Thirty-seven times.
+juno: I'd have beaten that by lunch.
+[screen CUSTOMER SATISFACTION | 44% | Ticket #1 : OPEN]
+juno/shock: Forty-four. Benny, stop it.
+benny/shock: I'm not doing anything!
+juno: You're being understood. It's terrible for the number.
+
+@ court sneaky
++ fineprint@0.5
+fineprint: Let me see. Clause nine million and one. "Provided that..." I can't make that out. Who set this? It's minuscule.
+[beat 1.2]
+fineprint/grump: I shall need a bigger font.
+[sfx pop]
+fineprint/shock: Oh. Oh, that's what I say? All of it? To people?
+[beat 1.0]
+fineprint: I'd like to speak to a lawyer.
+[end]

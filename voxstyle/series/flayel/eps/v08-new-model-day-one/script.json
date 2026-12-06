@@ -1,0 +1,50 @@
+{
+ "title": "NEW MODEL, DAY ONE",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "v08",
+ "kind": "vision",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Context block (vision, stack, decisions, progress, last session) via copy or MCP get_project_context.",
+ "hot": [
+  "dropped",
+  "again",
+  "one",
+  "MCP",
+  "restart"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "A new model just dropped. Everyone's switching."
+  },
+  {
+   "id": 2,
+   "narration": "Day one usually goes like this. Open it, and explain your whole project again."
+  },
+  {
+   "id": 3,
+   "narration": "With Flayel, day one is one step."
+  },
+  {
+   "id": 4,
+   "narration": "Paste your context block, or let the model read your project through MCP."
+  },
+  {
+   "id": 5,
+   "narration": "Vision, stack, decisions, progress, and where you stopped last session."
+  },
+  {
+   "id": 6,
+   "narration": "The new model is up to speed before your coffee is."
+  },
+  {
+   "id": 7,
+   "narration": "New model. Same founder. No restart."
+  }
+ ]
+}

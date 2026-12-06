@@ -1,0 +1,50 @@
+{
+ "title": "MODELS CHANGE. YOU DON'T.",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "v01",
+ "kind": "vision",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Thesis reel. Flayel vision fields (one-liner, for, problem) from the MCP context block.",
+ "hot": [
+  "smarter",
+  "nothing",
+  "rented",
+  "vision",
+  "stays"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Every few months, a smarter AI model comes out."
+  },
+  {
+   "id": 2,
+   "narration": "Faster. Cheaper. A little scarier."
+  },
+  {
+   "id": 3,
+   "narration": "And every single one of them starts out knowing nothing about you."
+  },
+  {
+   "id": 4,
+   "narration": "The model is rented. It gets replaced. Your vision is the one thing that stays yours."
+  },
+  {
+   "id": 5,
+   "narration": "So Flayel keeps the vision. What you're building, who it's for, and why."
+  },
+  {
+   "id": 6,
+   "narration": "Then whichever model is best today starts exactly where you are."
+  },
+  {
+   "id": 7,
+   "narration": "Models change. Your vision stays."
+  }
+ ]
+}

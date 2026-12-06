@@ -1,0 +1,56 @@
+{
+ "title": "AN AI IS JUST A FILE OF NUMBERS",
+ "series": "TOKEN BY TOKEN",
+ "day": 4,
+ "level": 0,
+ "format": "UNDER THE HOOD",
+ "fmt": "H",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Our local model: 9.2B parameters (ollama show), f16 file 17.14 GB (Hugging Face listing). DeepSeek-V3: 671B total parameters (DeepSeek-V3 technical report, Dec 2024).",
+ "hot": [
+  "file.",
+  "billion",
+  "parameters,",
+  "weights.",
+  "dials.",
+  "dials",
+  "nudged",
+  "B",
+  "orchestra."
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "The AI I run on my PC is just one file. Inside it: nine point two billion numbers."
+  },
+  {
+   "id": 2,
+   "narration": "Those numbers are called parameters, or weights. Think of them as dials."
+  },
+  {
+   "id": 3,
+   "narration": "Your tokens go in, get multiplied and added through layer after layer of dials, and out comes the next-token guess."
+  },
+  {
+   "id": 4,
+   "narration": "Training is just tuning the dials. Every wrong guess, every dial gets nudged a tiny bit toward the right answer."
+  },
+  {
+   "id": 5,
+   "narration": "No single dial means Paris or grammar. Knowledge is smeared across billions of them, like a song spread across a whole orchestra."
+  },
+  {
+   "id": 6,
+   "narration": "More dials, more room for patterns. Nine billion runs on a gaming PC. DeepSeek V3 has six hundred seventy-one billion."
+  },
+  {
+   "id": 7,
+   "narration": "So when you see a 7B model, the B means billion. Billion dials."
+  },
+  {
+   "id": 8,
+   "narration": "Day five: why your AI forgets you."
+  }
+ ]
+}

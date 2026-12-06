@@ -1,0 +1,20 @@
+{
+ "id": "i02-fakeout-d3",
+ "idea": "fakeout",
+ "series": "Stop On Green: Fake-Out",
+ "format": "fakeout",
+ "engine": "play",
+ "account": "play",
+ "day": 3,
+ "title": "Can You Beat The Trick?",
+ "caption": "Pause on green… if you can 😈 Every round has a trick. Which one got you? 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 220291
+}

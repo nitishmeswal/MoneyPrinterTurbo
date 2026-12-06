@@ -1,0 +1,64 @@
+[
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "summary": "FLAYEL, EXPLAINED 1/5: THE SERIES (37 Vox-style reels, 2026-11-28/29). What: 9:16 paper-collage explainer reels (1080x1920, 26-46 s, loop-ready, -14 LUFS) made on the local voxstyle engine in MoneyPrinterTurbo (voxstyle/series/flayel). Four sets: e01-e11 Flayel's aspects, p01-p06 the projects inside the founder's Flayel (read over MCP), v01-v10 THE VISION manifesto, w01-w10 THE PAIN (sourced AI-market pain points). Brand rules: cream stage, Flayel blue #1D6FE0 as the only accent, small bird badge top-left always, one shiny-bird sting per reel at the problem-to-Flayel turn, white word-by-word caption pill, night-navy end card with flayel.com and NEXT: <title>, every reel its own concept. Facts came from flayel-api origin/main (ship_score.py, personalities.py, context_generator.py, routes/captures.py), real screenshots from live flayel.com (demo project 'Beam'), and the MCP. Left out of every public reel: pricing, the founder's name, user/revenue numbers, the AI-clone drafts and the adult-video draft. Planned work is stamped IN THE WORKS (Retrace); drawn ideas say CONCEPT. Files: local voxstyle/series/flayel/out/flayel-<id>-<slug>.mp4; Google Drive MoneyPrinterTurbo/voxstyle/flayel/. Posting plan with captions, tags and source lines: out/POSTING.md (days 1-37). QC: out/QC.md (Whisper match 0.85-0.96 on THE PAIN, one sting each, seamless loop). Whisper hears 'Flayel' as 'flail': pronunciation not yet confirmed by the founder.",
+      "decisions": [
+        "Every Flayel reel follows the brand rules: cream stage, one blue accent, bird badge, one shiny-bird sting, caption pill, flayel.com end card",
+        "Public reels never show pricing, the founder's name, user or revenue numbers, clone or adult drafts",
+        "Every market claim in a reel shows its source on screen; unverifiable stats are dropped",
+        "Each reel is a distinct concept, never one template recoloured"
+      ],
+      "next_action": "Founder confirms how 'Flayel' is pronounced; if it is not 'flail', respell it in the narration and rebuild all 37 reels"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "summary": "FLAYEL, EXPLAINED 2/5: THE ASPECT REELS e01-e11 (what Flayel does, one aspect per reel). e01 YOUR AI HAS AMNESIA: every chat starts knowing nothing, the 15-minute context dump, Flayel = the memory layer (flagship). e02 JUST SAY IT: voice onboarding, talk and Flayel fills the project, draft cards, no account needed to start. e03 SIX WAYS TO THINK: the six memory personalities (Launcher keeps it small and shipping, Explorer protects the weird parts, and four more from personalities.py). e04 THINKING COUNTS: captures, thoughts and paper ships, land in the project memory in seconds; the Crown. e05 THE BIRD: the Chrome extension on every page, tap to inject the context block into a fresh AI chat, ask for insight while reading. e06 YOUR IDE READS IT: Flayel speaks MCP; connect an IDE once with a personal token; this series itself was planned by an AI reading the founder's Flayel. e07 ONE BRAIN, FIVE DIALECTS: the context block written five ways (Universal, Claude XML, GPT/Gemini prose, Cursor markdown) with real snippets. e08 THE SHIP SCORE: 0-100, every point earned (20 memory filled, 15 sessions logged, 10 working this week, and the rest of ship_score.py). e09 RETRACE (IN THE WORKS): replay a project the way you thought it, your words first, then sessions and captures oldest first. e10 WHERE YOUR MEMORY LIVES: BFF web app holds no keys or tokens, sealed session cookie, only the API touches the database, row-level security. e11 ONE BUILDER'S FLAYEL: the founder's 7 projects and 16 drafts as a bridge into the project reels.",
+      "decisions": [
+        "e01 is the flagship reel and the first post",
+        "Unshipped features are stamped IN THE WORKS, never shown as live"
+      ],
+      "next_action": "Use e01, e05 and e08 as the first paid or pinned posts: problem, loop, proof"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "summary": "FLAYEL, EXPLAINED 3/5: THE PROJECT REELS p01-p06 (projects inside the founder's Flayel, read over MCP, shown as proof that one builder's whole head fits in Flayel). p01 MATCH MATCH: a whole AI film studio on one gaming PC, Ship Score 28: one 12 GB card, Z-Image stills, LTX-2.5 video plus the actors' voices in one pass, Whisper checks every line. p02 GPU-REWARDS: one second of AI video costs 23.5 s of GPU; rent idle gaming GPUs from friends overnight, each host proves a real GPU, signed receipts. p03 SKILL REPO: plug it into your AI tools and it shows the skills you are quietly picking up; first output was a hand-made learning receipt. p04 MISCRITS X DRAGON VILLAGE: 108 creatures x 4 forms = 432 drawings, start with three, explore, collect, evolve across six elements (real game art). p05 NEONDOKU (CONCEPT): sudoku where every number is a neon light, a beam crosses it out, the cleared colours become your palette, Ship Score 6. p06 SOUNDAERO (CONCEPT): design a car or bike by how you want it to sound; exhaust, cylinders and aero on the left, a live sound meter on the right.",
+      "decisions": [
+        "Drawn ideas are labelled CONCEPT; only real art or real screens are shown as real",
+        "Project reels show Ship Scores as read from Flayel on the day, never rounded up"
+      ],
+      "next_action": "Refresh the Ship Score numbers in p01 and p05 before posting if they have changed"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "summary": "FLAYEL, EXPLAINED 4/5: THE VISION v01-v10 (manifesto on the founder's thesis: models keep getting better and scarier; the scarce input is the founder's vision and how they led it out in the real world; Flayel preserves it so the best AI of the day can build on it; best model x preserved vision = the next big project; the goal is to ship and present it to the world). End card: MODELS CHANGE. YOUR VISION STAYS. v01 MODELS CHANGE. YOU DON'T.: every new model starts knowing nothing about you; the model is rented, the vision is yours. v02 AI CAN'T WANT: it can write code, copy and decks, not why this project, why now, who for. v03 IN YOUR WORDS: summaries sand off the weird parts; Flayel keeps the clean version and your exact words. v04 DON'T GET AVERAGED: models predict the likely answer, likely is the opposite of original. v05 BEST MODEL x BEST VISION: Flayel is the part in the middle. v06 IN YOUR HEAD ISN'T SHIPPED: 16 drafts, 7 projects, 1 beta, 0 launched; Flayel tracks the climb. v07 YOU MAKE THE CALL: decisions written down. v08 NEW MODEL, DAY ONE: paste the context block or let the model read MCP. v09 THE PATH, NOT JUST THE PLAN: sessions, thoughts, paper ships in order, then Retrace. v10 PRESENT IT TO THE WORLD: you don't need to win the model race; hold the vision and ship it. More reel ideas: out/VISION-IDEAS.md.",
+      "decisions": [
+        "Positioning line for vision content: models change, your vision stays",
+        "Flayel is the layer between the best model and the founder's vision, never a rival model"
+      ],
+      "next_action": "Pick the strongest VISION line for the landing hero and test it against 'Your AI tools forget. Flayel remembers.'"
+    }
+  },
+  {
+    "tool": "log_session",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "summary": "FLAYEL, EXPLAINED 5/5: THE PAIN w01-w10 (real, sourced 2025-26 AI-market pain points, each with Flayel's fix; source shown on screen). End card: THE FIX: ONE MEMORY FOR YOUR PROJECT. w01 THE #1 COMPLAINT: 388 users, losing context is the top ChatGPT complaint (arXiv 2603.25220). w02 TWO IN THREE DEVELOPERS: AI misses critical context; 44% of those whose code got worse blame it (Qodo 2025, 609 devs). w03 ALMOST RIGHT: 66% top frustration, 46% distrust accuracy, 3% highly trust (Stack Overflow 2025, 49k devs). w04 CONTEXT ROT: 18 top models less reliable as input grows (Chroma 2025); fix = a short organised block, not a 200-message dump. w05 MEMORY LOCK-IN: ChatGPT, Claude, Gemini each keep their own memory; Flayel's belongs to the project, in 5 formats. w06 TOO MANY AIs: weekly chatbot users 91% ChatGPT, 64% Gemini, 29% Claude (Inflection 2026); the bird carries it into any AI. w07 IT ONLY FEELS FASTER: expected +24%, measured 19% slower, still felt faster (METR 2025); Flayel cuts re-explaining, Ship Score counts shipping. w08 PROMPT ANXIETY: 67%; for more than 1 in 4 the prompt takes longer than the task (Hostinger 2026, 1,002 users); Flayel writes the context half. w09 PROJECTS DIE BETWEEN SESSIONS: 27 dead side projects, 'the core issue is context loss' (DEV Community); Flayel keeps the thread, recency points drop when it goes quiet. w10 THE FIX: recap + CTA 'start one project at flayel.com, paste it into your next chat'. Excluded: the viral '5.5 hours a month re-explaining' stat (not in the Bluehost study it is credited to). Plain-language write-up with links: out/PAIN-POINTS.md, reusable on the landing page.",
+      "decisions": [
+        "Pain-point content cites a named study; the 5.5 h/month claim stays out",
+        "Every pain reel ends on the activation CTA: one project, pasted into the next chat"
+      ],
+      "next_action": "Post THE PAIN as days 28-37 (POSTING.md) and track which pain gets the most saves; turn the winner into the landing headline"
+    }
+  }
+]

@@ -1,0 +1,37 @@
+{
+ "id": "w01-wars-d4",
+ "idea": "wars",
+ "series": "Weapon Wars",
+ "engine": "wars",
+ "account": "wars",
+ "day": 4,
+ "title": "Spin. Fight. Eliminate.",
+ "caption": "Every loser is wiped off the wheel ❌ 11 weapons left. Who's your pick to win it all? 👇",
+ "hashtags": "#dailysensory #weaponwars #pixelart #satisfying #whowins",
+ "a": "thunder-hammer",
+ "b": "chainsaw",
+ "alive": [
+  "war-mallet",
+  "katana",
+  "morning-star",
+  "trident",
+  "reaper-scythe",
+  "chainsaw",
+  "frost-spear",
+  "thunder-hammer",
+  "plasma-saber",
+  "alien-dagger",
+  "glitch-sword"
+ ],
+ "out": [
+  "railgun",
+  "flintlock",
+  "viking-axe"
+ ],
+ "seed0": 880524,
+ "result": {
+  "winner": "chainsaw",
+  "loser": "thunder-hammer",
+  "seed": 881735
+ }
+}

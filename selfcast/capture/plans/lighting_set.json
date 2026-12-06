@@ -1,0 +1,16 @@
+{
+  "title": {"en": "New lighting set", "hi": "नया लाइटिंग सेट"},
+  "minutes": 6,
+  "about": "One new light setup (for example, night, a neon room or harsh sun) so generations can match that mood. Side light and low light are allowed.",
+  "steps": [
+    {"use": "devices"},
+    {"use": "lighting", "id": "light_1"},
+    {"use": "plate"},
+    {"use": "face_front", "side_light_ok": true},
+    {"use": "face_l34", "side_light_ok": true},
+    {"use": "face_r34", "side_light_ok": true},
+    {"use": "expr_smile_teeth", "side_light_ok": true},
+    {"use": "waist_front", "side_light_ok": true},
+    {"use": "clip_talk", "seconds": 12, "side_light_ok": true}
+  ]
+}

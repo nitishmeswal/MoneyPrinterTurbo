@@ -1,0 +1,20 @@
+{
+ "id": "i14-stare-d1",
+ "idea": "stare",
+ "series": "Stare At The Dot",
+ "format": "stare",
+ "engine": "play",
+ "account": "play",
+ "day": 1,
+ "title": "Stare At The Dot",
+ "caption": "Stare at the dot for 18 seconds 👁️ Don't move your eyes. What did you see? 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 340097
+}

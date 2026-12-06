@@ -1,0 +1,45 @@
+{
+ "title": "IT ONLY FEELS FASTER",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "w07",
+ "kind": "pain",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "METR RCT 2025: experienced OSS devs forecast 24% speedup, were 19% slower with early-2025 AI tools, still believed ~20% faster; more time prompting, waiting, reviewing. Ship Score counts what you did.",
+ "hot": [
+  "slower",
+  "felt",
+  "prompting",
+  "shipped"
+ ],
+ "project": null,
+ "score": null,
+ "src": "METR randomized trial (July 2025), 16 developers, 246 tasks",
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Experienced developers expected AI to make them twenty-four percent faster."
+  },
+  {
+   "id": 2,
+   "narration": "In METR's 2025 study, it made them nineteen percent slower. And afterwards, they still felt faster."
+  },
+  {
+   "id": 3,
+   "narration": "The time went into prompting, waiting, and reviewing AI output."
+  },
+  {
+   "id": 4,
+   "narration": "Flayel can't make the model smarter. It cuts the prompting part. Your context is already written."
+  },
+  {
+   "id": 5,
+   "narration": "And its Ship Score counts what you shipped, not how busy you felt."
+  },
+  {
+   "id": 6,
+   "narration": "Measure it. Don't just feel it."
+  }
+ ]
+}

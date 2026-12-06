@@ -1,0 +1,45 @@
+{
+ "title": "TWO IN THREE DEVELOPERS",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "w02",
+ "kind": "pain",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Qodo 2025 (June, 609 devs): 'two in three developers say AI misses critical context'; among those who say AI degrades quality, 44% blame missing context.",
+ "hot": [
+  "context",
+  "uninformed",
+  "missing",
+  "once"
+ ],
+ "project": null,
+ "score": null,
+ "src": "Qodo, State of AI Code Quality 2025 (609 developers)",
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Two in three developers say their AI misses critical context."
+  },
+  {
+   "id": 2,
+   "narration": "That's from Qodo's 2025 survey of six hundred and nine developers."
+  },
+  {
+   "id": 3,
+   "narration": "And of the ones who say AI made their code worse, forty-four percent blame missing context."
+  },
+  {
+   "id": 4,
+   "narration": "Flayel hands the AI your project before it writes a line. Your stack, your decisions, what broke last week."
+  },
+  {
+   "id": 5,
+   "narration": "The AI isn't dumb. It's uninformed."
+  },
+  {
+   "id": 6,
+   "narration": "Inform it once. Flayel carries it from there."
+  }
+ ]
+}

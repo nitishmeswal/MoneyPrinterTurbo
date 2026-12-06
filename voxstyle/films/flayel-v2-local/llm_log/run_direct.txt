@@ -1,0 +1,63 @@
+[direct_0] {'wall_s': 427.3, 'prompt_tokens': 24732, 'out_tokens': 11946, 'done_reason': 'stop', 'prompt_tok_s': 1134.7, 'gen_tok_s': 30.66}
+director attempt 0: preview rc=1 in 13s
+engine\render.py", line 22, in load
+    return m.build()
+           ^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 222, in build
+    pearl_imgs = pearls()
+                 ^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 79, in pearls
+    src = still("s083").convert("RGBA")
+          ^^^^^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 73, in still
+    pick = json.load(open(os.path.join(os.path.dirname(RAW), "state.json")))["pick"].get(shot, "a")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\AI\\realdrama-raw\\flayel-raw\\state.json'
+
+[direct_1] {'wall_s': 158.1, 'prompt_tokens': 37085, 'out_tokens': 3875, 'done_reason': 'length', 'prompt_tok_s': 1966.6, 'gen_tok_s': 27.85}
+director attempt 1: preview rc=1 in 1s
+y", line 88, in <module>
+    main()
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\engine\render.py", line 44, in main
+    f = load(film_dir)
+        ^^^^^^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\engine\render.py", line 21, in load
+    spec.loader.exec_module(m)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 245
+    f.add(Layer(cut("jade", height=800), 1530
+               ^
+SyntaxError: '(' was never closed
+
+[direct_2] {'wall_s': 417.4, 'prompt_tokens': 17290, 'out_tokens': 12029, 'done_reason': 'stop', 'prompt_tok_s': 700.9, 'gen_tok_s': 30.77}
+director attempt 2: preview rc=1 in 7s
+                   ^^^^^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 54, in w
+    return self.T[k] + LEAD + self.words[k][self.idx(k, word, n, after)]["t0"]
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 49, in idx
+    raise KeyError(f"beat {k}: word {word!r} #{n} not found in {[x['w'] for x in self.words[k]]}")
+KeyError: 'beat 1: word \'three\' #1 not found in [\'You\', \'have\', \'to\', \'explain\', \'your\', \'startup\', \'to\', \'an\', \'AI\', \'every\', \'single\', \'time\', \'you\', \'talk\', \'to\', \'it\', \'Last\', \'week\', \'you\', \'built\', \'the\', \'thing\', \'this\', \'week\', "it\'s", \'blank\']'
+
+[direct_3] {'wall_s': 395.7, 'prompt_tokens': 29839, 'out_tokens': 11121, 'done_reason': 'length', 'prompt_tok_s': 2153.0, 'gen_tok_s': 29.15}
+director attempt 3: preview rc=1 in 0s
+yle\engine\render.py", line 88, in <module>
+    main()
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\engine\render.py", line 44, in main
+    f = load(film_dir)
+        ^^^^^^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\engine\render.py", line 21, in load
+    spec.loader.exec_module(m)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 502
+    qf = L.font("display",
+               ^
+SyntaxError: '(' was never closed
+
+DIRECTOR FAILED

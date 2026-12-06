@@ -1,0 +1,22 @@
+{
+ "id": "s01-spin-d2",
+ "idea": "spin",
+ "series": "Perfect Frame",
+ "format": "spin",
+ "engine": "spin",
+ "account": "play",
+ "day": 2,
+ "title": "Catch The Perfect Tralalero",
+ "caption": "Pause when all 4 rings line up 🌀 It gets faster every 5 seconds and only ONE frame per speed is perfect. What speed did you catch Tralalero Tralala on? 👇",
+ "hashtags": "#dailysensory #italianbrainrot #brainrot #pausechallenge #challenge",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "image": "tralalero",
+ "character": "Tralalero Tralala",
+ "seed0": 950194
+}

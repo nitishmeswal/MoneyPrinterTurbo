@@ -1,0 +1,18 @@
+{
+  "title": {"en": "Quick refresh (10 min)", "hi": "जल्दी रिफ़्रेश (10 मिनट)"},
+  "minutes": 10,
+  "about": "New haircut, beard, glasses or a new look: the core identity shots again, plus a talking clip.",
+  "steps": [
+    {"use": "devices"},
+    {"use": "outfit"},
+    {"use": "lighting", "id": "light_1"},
+    {"use": "face_front"},
+    {"use": "face_l34"},
+    {"use": "face_r34"},
+    {"use": "expr_smile_teeth"},
+    {"use": "expr_talk"},
+    {"use": "waist_front"},
+    {"use": "clip_talk", "seconds": 15},
+    {"use": "clip_idle"}
+  ]
+}

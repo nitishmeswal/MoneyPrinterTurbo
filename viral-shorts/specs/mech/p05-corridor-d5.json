@@ -1,0 +1,23 @@
+{
+ "id": "p05-corridor-d5",
+ "idea": "corridor",
+ "series": "Booby Trap Run",
+ "format": "trap-gauntlet",
+ "engine": "mech",
+ "account": "mech",
+ "day": 5,
+ "title": "12 Traps. Last One Standing?",
+ "caption": "10 balls, 12 traps 🪚 Every ramp tries to kill them. Pick your ball before they start, who makes it to the end? 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 750485,
+ "avoid": [
+  "LIME"
+ ]
+}

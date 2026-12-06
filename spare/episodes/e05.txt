@@ -1,0 +1,245 @@
+TITLE The Other Woman
+NUM 5
+
+# ---------------------------------------------------------------- art
+BG bedroom: a huge luxurious master bedroom with an enormous white bed with too many pillows, a velvet headboard, a mirrored wardrobe, a chandelier, an empty champagne bottle on the bedside table, silk curtains, morning light
+BG hallway: a grand house entrance hall with a black and white chequered floor, a sweeping staircase, a big front door with a video doorbell screen, a coat stand, a huge vase of white lilies
+INS dubai: a garish luxury hotel suite in Dubai at night with a gold bathtub, a huge window onto glittering skyscrapers, a ring light and a phone on a tripod
+INS doorbell: a fisheye black and white security camera view of a grand front doorstep at night, a man and a blonde woman kissing under the porch light
+INS mem_wedding: a cheap 1990s registry office wedding, a young groom in a borrowed suit and a beautiful blonde bride in a short white dress, confetti, both laughing, a paper bag of chips
+
+# ---------------------------------------------------------------- script
+@ lounge happy
++ celeste@0.6 theo@0.3
+[sfx ring]
+julian: Celeste! Can you hear me? I'm in Dubai! It's ninety degrees and they've given me a gold bath! A gold bath, Celeste!
+[ins dubai 2.4]
+celeste: How lovely. Do you sit in it or does it sit in you?
+julian: Barry's got me a show! "Julian's Desert Dumplings"! Two weeks! Don't wait up!
+celeste/explain: I never do.
+julian: Food is love! Eat it!
+[sfx beep]
+celeste: Two weeks.
+theo: Two weeks.
+celeste: Do you know what I've wanted to do for two weeks for twelve years?
+theo: Sleep?
+celeste/explain: Have a conversation with a man who doesn't have a ring light.
+[title]
+
+@ lounge cozy
++ celeste@0.62 theo@0.3
+theo: Why did you marry him?
+celeste: He was nice once. Like you. Before the telly ate him.
+theo: That's like the time we got married. Islington registry office. You wore a short dress and I had a borrowed suit, and afterwards we had chips.
+[memory mem_wedding 3.2 | NOT YOUR MEMORY]
+theo/shock: Sorry. Sorry. That was him. That was your wedding.
+celeste: Say it again.
+theo: Say what?
+celeste: The chips. Nobody remembers the chips. He tells everyone we got married in Venice.
+theo: Salt and vinegar. You put the vinegar on and it went through the bag onto the dress.
+celeste/explain: And he licked it off. In the street. In front of a traffic warden.
+theo: She gave us a ticket.
+celeste: She gave us a ticket. Christ.
+[beat 1.0]
+celeste: You remember the best day of my life, and he doesn't.
+theo: I'm sorry.
+celeste: Don't be sorry. Kiss me.
+theo/shock: I don't think I'm allowed.
+celeste/explain: Technically, it's not even cheating. It's the same DNA with a better attitude. I'd be faithful to his genome.
+theo: Halloway said no falling in love. It's bad for the heart.
+celeste: Then don't fall. Trip.
+
+@ kitchen sneaky
++ trey@0.93 poppy@0.5
+poppy: Trey. Where's Uncle Photocopy?
+trey: Upstairs.
+poppy: Where's Mum?
+trey: Also upstairs.
+poppy: Doing what?
+trey: The same thing, I suspect.
+[beat 0.8]
+poppy/shock: No.
+trey: Yes.
+poppy: With Dad's clone?
+trey/explain: Look, in fairness, she's technically been faithful to the face for eighteen years. It's just the contents have changed.
+poppy/grump: I need to bleach my brain. Or at least my zine.
+trey: It's how Two went, you know. Exactly like this.
+poppy: What happened to Two?
+trey: Ask your mother. Actually, don't. Ask her in about an hour. She'll be very relaxed.
+
+@ bedroom cozy
++ theo@0.32 celeste@0.68
+celeste: Well.
+theo: Was that... OK?
+celeste/explain: You said "sorry" eleven times.
+theo: I was nervous.
+celeste: Julian narrates. Like a cooking show. "And now, we add the heat." I once heard him say "rest for five minutes before serving".
+theo/shock: He didn't.
+celeste: Then he got up to check the ratings.
+theo: I feel terrible.
+celeste: That's the conscience. Halloway said it's a defect.
+theo/explain: It doesn't feel like a defect. It feels like a smoke alarm. It's going off in my chest, and I can't find the off switch.
+celeste: Have a cigarette. It's what everyone else does with smoke.
+theo: I can't. I'm the clean one. Every cigarette I have is one he doesn't get.
+celeste/explain: God, you're like a nun with a six-pack.
+theo: He punched a nun.
+celeste: Everyone knows about the nun!
+
+@ kitchen cozy
++ celeste@0.55 trey@0.93
+celeste: Morning, jar.
+trey: Morning. Sleep well?
+celeste/explain: I haven't slept like that since the nineties. I woke up and didn't check who was next to me. I didn't need to. It was the same face, but it said "thank you".
+trey: For what?
+celeste: For the toast. I made toast. He thanked me for the toast. Julian's never thanked me for anything. He thanked the Queen for an OBE and then complained about the parking.
+trey: You know he's going to find out.
+celeste/grump: Julian doesn't find things out, darling. Things find Julian. Usually in a tabloid. Usually with a long lens.
+trey: And when they do?
+celeste: Then I'll be the woman who left a monster for his nicer twin. They'll make a drama about it. Olivia Colman will play me.
+trey: Who'll play me?
+celeste/explain: A jar, darling. They'll get a real one. It's cheaper than a union actor.
+trey: Story of my life.
+
+@ spareroom tense
++ theo@0.36 poppy@0.7
+poppy: So.
+theo: So.
+poppy/grump: My mum and my dad's backup. In my dad's bed. Under my dad's painting of himself.
+theo: I'm so sorry.
+poppy/explain: You keep saying sorry like it's a bin you can put things in.
+theo: What should I say?
+poppy: Nothing. I'm putting it in the zine. "Mummy Kissed a Photocopy."
+theo: Please don't.
+poppy: Too late. Twelve copies. I've given one to the vicar.
+theo/shock: Why the vicar?
+poppy/explain: He looked like he needed something to pray about. Look, I'm not angry at you. I'm angry that she was nice to you. She hasn't been nice to me since I got a fringe.
+theo: Your fringe is lovely.
+poppy: Shut up. I know.
+[zine mummy kissed a photocopy | issue five. copies left in the vestry. Thank you for your continued interest in my family.]
+
+@ lounge happy
++ celeste@0.62 theo@0.3
+celeste/explain: Twelve days. We've got twelve days. I want to do everything.
+theo: Like what?
+celeste: Go to the cinema. Eat chips in the street. Walk through a park without someone asking for a selfie.
+theo: I'd have to wear the bag.
+celeste: Then wear the bag. I'll tell people you're a performance artist. People in Islington will love you. They'll give you a grant.
+theo: Celeste, what happens when he gets back?
+celeste: He'll be exhausted from the dumplings and he'll sleep for a week. He won't notice. He never notices. I dyed my hair red for a year and he said I looked well.
+theo: And after?
+celeste/explain: Darling, nobody in this house thinks about after. After is where the liver goes.
+
+@ street happy
++ celeste@0.6 theo@0.35
+celeste/explain: See? Nobody's looking.
+theo: Everyone's looking. I've got a bag on my head with your husband's face on it.
+celeste: This is Islington, darling. That's a Tuesday. That man over there is wearing a bin.
+theo: That's a bin.
+celeste: Is it? Oh, it is. Well, he looks very happy.
+theo: Can I take it off? Just for a minute?
+celeste: Court order.
+theo: What if nobody's looking?
+celeste/explain: Darling, everyone in Islington has been taught not to look at anyone since nineteen eighty-six. It's the only reason they can afford the houses.
+theo: Chips?
+celeste: Chips. Salt and vinegar. And this time I'm wearing a dark dress.
+[zine wife seen with paper bag | Islington, Tuesday. Local residents describe the bag as "brave" and "a statement about consent".]
+
+@ office sneaky
++ barry@0.55
+barry: Jules! How's Dubai?
+julian: Barry, I've been asked to judge a camel. A beauty contest. For camels.
+barry/explain: Great exposure, mate. Big market.
+julian: I gave first prize to the one that looked like Celeste.
+barry: Was it a compliment?
+julian: She'll take it as one. She never reads anything I say properly.
+barry/explain: Speaking of. Bit of news from the house. Spare's been seen out in Islington with a lady. Wearing your face on a bag.
+julian: Probably Poppy. She makes him do things for her zine.
+barry: Blonde, mate. Martini. Tall.
+julian: Barry, I'm in the desert, the line's terrible. Did you say "Martini"?
+barry/grump: I said "lovely weather". Enjoy the camels.
+
+@ clinic office
++ halloway@0.65 theo@0.3
+halloway/explain: Routine check-up, darling! Let's have a listen. Ooh. That's fast. That's very fast. Have you been running?
+theo: No.
+halloway: Frightened?
+theo: No.
+halloway: In love?
+[beat 1.0]
+halloway/shock: Theo! I told you! It's murder on the heart! Love makes the muscle soft. Like a steak you've been talking to.
+theo: Is that a medical term?
+halloway: It's the main one. Who is she?
+theo: Nobody.
+halloway: Nobody from Margate? There's a lot of nobodies in Margate.
+theo: It's nobody.
+halloway/explain: Well, whoever she is, keep it under a hundred beats. If Julian needs that heart, I want it firm, cold and uncomplicated. Like a Swiss banker. Or a good Chablis.
+
+@ hallway tense
++ julian@0.4 barry@0.7
+julian/grump: The dumpling show got cancelled.
+barry: Food standards, mate. The dumplings had a lot of you in them.
+julian: Of me?
+barry/explain: Sweat, mainly. And a ring. Somebody in Abu Dhabi bit into your signet ring.
+julian: It's a gorgeous ring! They should've been honoured!
+barry: He's suing.
+julian: Where's Celeste? Why's there a bag with my face on it on the stairs?
+barry: Mate, check the doorbell.
+[ins doorbell 2.6]
+julian/shock: That's me.
+barry: It's not you, mate.
+julian/shock: That's me, kissing my wife! I don't kiss my wife! Why am I kissing my wife?
+barry: It's the spare, Jules.
+julian/explain: The spare? My spare? With my wife? With MY face? Using MY wife's face, on MY face?
+barry: That's how faces work, mate.
+[red]
+julian/shock: I'll kill him! I'll take him apart! I'll take everything! Lungs, liver, heart, knees! I'll have his knees in a vase!
+[sfx heartbeat]
+julian/shock: Barry. Barry, my arm's gone funny.
+barry: Which arm?
+julian: The one I point with!
+[sfx thud]
+barry/shock: Jules! Jules! Somebody get the spare!
+
+@ theatre tense
+[red]
++ halloway@0.62 theo@0.32
+halloway/explain: Good afternoon, darling! Big one today! Heart!
+theo/shock: Heart? But I need that one!
+halloway: Well, so does he, darling, and he's got the paperwork.
+theo: He had a heart attack because he caught me with Celeste.
+halloway/explain: I know! Isn't it marvellous? Very old-fashioned. Nobody has a jealous heart attack any more. It's all cocaine now.
+theo: If you take my heart, I die.
+halloway: Mm. Technically, yes. But you'd live on. Inside him. You'd be at all his parties.
+theo: I don't want to go to his parties!
+halloway: Nobody does, darling. That's why he needs a heart, to stand them.
+[sfx heartbeat]
+halloway/explain: Now, deep breaths. I'm going to count backwards from ten, and at about seven, you'll stop worrying about anything ever again.
+theo: Is there anything after?
+halloway: After what?
+theo: After I stop.
+halloway: Well, there's a jar, if you're lucky, and a skip if you're not. Ten. Nine.
+theo/shock: Wait!
+halloway: Eight.
+[sfx scratch]
+[parts THEO, SPARE 4 | kidneys : 1 of 2 | heart : pending | conscience : yes | Celeste : complicated]
+
+@ theatre chaos
++ halloway@0.62 theo@0.32
+[enter poppy@0.9]
+poppy/explain: Stop! Stop! Doctor Halloway, there's a man in reception with a cool box. He says he's got a pig's heart for you, and it's going off.
+halloway/shock: A pig's heart? Who ordered a pig's heart?
+poppy: Dad. Last year. For the barbecue. It's been in the freezer.
+halloway: Well, I'll have to sign for it.
+[exit halloway]
+poppy: Get up.
+theo: What?
+poppy/explain: There's no pig, you idiot. Get up. I've got Mum's car and a rucksack.
+theo: What's in the rucksack?
+poppy: Trey.
+trey: Hiya.
+theo/shock: You brought the jar?
+trey: Somebody's got to navigate. I've been on that shelf for six years. I want to see a motorway.
+poppy: Run, sofa. Run!
+[sfx whoosh]
+[zine the clone has left the building | issue five and a half. emergency edition. If found, do not return.]
+[end]

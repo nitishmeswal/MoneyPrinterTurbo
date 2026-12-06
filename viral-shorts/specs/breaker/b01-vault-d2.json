@@ -1,0 +1,23 @@
+{
+ "id": "b01-vault-d2",
+ "idea": "vault",
+ "series": "Break The Vault",
+ "format": "breaker",
+ "engine": "breaker",
+ "account": "play",
+ "day": 2,
+ "title": "Through The Funnel?",
+ "caption": "One way in 🔒 Once the ball is inside it can't get out… and the power-ups do the rest. Will it clear the vault in time? YES or NO 👇",
+ "hashtags": "#dailysensory #brickbreaker #satisfying #gaming #oddlysatisfying",
+ "music": {
+  "bpm": 128,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "layout": "funnel",
+ "prefer": "no",
+ "entry": 9,
+ "seed0": 910194
+}

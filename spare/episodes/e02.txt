@@ -1,0 +1,235 @@
+TITLE Stand-In
+NUM 2
+
+# ---------------------------------------------------------------- art
+BG greenroom: a cramped TV studio dressing room with a mirror ringed with bulbs, a clothes rail of white chef's jackets, a sofa, a bowl of sweets, a framed poster of a smug celebrity chef, a mini fridge full of champagne
+BG tattoo: a small cosy Camden tattoo parlour with walls covered in flash art sheets, a black leather tattoo chair, a desk lamp, ink bottles, plants, a neon sign shaped like a heart, a window onto a rainy street
+BG court: a grand gloomy oak-panelled High Court room with a tall judge's bench, a royal coat of arms shape, green leather benches, tall windows, piles of legal papers
+BG street: a busy Camden high street at dusk with painted shop fronts, giant shoe and dragon sculptures over the shops, market stalls, puddles and street lights
+INS bag: a man in a grey sweatshirt standing on a pavement wearing a brown paper bag over his head with a big smiling photograph of a tanned celebrity chef's face printed on it
+INS mem_pint: a 1990s teenage house party in a back garden at night, a teenage boy being sick next to a small confused pony, fairy lights, cans of lager on the grass
+
+GUEST brenda | en-GB-LibbyNeural | +2% | +6Hz | a round cheerful woman of sixty from Stoke with a curly grey perm, a lilac fleece, big glasses and a handbag, waving
+GUEST judge | en-GB-ThomasNeural | -2% | -18Hz | a very old High Court judge in a long curly white wig, black and red robes, tiny half-moon glasses, a sour face, holding a gavel
+GUEST kez | en-GB-MaisieNeural | +14% | +0Hz | a stressed young TV floor manager with a headset, a clipboard and a black hoodie
+
+# ---------------------------------------------------------------- script
+@ kitchen chaos
++ julian@0.42 barry@0.74 trey@0.93
+barry/shock: Mate. Your face.
+julian/grump: It's fine.
+barry: It's two black eyes and half a hedge.
+julian/explain: The parachute opened, Barry. It just opened in a direction.
+barry: Show's live in three hours. Twelve million people. You look like a panda that lost a custody battle.
+julian: Make-up.
+barry: Make-up quit. Said she's not a miracle worker, she's a Libra.
+trey: Use the spare.
+julian/shock: Who asked the jar?
+trey: Just saying. Same face. Fewer hedges.
+barry/explain: Jar's right. Put the boy on. Nobody'll know. You've been phoning it in since twenty eleven, mate. He can phone it in for you.
+julian: He can't cook.
+barry: Neither can you! You've got three blokes behind the island doing the actual food!
+julian/grump: That's called a team, Barry. Fine. But he does not touch my catchphrase.
+[title]
+
+@ greenroom happy
++ theo@0.4 barry@0.7
+barry: Right. Chin up. Bit more smug. Smugger. Imagine you've just remortgaged a pub.
+theo: I don't know how to be smug.
+barry/explain: Think of something you've got that other people haven't.
+theo: Organs?
+barry: Perfect! Hold that! That's the face!
+theo: What if they ask me something personal?
+barry: Say "Food is love, eat it," and wink. Gets him out of everything. Tax inquiry. Paternity test. Hit and run.
+theo/shock: Hit and run?
+barry: Allegedly. Bloke was fine. He was a mime. Didn't say a word.
+[sfx ding]
+kez: Two minutes, Julian!
+theo: That's not my name.
+barry: Mate. For the next hour it's the only one you've got.
+
+@ studio happy
++ theo@0.45
+theo: Hello. Good evening. I'm Julian Vance. Food is... love? I think. Eat it, if you want. No pressure.
+[sfx applause]
+theo/explain: Tonight, shepherd's pie. Which is a pie for a shepherd. Although most shepherds can't afford lamb, so really it's a pie about class.
+[beat 0.6]
+theo: Sorry. Could we have someone up from the audience? You, madam.
+[enter brenda@0.8]
+brenda: Brenda. From Stoke.
+theo: Brenda! How are you? Actually, how are you? Not "fine". Really.
+brenda/shock: Nobody's asked me that since nineteen ninety-four.
+theo: What happened in ninety-four?
+brenda/explain: My husband asked. Then he left with a woman from the bowls club. She had a better jack.
+theo: I'm so sorry. Would you like to stir the mince?
+brenda: Can I?
+theo/explain: It's your mince now, Brenda. Nobody can take it from you.
+[sfx applause]
+[zine the nation weeps into its mince | overnight figures: fourteen point one million. Highest since the Vance cheese-board incident.]
+
+@ kitchen sneaky
++ julian@0.38 celeste@0.7 trey@0.93
+julian/shock: Fourteen million? My record's eleven, and that was me crying at a funeral!
+celeste: Whose funeral?
+julian: Mine. A pretend one. Christmas special. I came back as a turkey.
+celeste/explain: The papers are calling him "the New Julian". "Julian, Unboiled." "The Man Who Asked Brenda."
+julian/grump: Brenda's a plant!
+trey: Brenda's from Stoke.
+julian: Exactly! Nobody's that sad without a production company!
+celeste: He was kind, Julian. On television. You could see it.
+julian/explain: Kindness is a gimmick, Celeste. It's a fondue set. Everyone wants one for a week, then it sits in a cupboard, judging you.
+celeste: You'd know. You are the fondue set.
+julian: Meaning?
+celeste: You come out at Christmas and everybody gets burned.
+trey: Oof.
+julian: Nobody asked the jar!
+celeste/explain: I'm going for a lie-down. If the nice one comes home, tell him I'm in the bath. Tell him slowly.
+
+@ greenroom sneaky
++ julian@0.4 theo@0.7
+julian/explain: Theo! My boy! My little backup! Brilliant show. Really brilliant. Drink?
+theo: I'm not allowed. Doctor's orders. I'm the clean one.
+julian: One. To celebrate. You've never had a drink, have you?
+theo: No.
+julian/explain: You're twenty-nine and you've never had a drink. That's not clean, Theo. That's sad. That's a sad man in a sweatshirt.
+theo: What does it feel like?
+julian: Like being you, but someone else is driving. Down the hatch.
+theo: That's like the time I had my first pint. Sixteen. My cousin Dean's party.
+[memory mem_pint 3.0 | NOT YOUR MEMORY]
+theo/shock: Oh. That was you. You were sick on a pony.
+julian: The pony had it coming. Drink up. Then have another. Then do the show.
+
+@ studio chaos
++ theo@0.45
+theo/explain: Good evening! I'm Julian! I'm not, actually! Nobody's anybody really, are they?
+[sfx applause]
+theo: Tonight, trifle! Do you know what a trifle is? It's a cake that's given up. It's just lying down in custard. I respect that. I relate to that.
+theo/explain: I love you all. I mean it. I've only been alive for two weeks and I love every single one of you. Brenda! Is Brenda here?
+brenda: I'm here, love!
+theo/shock: Brenda! Did you know my kidney is in a man in Chelsea?
+[beat 0.8]
+[sfx applause]
+barry: Go to the ad! Go to the ad!
+theo/explain: It's fine, Barry! I'm being honest! Food is love! And love is somebody keeping your kidney warm for you!
+[zine drunk julian tells britain the truth | nineteen million. A spokesperson for the kidney declined to comment.]
+
+@ kitchen chaos
++ julian@0.4 barry@0.72 trey@0.93
+julian/shock: Nineteen? He was drunk! He talked about his kidney!
+barry/explain: Nation loved it, mate. They think it's a metaphor. The Guardian's done a think piece. "Julian Vance's Kidney: Late Capitalism's Organ."
+julian: It's my kidney! It was mine first! Well, second! It was in him first, but it was mine!
+trey: You got your spare drunk. You poured booze into your own replacement liver to win a ratings war.
+[beat 0.9]
+julian/grump: Worth it.
+barry: Network wants him. Full series. "Honest Food, with the Nice One."
+julian/shock: The nice one?
+barry: Focus groups, mate. They want the one who asked Brenda.
+julian/explain: Barry. Get me a lawyer. The most expensive, most evil lawyer in London.
+barry: You fired him. He wouldn't do the nun thing.
+julian: Then I'll do it myself. How hard can law be? It's just shouting in a wig.
+
+@ tattoo cozy
++ theo@0.35 nadia@0.7
+theo: Sorry. I'm hiding. There's photographers outside. They think I'm a celebrity.
+nadia: Aren't you?
+theo: No. I'm his... I'm sort of the box he came in.
+nadia: Sit down. You look like you've been sick on a pony.
+theo/shock: That wasn't me!
+nadia/explain: You've got a barcode on your neck. You're a spare.
+theo/shock: How did you know?
+nadia: I've had three of you in here trying to cover it up. One wanted a dolphin. On his neck. Thought it'd look intentional.
+theo: Did it work?
+nadia: They scanned the dolphin. He came up as forty-two grand.
+theo: Could I get a tattoo?
+nadia: Of what?
+theo: I don't know. I don't have anything that's mine. Everything I remember is someone else's.
+nadia/explain: Then you're a blank page. Most people come in here covered in mistakes. You're the first person I've met with none.
+theo: I've got one. A scar. They took a kidney.
+nadia: Show me.
+[beat 1.0]
+nadia: That's not a mistake. That's a receipt.
+theo: Could you write something next to it?
+nadia: What?
+theo: "Mine."
+nadia: Big or small?
+theo: Small. I don't want him to see it.
+[sfx buzz]
+nadia: Hold still, blank page. This is the first thing that'll ever happen to you on purpose.
+
+@ court tense
++ julian@0.25 judge@0.5 theo@0.76
+judge/grump: Vance versus Vance. Which of you is which?
+julian/explain: I'm the real one, my lord. I'm the one with the house.
+judge: And the defendant?
+theo: I'm the one with the kidney.
+judge: Who represents the claimant?
+julian: Me, my lord. I couldn't find anyone evil enough.
+judge: You claim the defendant's face is your intellectual property.
+julian/explain: I grew it, my lord! I paid for it! It's a licensed product, and he's on television wearing it without paying me a penny!
+theo/shock: I'm wearing it because it's attached!
+judge: Under the Spare Parts Act, a face is a component. Components belong to the Original.
+theo: So what am I supposed to do? I can't take it off.
+judge: You can cover it.
+[sfx stamp]
+judge/grump: The defendant may not display the Vance face in public without a licence. Next case. Is the man with the swan here?
+
+@ office happy
++ barry@0.6 julian@0.3
+barry/explain: Merch figures are in, mate. The face bag's our best seller. Forty thousand units.
+julian: Of my face?
+barry: Of your face. On a bag. Worn by a man who isn't you.
+julian/explain: So the public want me, but only when I'm on someone nicer.
+barry: That's basically every marriage, mate.
+julian: Get the spare to sign them.
+barry: He can't sign your name. Licence thing.
+julian/grump: Then get him to sign his.
+barry: He hasn't got one. He's got a four.
+julian/explain: Then he signs a four! People love a four! Limited edition. "Julian Vance, as worn by Spare Four."
+barry: That's genius, mate. That's actually genius.
+julian: I know. I'm going to need a man to do my thinking for me as well.
+
+@ street sneaky
++ theo@0.5 poppy@0.22
+poppy: So. How's the bag?
+theo: It's got his face on it.
+[ins bag 2.6]
+poppy: He printed his face on your bag?
+theo: It's the licensed version. If I wear his face on a bag, it's merchandise. He gets twelve per cent.
+poppy/explain: That's the most Dad thing that has ever happened. It's going on the cover.
+theo: People keep stopping me for selfies.
+poppy: With you or the bag?
+theo: The bag. One woman kissed it.
+poppy: Was it Brenda?
+theo: It was Brenda.
+[zine man wears own face as a bag | issue two. legally merchandise. available in medium.]
+
+@ kitchen_night sad
++ theo@0.4 trey@0.72
+trey: How's your face?
+theo: Under licence.
+trey: Mine got repossessed in twenty nineteen. He used it for a waxwork. I'm in the lobby at Madame Tussauds, between a footballer and a dictator.
+theo: Do you visit?
+trey: Once a year. Poppy takes me in a rucksack. I can see myself through the zip. Weird day.
+theo: I liked being on telly. People looked at me like I was a person.
+trey: They looked at him like he was a person.
+theo/explain: No. Brenda looked at me. Brenda from Stoke.
+[beat 1.0]
+theo: I got a tattoo.
+trey/shock: You what? Where?
+theo: Next to the scar. It says "mine".
+trey: He'll find it.
+theo: It's small.
+trey: He'll find it, and he'll invoice you.
+[enter julian@0.12]
+julian/explain: Theo! Good news! They've offered ME the series! Honest Food with the Nice One! They want me to be nicer!
+theo: That's great.
+julian: Is it? I've never done it. How does it work? What do you do with your face?
+theo: You could ask people how they are.
+julian/shock: And then what? Listen?
+theo: That's the main bit.
+julian/grump: Christ. Fine. I'll get a man to do that bit.
+[exit julian]
+[beat 0.7]
+trey: He's going to get a man to listen for him.
+theo: He's going to get me.
+[end]

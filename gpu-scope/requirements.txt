@@ -1,0 +1,6 @@
+nvidia-ml-py>=13.0
+psutil>=7.0
+pywin32>=306
+pywebview>=6.0
+pyinstaller>=6.0
+cryptography>=42

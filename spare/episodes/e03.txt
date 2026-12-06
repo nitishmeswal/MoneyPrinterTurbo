@@ -1,0 +1,209 @@
+TITLE Next of Kin
+NUM 3
+
+# ---------------------------------------------------------------- art
+BG carehome: a care home bedroom with a high hospital bed with a crocheted blanket, a window onto a car park and a single tree, get-well cards on the sill, a commode chair, a vase of supermarket carnations, floral wallpaper
+BG crematorium: a plain modern crematorium chapel with rows of wooden chairs, a lectern, purple curtains in front of a coffin on rollers, lilies, a big photograph easel, cold daylight through tall windows
+INS mem_cafe: a tiny proud new cafe on a London street in the 1990s with a young chef in a white apron and his beaming mother standing in the doorway under a hand-painted sign with no lettering
+INS mem_graduation: a mother in a big hat hugging her grown son in a graduation gown on college steps, both crying with laughter, 1990s
+INS award: a golden television award statue standing on a mantelpiece right next to a small brass funeral urn of the same height, family photographs around them
+
+GUEST rosemary | en-IE-EmilyNeural | -6% | -10Hz | a tiny frail woman of eighty-six with white candyfloss hair, a pink bed jacket, a flowery nightie, big glasses on a chain and a sharp twinkling face
+GUEST precious | en-NG-EzinneNeural | +6% | +0Hz | a tall no-nonsense care home nurse with braids, lilac tunic, a fob watch, sensible shoes, holding a tray of pills
+GUEST vicar | en-GB-RyanNeural | -4% | -12Hz | a thin nervous young vicar with a bowl haircut, round glasses, a black shirt and white dog collar, holding a prayer book
+
+# ---------------------------------------------------------------- script
+@ kitchen sneaky
++ julian@0.4 celeste@0.72 trey@0.93
+[sfx ring]
+celeste: It's the care home. Your mother's dying.
+julian/grump: Again?
+celeste: They say properly this time. Days. She's asking for you.
+julian/explain: She's asking for "my Julian". That's not me. That's some lad from nineteen ninety-four who said thank you to waiters.
+celeste: You are her Julian.
+julian: I'm the Julian who sold her house to buy a boat called "Mum's House". She hasn't spoken to me since.
+trey: To be fair, it's a lovely boat.
+julian/explain: I don't do care homes, Celeste. They smell of soup and endings. And the photographers wait outside for a crying shot.
+celeste: So you won't go.
+julian: I'll send flowers. Big ones. With a card. Barry can write the card. Barry writes beautiful cards. He did my dad's.
+celeste/grump: Barry wrote "cheers for everything, big man".
+julian: And people cried!
+[title]
+
+@ spareroom cozy
++ theo@0.4 poppy@0.72
+poppy: Grandma Rosie's dying.
+theo/shock: Rosemary?
+poppy: You remember her?
+theo/explain: She taught me to ride a bike. She ran behind it holding the saddle and then let go and didn't tell me. I rode all the way to the postbox.
+[memory mem_graduation 3.0 | NOT YOUR MEMORY]
+theo: She taught him. Sorry. I keep doing that.
+poppy: He's not going.
+theo: Why not?
+poppy/explain: He says hospitals are for the poor and the photographed. Also she once called him "a microwave meal with a tan".
+theo: That's quite good.
+poppy: She's brilliant. She's the only person in this family who ever told him no. She's got three days.
+theo: Then somebody should go.
+poppy: Somebody with his face.
+theo: I'm not allowed to show his face. Court order.
+poppy/explain: Grandma's practically blind. She thinks the telly's a fish tank. Go as him. She'll never know.
+theo: That's lying to a dying woman.
+poppy: That's every visit to every care home in Britain. Bring grapes.
+
+@ carehome cozy
++ precious@0.7
+[enter theo@0.2]
+precious/explain: Oh, look who's finally come. The great Julian Vance. She's been waiting four years. I've been waiting four years to tell you that.
+theo: I'm so sorry.
+precious/shock: Sorry? Since when do you say sorry? You told me my face looked like a dropped trifle.
+theo: Did I?
+precious: At the Christmas party. On a microphone.
+theo/explain: Then I'm sorry about that as well. Your face is lovely. It's a whole trifle.
+precious: Hm. Something's different about you.
+theo: I've been ill.
+precious/grump: Good. In you go. And if you make her cry, I will put you in the room with Mr Ellis. He bites.
+[exit precious]
++ rosemary@0.68 theo@0.3
+rosemary: Who's that? Is that the man about the boat?
+theo: It's me. Julian.
+rosemary/shock: Julian? My Julian?
+theo: Yes. I think so. Yes.
+rosemary/explain: Come here. Let me feel your face. Oh, you've lost weight. You've lost that awful orange. You look like you did when you opened the cafe.
+[memory mem_cafe 3.2 | NOT YOUR MEMORY]
+theo: The little one on Holloway Road. Six tables.
+rosemary: You did soup. You gave it free to the bus drivers.
+theo: Mum, I gave the lot free to the bus drivers. That's why it shut.
+rosemary/explain: It shut because you were kind and kind doesn't pay the rent. And then you went on the telly, and you stopped. I watched you stop. Every Sunday at seven.
+theo: I'm sorry.
+rosemary: Don't be sorry. Be here. That's all a mother wants. That, and for you to leave the room before I use the commode.
+
+@ carehome sad
++ rosemary@0.68 theo@0.3
+rosemary: Will you read to me? The nurse reads me the horoscopes, but she does them in a voice.
+theo: What voice?
+rosemary/grump: Hopeful.
+theo/explain: "Pisces. A long journey ends. Someone you love returns. Lucky colour: beige."
+rosemary: Beige. Story of my life. Your father proposed in beige. I said yes because I thought he'd improve.
+theo: Did he?
+rosemary: He died in beige. That was the improvement.
+[beat 1.0]
+rosemary: Julian. Are you happy?
+theo: I don't know.
+rosemary/explain: You always knew. Even when the answer was no. You'd say, "No, Mum, but I'm working on it." Are you still working on it?
+theo: I've only just started.
+rosemary: Good. Then I can go. Somebody in this family should finish something.
+
+@ kitchen chaos
++ julian@0.4 barry@0.72 trey@0.93
+barry/shock: Mate. The care home rang. You visited your mum yesterday.
+julian/grump: I did not.
+barry: Four hours. Read her horoscopes. Held her hand. Apologised to a nurse.
+julian/shock: I would never apologise to a nurse!
+trey: He means the other you.
+julian: The spare went? With my face? To my mother?
+barry/explain: Good press though. Daily Mail's got a photo through the window. "Julian's Secret Vigil." You look devastated.
+julian: I look devastated?
+barry: Gorgeous devastated. Like a sad horse. Best picture of you in ten years.
+julian/explain: Right. Fine. If anyone asks, that was me. I was there. I'm a wonderful son.
+trey: You told her she smelled of soup.
+julian: She did smell of soup! She was eighty-six, she was basically soup!
+
+@ bedroom sneaky
++ julian@0.4 celeste@0.7
+julian/explain: Black Armani or navy Tom Ford?
+celeste: She's not dead yet.
+julian: I like to be prepared. There'll be photographers. Grief's a very slimming colour.
+celeste: You could visit her.
+julian: The spare's doing that. It's outsourcing. Like when we had the nanny breastfeed Poppy.
+celeste/grump: We did not have the nanny breastfeed Poppy.
+julian: Didn't we? Who was the woman in the kitchen with the, you know?
+celeste: That was a sous chef, Julian. She was making burrata.
+julian/explain: Well. Poppy turned out fine.
+celeste: Poppy cuts the eyes out of our wedding photos.
+julian: That's art. Barry says it'll be worth something when I'm dead.
+celeste/explain: Wear the navy. Black makes you look like you mean it.
+
+@ carehome sad
+[music sad]
++ rosemary@0.68 theo@0.3
+rosemary: You're back.
+theo: Every day. I said I would.
+rosemary/explain: Listen. I know.
+theo: Know what?
+rosemary: You're not him. You're too nice. My Julian would've asked about the will by now.
+[beat 1.4]
+theo: I'm sorry. I'm... I'm what's left over. He grew me. In case he broke.
+rosemary: Well. He broke. Years ago. Nobody took the part out.
+theo: You're not angry?
+rosemary/explain: Love, I've got three hours and a commode. I haven't got time for angry. You remember him. The good one. The soup and the bus drivers.
+theo: I remember all of it.
+rosemary: Then he's not gone. He's just been filed somewhere else.
+rosemary: Hold my hand. Not that one, that's the drip.
+[beat 2.0]
+theo: Mum?
+[sfx flatline]
+[beat 1.6]
+[enter halloway@0.9]
+halloway/explain: Sorry, darling, terrible timing. I was in the area. Lovely corneas. Is anyone using those?
+theo/shock: Get out.
+halloway: Totally understand. I'll leave a card.
+
+@ crematorium sad
++ vicar@0.5
+vicar: We're here to remember Rosemary Vance. Mother, grandmother, and in later life, I'm told, a very aggressive bingo player.
+vicar/explain: Her son, Julian, will now say a few words.
++ julian@0.5 vicar@0.18
+julian/explain: My mother. Taught me to ride a bike. She ran behind me holding the saddle, and then she let go, and didn't tell me.
+[beat 0.8]
+julian: I rode all the way to the postbox.
+[sfx gasp]
+julian/explain: She told me kind doesn't pay the rent. She was right. I've got four houses. But I'd give all of them to have one more bowl of soup. On Holloway Road. With the bus drivers.
+[beat 1.2]
+julian: Food is love. Eat it.
+[sfx applause]
+vicar/shock: Please don't clap. It's a funeral.
+
+@ crematorium sneaky
++ theo@0.3 poppy@0.55 celeste@0.8
+poppy: Those were your words.
+theo: He found my notes. I wrote them down so I wouldn't forget her.
+celeste: He read them off his phone. With his reading glasses. He doesn't wear reading glasses. He wore them for the photo.
+poppy/explain: The vicar cried. Precious cried. A bus driver came. An actual bus driver. Dad hugged him for the cameras and the bus driver said, "Who are you?"
+theo: Did he say anything about me?
+celeste: He said, "Theo was a great help with the logistics."
+theo: The logistics.
+celeste/grump: That's what he called me at our wedding.
+celeste/explain: She never liked me, you know. Rosemary. Called me "the weather". Because I was on it, and because nobody wanted me at a picnic.
+poppy: She was right about everyone.
+celeste: Yes. That's what I'll miss.
+
+@ kitchen_night sad
++ theo@0.4 trey@0.72
+[ins award 2.8]
+trey: He's been nominated. Best Factual Moment. National Television Awards. For the eulogy.
+theo: For my eulogy.
+trey: He's put the award next to her ashes. They're the same height. He keeps checking which one's shinier.
+theo: I miss her.
+trey: You knew her for four days.
+theo/explain: I knew her for twenty-nine years. And four days. Only the four days were mine.
+trey: That's more than most people get, mate. Most people get eighty years of somebody and none of it's real.
+theo: That's bleak.
+trey: I'm a head in a jar. Bleak is my brand.
+[beat 1.0]
+theo: She knew. She knew I wasn't him. And she let me stay anyway.
+trey: Then she's the only person who's ever met you.
+theo/explain: She said he broke years ago and nobody took the part out.
+trey: Yeah. That's the trouble with him. All the broken bits are still in. All the good bits are in you.
+[enter julian@0.12]
+julian/explain: Theo! Quick one. The awards are next week, and I need a speech. Something about grief. Can you do me a grief?
+theo: You want me to write about your mother.
+julian: You knew her better. Well. More recently.
+[beat 1.0]
+theo/explain: OK. "My mother taught me that kind doesn't pay the rent. So I stopped paying."
+julian: Love it. Bit dark. Does it rhyme?
+[exit julian]
+trey: You're going to let him read that?
+theo: He won't understand it.
+trey: That's the beauty of it.
+[zine grandma died and dad got an award | issue three. in loving memory. the award is fine, thanks for asking.]
+[end]

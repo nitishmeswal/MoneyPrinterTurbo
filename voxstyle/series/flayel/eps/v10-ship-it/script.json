@@ -1,0 +1,50 @@
+{
+ "title": "PRESENT IT TO THE WORLD",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "v10",
+ "kind": "vision",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "This series was planned by an AI reading the founder's Flayel through the MCP (true for all 27 reels).",
+ "hot": [
+  "scarier",
+  "vision",
+  "ship",
+  "world",
+  "stays"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "AI is getting better, and scarier, every few months."
+  },
+  {
+   "id": 2,
+   "narration": "That race will keep going. You don't need to win it."
+  },
+  {
+   "id": 3,
+   "narration": "Your job is the part no model has. A vision worth building, and the guts to ship it."
+  },
+  {
+   "id": 4,
+   "narration": "Flayel holds that vision, so the best AI of the day can build it with you."
+  },
+  {
+   "id": 5,
+   "narration": "This whole series was made that way. An AI read one founder's Flayel, and made the videos."
+  },
+  {
+   "id": 6,
+   "narration": "Now it's out in the world, where ideas actually count."
+  },
+  {
+   "id": 7,
+   "narration": "Models change. Your vision stays. Ship it."
+  }
+ ]
+}

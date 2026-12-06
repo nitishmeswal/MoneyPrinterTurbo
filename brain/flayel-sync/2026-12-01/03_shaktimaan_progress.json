@@ -1,0 +1,11 @@
+{
+ "tool": "log_session",
+ "args": {
+  "project_id": "92528895-5f76-4c47-9366-e72de064cd51",
+  "summary": "[BRAIN 3/7 · PROGRESS, IN ORDER] 1) Cast design: 4 Z-Image candidates per character (1056x1920, ~22 s each). Kilvish v1 'chalk-white face paint + black smudged eyes' looked like a famous comic-film avenger -> v2 ash-grey stage make-up, thick arched painted brows, red-rimmed eyes, maroon lips (matches the founder's photo). 2) Costume pass: the Shaktimaan photo cropped neck-down (no face) as the Qwen-Edit reference -> wide plain gold belt; SHAKTI_costume_0 became the hero reference. 3) 34 shot stills: Z-Image drew posed full-body figures for most shots -> still prompt v2 (framing + moment first) for 10 shots; a third round re-staged s01/s13/s15 as the aftermath of an impact; s12's fire jet was edited into a golden light beam. 4) Qwen face pass: shaved the hero's beard in 6/8 shots, gave Kilvish glowing red eyes, embroidered his robe -> dropped. 5) 17 stage-1 previews (~17 s each); Whisper large-v3-turbo (Hindi) scored all 8 dialogue shots 0.88-1.00 on the first take. 6) Preview review (4 frames per clip): 6 takes redone with re-worded acts. 7) 17 finals (~40 s each). 8) Cut 62.0 s -> QC -> 3 clips mirrored, end card fixed, trims -> 61.5 s final. About 1.5 h wall clock, ~35 min of GPU on the RTX 5070.",
+  "decisions": [
+   "A run of this size (17 shots, ~60 s) costs ~1.5 h wall clock on MPT2 cu130; most of it is still review and QC, not GPU."
+  ],
+  "next_action": "Founder verdict on v1, then Part 2 or polish."
+ }
+}

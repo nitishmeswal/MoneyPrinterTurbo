@@ -1,0 +1,7 @@
+run bench-1201-0044
+stage             n cached fail     total     avg  swap+GB RAMmin
+still             1      0    0      0.0m    0.2s     0.00   12.3
+encode            1      0    0      0.2m    9.1s    -0.02   10.7
+A_single          1      0    0      4.8m  289.6s     1.07    0.0
+B_stage1          1      0    0      0.8m   48.4s    -0.02    4.5
+B_stage2          1      0    0      1.8m  105.5s    -0.47    1.6

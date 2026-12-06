@@ -82,16 +82,18 @@ function StopGreen({ d, f, t, look }: { d: D; f: number; t: number; look: Look }
     return `M ${x0} ${y0} A ${R} ${R} 0 0 1 ${x1} ${y1}`;
   };
   const inZone = Math.abs(ang) < r.zone / 2;
+  const track = (look as any).track ?? 'rgba(255,77,109,0.55)';
+  const needle = (look as any).needle ?? '#EAFBF2';
   return (
     <>
       <RoundTag look={look} text={`ROUND ${i + 1}/${rounds.length} · SPEED ×${r.speed}`} />
       <svg width={936} height={1300} style={{ position: 'absolute', left: 0, top: 0 }}>
-        <path d={arc(-85, 85)} stroke="rgba(255,77,109,0.55)" strokeWidth={70} fill="none" />
+        <path d={arc(-85, 85)} stroke={track} strokeWidth={70} fill="none" />
         <path d={arc(-r.zone / 2, r.zone / 2)} stroke="#38EF7D" strokeWidth={84} fill="none" style={{ filter: 'drop-shadow(0 0 14px #38EF7D)' }} />
         <g transform={`rotate(${ang} ${cx} ${cy})`}>
-          <path d={`M ${cx - 12} ${cy} L ${cx} ${cy - R - 40} L ${cx + 12} ${cy} Z`} fill={inZone ? '#38EF7D' : '#EAFBF2'} />
+          <path d={`M ${cx - 12} ${cy} L ${cx} ${cy - R - 40} L ${cx + 12} ${cy} Z`} fill={inZone ? '#38EF7D' : needle} style={{ filter: `drop-shadow(0 0 10px ${needle})` }} />
         </g>
-        <circle cx={cx} cy={cy} r={34} fill="#EAFBF2" />
+        <circle cx={cx} cy={cy} r={34} fill={needle} />
       </svg>
     </>
   );

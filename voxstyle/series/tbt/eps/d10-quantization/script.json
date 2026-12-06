@@ -1,0 +1,56 @@
+{
+ "title": "HOW A 17 GB AI FITS IN 5",
+ "series": "TOKEN BY TOKEN",
+ "day": 10,
+ "level": 1,
+ "format": "UNDER THE HOOD",
+ "fmt": "H",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Same model on Hugging Face (mradermacher GGUF): f16 17.14, Q8_0 9.11, Q6_K 7.04, Q4_K_M 5.38, Q2_K 3.65 GB. K-quants store block-wise scales.",
+ "hot": [
+  "Quantization.",
+  "rounding,",
+  "sixteen",
+  "fewer",
+  "groups,",
+  "dumb.",
+  "sweet",
+  "spot",
+  "bit"
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "This AI is seventeen gigabytes. This one is five. Same model, same brain. What happened?"
+  },
+  {
+   "id": 2,
+   "narration": "Quantization. It's rounding, done very carefully."
+  },
+  {
+   "id": 3,
+   "narration": "Each weight is stored as a sixteen bit number, like three point one four one five nine. Quantization keeps fewer bits, like three point one four."
+  },
+  {
+   "id": 4,
+   "narration": "Eight bit: nine gigabytes, almost identical. Six bit: seven. Four bit: five point four. Two bit: three point seven."
+  },
+  {
+   "id": 5,
+   "narration": "The clever part: weights are rounded in small groups, each with its own scale, so the important detail survives."
+  },
+  {
+   "id": 6,
+   "narration": "Push too far and it gets dumb. Two bit is where models start to slur. Four bit is the sweet spot most people run."
+  },
+  {
+   "id": 7,
+   "narration": "Those codes on Hugging Face, like Q8, Q4 K M, Q2 K? That's the bit depth. Now you can read them."
+  },
+  {
+   "id": 8,
+   "narration": "Day eleven: let's run one on your own PC."
+  }
+ ]
+}

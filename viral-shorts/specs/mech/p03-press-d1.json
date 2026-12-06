@@ -1,0 +1,20 @@
+{
+ "id": "p03-press-d1",
+ "idea": "press",
+ "series": "Hydraulic Press",
+ "format": "press",
+ "engine": "mech",
+ "account": "mech",
+ "day": 1,
+ "title": "Press vs 55 Marbles",
+ "caption": "The press goes down to 50 tons 🗜️ Will it survive? YES or NO 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 730097
+}

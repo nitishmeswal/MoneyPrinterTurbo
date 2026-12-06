@@ -1,0 +1,37 @@
+{
+ "id": "w01-wars-d6",
+ "idea": "wars",
+ "series": "Weapon Wars",
+ "engine": "wars",
+ "account": "wars",
+ "day": 6,
+ "title": "9 Weapons Left",
+ "caption": "Every loser is wiped off the wheel ❌ 9 weapons left. Who's your pick to win it all? 👇",
+ "hashtags": "#dailysensory #weaponwars #pixelart #satisfying #whowins",
+ "a": "frost-spear",
+ "b": "trident",
+ "alive": [
+  "war-mallet",
+  "katana",
+  "morning-star",
+  "trident",
+  "reaper-scythe",
+  "chainsaw",
+  "frost-spear",
+  "plasma-saber",
+  "alien-dagger"
+ ],
+ "out": [
+  "railgun",
+  "flintlock",
+  "viking-axe",
+  "thunder-hammer",
+  "glitch-sword"
+ ],
+ "seed0": 880786,
+ "result": {
+  "winner": "frost-spear",
+  "loser": "trident",
+  "seed": 882689
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "01-blood-sweat-tears": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 52.685,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 174.266,
+   "dur": 30.0
+  }
+ ],
+ "02-cream-posse": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 97.897,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 89.908,
+   "dur": 30.0
+  }
+ ],
+ "03-doomsday": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 61.229,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 51.177,
+   "dur": 30.0
+  }
+ ],
+ "04-frankenstein": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 173.408,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 171.247,
+   "dur": 30.0
+  }
+ ],
+ "05-grit": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 148.47,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 151.162,
+   "dur": 30.0
+  }
+ ],
+ "06-hendrix-flow": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 130.08,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 131.936,
+   "dur": 30.0
+  }
+ ],
+ "07-instant-crush": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 92.324,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 216.781,
+   "dur": 30.0
+  }
+ ],
+ "08-jamaican-bam-bam": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 60.788,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 55.124,
+   "dur": 30.0
+  }
+ ],
+ "09-maruti": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 8.105,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 170.783,
+   "dur": 30.0
+  }
+ ],
+ "10-mirage": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 187.037,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 215.737,
+   "dur": 30.0
+  }
+ ],
+ "11-namastute": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 79.55,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 66.038,
+   "dur": 30.0
+  }
+ ],
+ "12-no-trespassing": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 144.08,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 96.061,
+   "dur": 30.0
+  }
+ ],
+ "13-raw": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 33.717,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 35.573,
+   "dur": 30.0
+  }
+ ],
+ "14-red-lips": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 96.85,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 88.584,
+   "dur": 30.0
+  }
+ ],
+ "15-shell-shocked": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 56.891,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 64.18,
+   "dur": 30.0
+  }
+ ],
+ "16-spitfire": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 187.291,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 172.873,
+   "dur": 30.0
+  }
+ ],
+ "17-tour-shit": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 13.163,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 22.547,
+   "dur": 30.0
+  }
+ ],
+ "18-trunks": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 5.248,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 6.92,
+   "dur": 30.0
+  }
+ ],
+ "19-vartmaan": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 94.272,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 75.929,
+   "dur": 30.0
+  }
+ ],
+ "20-victory-lap-five": [
+  {
+   "name": "hook-15s",
+   "start": 0.0,
+   "dur": 15.0
+  },
+  {
+   "name": "drop-20s",
+   "start": 169.761,
+   "dur": 20.0
+  },
+  {
+   "name": "peak-30s",
+   "start": 217.757,
+   "dur": 30.0
+  }
+ ]
+}

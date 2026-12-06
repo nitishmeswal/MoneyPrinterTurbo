@@ -1,0 +1,11 @@
+{
+ "tool": "log_session",
+ "args": {
+  "project_id": "92528895-5f76-4c47-9366-e72de064cd51",
+  "summary": "[BRAIN 7/7 · NEXT] Status: v1 delivered 2026-12-01, waiting for the founder's verdict. Options, in order: (a) apply the founder's notes to single shots (cheap: ~1 min GPU per shot + 2 min cut); (b) seamless-loop posting copy (daily-posts/seamless.py) for Shorts/Reels; (c) Part 2, which the end card teases (Kilvish returns), with the same bible and rules; (d) a 16:9 version, re-shot at 1280x704 from re-framed stills; (e) a steadier Kilvish face across shots (keep his close-up grey look, or a small character LoRA). The founder's standing bar applies: no jitter, blur or invented cuts, real physics, judged as a viewer first.",
+  "blockers": [
+   "Flayel MCP cannot write the vision/architecture/decision buckets yet (parked A1), so the project brain lives in these session logs."
+  ],
+  "next_action": "Ask the founder: approve v1, list shot changes, or start Part 2."
+ }
+}

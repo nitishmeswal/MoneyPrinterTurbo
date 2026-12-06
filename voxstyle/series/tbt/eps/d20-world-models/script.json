@@ -1,0 +1,52 @@
+{
+ "title": "WHAT COMES AFTER LLMs?",
+ "series": "TOKEN BY TOKEN",
+ "day": 20,
+ "level": 3,
+ "format": "EXPLAINED",
+ "fmt": "E",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Yann LeCun's JEPA (joint embedding predictive architecture, 2022 position paper); Meta I-JEPA (2023), V-JEPA (2024), V-JEPA 2 (2025) trained on video. Open question, stated as such.",
+ "hot": [
+  "baby",
+  "fall",
+  "Jepa.",
+  "meaning",
+  "world",
+  "model.",
+  "zero.",
+  "frontier,",
+  "build"
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "A baby learns that things fall, without reading a single word. An LLM has read almost everything, and has never seen anything fall."
+  },
+  {
+   "id": 2,
+   "narration": "That's the big critique from AI pioneer Yann LeCun: predicting the next word might not be enough for real intelligence."
+  },
+  {
+   "id": 3,
+   "narration": "His alternative is called Jepa. Instead of predicting every next word or pixel, it predicts the meaning of what happens next."
+  },
+  {
+   "id": 4,
+   "narration": "Meta's V-Jepa models learn from video, building intuition for how the world moves. A world model."
+  },
+  {
+   "id": 5,
+   "narration": "Will world models or bigger LLMs win? Nobody knows yet. That's the frontier, and now you can actually follow it."
+  },
+  {
+   "id": 6,
+   "narration": "Twenty days ago you were at zero. Now you know tokens, weights, attention, GPUs, quantization, sampling, abliteration, reasoning, distillation, experts and agents."
+  },
+  {
+   "id": 7,
+   "narration": "You're not at zero anymore. Go build something. Token by token."
+  }
+ ]
+}

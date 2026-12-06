@@ -81,3 +81,27 @@ def reflex_lab():
         s.update(account="reflex-lab", engine="reflex", music=REFLEX_MUSIC)
     return out
 
+
+def reflex_extra():
+    """Later days of Reflex Lab series. Listed after every other spec so no earlier seed0 or DAY number moves."""
+    out = [{"id": "d21-stop-green", "idea": "stop-on-green", "variant": 5, "format": "stop-green", "title": "Can You Beat Round 5?",
+            "rounds": [(0.7, 24), (1.05, 17), (1.5, 11), (2.0, 7), (2.6, 4)]},
+           {"id": "d22-stop-green", "idea": "stop-on-green", "variant": 6, "format": "stop-green", "title": "6 Rounds. Can You Finish?",
+            "rounds": [(0.75, 22), (1.1, 16), (1.5, 11), (1.95, 7), (2.4, 5), (2.9, 3)]},
+           # day 7: people were beating it -> much faster, new colours (zone stays green: it's the rule)
+           {"id": "d23-stop-green", "idea": "stop-on-green", "variant": 7, "format": "stop-green", "title": "Round 7 Is Only 2°",
+            "rounds": [(1.3, 18), (1.75, 13), (2.2, 9), (2.7, 6), (3.2, 4), (3.7, 3), (4.2, 2)],
+            "look": {"bg": "#050506", "bg2": "#1A0B26", "glow": "rgba(255,138,28,0.10)", "accent": "#FF8A1C", "needle": "#FF8A1C", "track": "rgba(130,60,210,0.85)"}},
+           {"id": "d26-stop-green", "idea": "stop-on-green", "variant": 10, "format": "stop-green", "title": "Round 7 Is Only 2°",
+            "rounds": [(1.55, 16), (2.0, 11), (2.5, 8), (3.0, 6), (3.5, 4), (4.0, 3), (4.6, 2)],
+            "look": {"bg": "#050506", "bg2": "#1A0B26", "glow": "rgba(255,138,28,0.10)", "accent": "#FF8A1C", "needle": "#FF8A1C", "track": "rgba(130,60,210,0.85)"}},
+           {"id": "d25-stop-green", "idea": "stop-on-green", "variant": 9, "format": "stop-green", "title": "Only 1% Finish This",
+            "rounds": [(1.5, 16), (1.95, 12), (2.4, 8), (2.9, 6), (3.4, 4), (3.9, 3), (4.5, 2)],
+            "look": {"bg": "#050506", "bg2": "#1A0B26", "glow": "rgba(255,138,28,0.10)", "accent": "#FF8A1C", "needle": "#FF8A1C", "track": "rgba(130,60,210,0.85)"}},
+           {"id": "d24-stop-green", "idea": "stop-on-green", "variant": 8, "format": "stop-green", "title": "Can You Beat All 7?",
+            "rounds": [(1.4, 17), (1.85, 12), (2.3, 9), (2.8, 6), (3.3, 4), (3.8, 3), (4.4, 2)],
+            "look": {"bg": "#050506", "bg2": "#1A0B26", "glow": "rgba(255,138,28,0.10)", "accent": "#FF8A1C", "needle": "#FF8A1C", "track": "rgba(130,60,210,0.85)"}}]
+    for s in out:
+        s.update(account="reflex-lab", engine="reflex", music=REFLEX_MUSIC)
+    return out
+

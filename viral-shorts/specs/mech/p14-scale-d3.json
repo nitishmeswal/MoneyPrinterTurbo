@@ -1,0 +1,20 @@
+{
+ "id": "p14-scale-d3",
+ "idea": "scale",
+ "series": "Balance Scale War",
+ "format": "scale",
+ "engine": "mech",
+ "account": "mech",
+ "day": 3,
+ "title": "Heavier Or Bigger?",
+ "caption": "Two colours rain into two pans ⚖️ Which side hits the floor? Pick one 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 840291
+}

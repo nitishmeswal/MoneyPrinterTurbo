@@ -1,0 +1,2 @@
+﻿11-30 16:28:24 SAMPLES: reference transcript -> probe -> Part 1
+11-30 16:28:24 probe already decided: {'mode': 'deva', 'deva': 0.97, 'roman': 0.97, 'check_min': 0.55, 'ok': True}

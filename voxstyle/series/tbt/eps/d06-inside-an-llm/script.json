@@ -1,0 +1,57 @@
+{
+ "title": "INSIDE AN LLM IN 60 SECONDS",
+ "series": "TOKEN BY TOKEN",
+ "day": 6,
+ "level": 1,
+ "format": "UNDER THE HOOD",
+ "fmt": "H",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Transformer decoder: tokenizer -> embedding -> N x (attention + MLP) -> LM head -> sampling. Our model: embedding length 4096 (ollama show). MLP layers store much factual recall (Meng et al. 2022, ROME).",
+ "hot": [
+  "tokenizer.",
+  "embeddings.",
+  "attention.",
+  "feed-forward",
+  "output.",
+  "One:",
+  "Two:",
+  "Three:",
+  "Four:",
+  "Five:"
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Here's everything inside an LLM, in sixty seconds. Five parts."
+  },
+  {
+   "id": 2,
+   "narration": "One: the tokenizer. Your text is chopped into tokens, and each becomes an ID number."
+  },
+  {
+   "id": 3,
+   "narration": "Two: embeddings. Each ID turns into a long list of numbers, a location in meaning space. In my model, four thousand and ninety-six numbers per token."
+  },
+  {
+   "id": 4,
+   "narration": "Three: attention. Every token looks at the others for context. Bank next to river is not bank next to money."
+  },
+  {
+   "id": 5,
+   "narration": "Four: the feed-forward layers, where a lot of the stored knowledge lives. Attention plus feed-forward make one block, and models stack dozens of blocks."
+  },
+  {
+   "id": 6,
+   "narration": "Five: the output. The last layer scores every token in the vocabulary, and one gets picked."
+  },
+  {
+   "id": 7,
+   "narration": "That token is added to the text, and the whole machine runs again. Token by token. That's literally how it writes."
+  },
+  {
+   "id": 8,
+   "narration": "Day seven: attention, the idea that started the AI boom."
+  }
+ ]
+}

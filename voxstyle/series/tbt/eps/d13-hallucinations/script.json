@@ -1,0 +1,56 @@
+{
+ "title": "WHY AI LIES WITH A STRAIGHT FACE",
+ "series": "TOKEN BY TOKEN",
+ "day": 13,
+ "level": 2,
+ "format": "EXPLAINED",
+ "fmt": "E",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Mata v. Avianca (S.D.N.Y., June 2023): lawyers sanctioned $5,000 for citing cases ChatGPT invented. RAG = retrieval-augmented generation (Lewis et al. 2020).",
+ "hot": [
+  "confidence.",
+  "made",
+  "up.",
+  "fined.",
+  "sounds",
+  "right,",
+  "hallucination.",
+  "RAG,",
+  "source."
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "AI will invent a book, a quote, or a court case, and say it with total confidence."
+  },
+  {
+   "id": 2,
+   "narration": "In 2023, lawyers in New York handed a judge a brief full of court cases that ChatGPT had made up. They were fined."
+  },
+  {
+   "id": 3,
+   "narration": "Why? It's a next-token guesser. It's trained to produce text that sounds right, not text that's been checked."
+  },
+  {
+   "id": 4,
+   "narration": "Ask about something it barely saw in training, and it rarely says I don't know. It writes the most plausible-looking answer. A citation-shaped thing."
+  },
+  {
+   "id": 5,
+   "narration": "That's a hallucination. Not a bug in the code. A side effect of how the whole thing works."
+  },
+  {
+   "id": 6,
+   "narration": "Fix one: give it the source. Paste the document, or use a tool that searches first and answers from what it found. That's called RAG, retrieval augmented generation."
+  },
+  {
+   "id": 7,
+   "narration": "Fix two: ask for sources, then actually click them. Fix three: for facts that matter, never trust one answer."
+  },
+  {
+   "id": 8,
+   "narration": "Day fourteen: what uncensored AI really means."
+  }
+ ]
+}

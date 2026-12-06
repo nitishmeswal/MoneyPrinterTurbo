@@ -1,0 +1,266 @@
+{
+  "_doc": "Step library. Plans reference these with {\"use\": \"<key>\"} and may override any field (id, title, say, target, seconds, tags, optional...). yaw/pitch are degrees RELATIVE to the face_front baseline; +yaw = the user turns to THEIR left, +pitch = chin up. blend keys: smile, jaw, blink, brow, wide, frown, squint (0..1). framing: face | waist | full | none.",
+
+  "devices": {
+    "kind": "devices", "section": "setup",
+    "title": {"en": "Camera + mic", "hi": "कैमरा + माइक"},
+    "say": {"en": "Pick your camera and microphone. I want the sharpest camera mode and the cleanest mic.", "hi": "अपना कैमरा और माइक चुनो। सबसे साफ़ कैमरा और माइक चाहिए।"}
+  },
+  "room_tone": {
+    "kind": "roomtone", "section": "setup", "seconds": 8,
+    "title": {"en": "Room tone (8 s of silence)", "hi": "रूम टोन (8 सेकंड चुप्पी)"},
+    "say": {"en": "Fans and AC off if you can. Sit still and stay completely silent for eight seconds.", "hi": "हो सके तो पंखा और AC बंद करो। आठ सेकंड बिल्कुल चुप बैठो।"}
+  },
+  "lighting": {
+    "kind": "lighting", "section": "setup",
+    "presets": ["window_day", "lamp_warm", "overhead", "ring_light", "low_light", "mixed"],
+    "title": {"en": "Light check", "hi": "लाइट चेक"},
+    "say": {"en": "Face the camera. Best light comes from in front of you, a bit to one side, never from behind. I'll measure it.", "hi": "कैमरे की तरफ़ देखो। रोशनी सामने से, थोड़ी साइड से आए, पीछे से नहीं। मैं नाप रहा हूँ।"}
+  },
+  "plate": {
+    "kind": "plate", "section": "plate", "auto": true, "target": {"framing": "none", "hold": 1.5},
+    "title": {"en": "Empty room (clean plate)", "hi": "खाली कमरा (क्लीन प्लेट)"},
+    "say": {"en": "Step out of the frame completely. I'll shoot the empty room once nobody is in it.", "hi": "फ्रेम से पूरी तरह बाहर हो जाओ। कमरा खाली दिखते ही मैं फोटो लूँगा।"},
+    "tags": {"what": "room_plate"}
+  },
+  "outfit": {
+    "kind": "outfit", "section": "setup",
+    "title": {"en": "Outfit", "hi": "कपड़े"},
+    "say": {"en": "Name what you're wearing, like 'black tee' or 'white shirt'. Every shot gets tagged with it.", "hi": "जो पहना है उसका नाम लिखो, जैसे 'काली टी-शर्ट'। हर शॉट पर यही टैग लगेगा।"}
+  },
+  "info": {
+    "kind": "info", "section": "setup",
+    "title": {"en": "Note", "hi": "नोट"}, "say": {"en": "", "hi": ""}
+  },
+
+  "face_front": {
+    "kind": "still", "section": "face", "auto": true, "calibrate": true,
+    "target": {"framing": "face", "yaw": [-6, 6], "pitch": [-6, 6], "blend": {"smile": [0, 0.3], "jaw": [0, 0.12], "blink": [0, 0.4]}, "hold": 0.6},
+    "title": {"en": "Face, straight on, relaxed", "hi": "चेहरा सीधा, रिलैक्स"},
+    "say": {"en": "Look straight into the lens, relaxed face, mouth closed. This one sets your baseline.", "hi": "सीधे लेंस में देखो, चेहरा ढीला, मुँह बंद। यह तुम्हारा बेसलाइन शॉट है।"},
+    "tags": {"pose": "front", "expr": "neutral", "framing": "face"}
+  },
+  "face_l34": {
+    "kind": "still", "section": "face", "auto": true,
+    "target": {"framing": "face", "yaw": [22, 42], "pitch": [-8, 8], "blend": {"smile": [0, 0.35], "blink": [0, 0.4]}, "hold": 0.6},
+    "title": {"en": "Three-quarter, to your left", "hi": "थ्री-क्वार्टर, अपने बाएँ"},
+    "say": {"en": "Turn your head slowly to your left until I say hold. Eyes follow your nose.", "hi": "सिर धीरे-धीरे अपने बाएँ घुमाओ, जब तक मैं 'होल्ड' न कहूँ। आँखें नाक के साथ।"},
+    "tags": {"pose": "3q_left", "expr": "neutral", "framing": "face"}
+  },
+  "face_r34": {
+    "kind": "still", "section": "face", "auto": true,
+    "target": {"framing": "face", "yaw": [-42, -22], "pitch": [-8, 8], "blend": {"smile": [0, 0.35], "blink": [0, 0.4]}, "hold": 0.6},
+    "title": {"en": "Three-quarter, to your right", "hi": "थ्री-क्वार्टर, अपने दाएँ"},
+    "say": {"en": "Now slowly to your right.", "hi": "अब धीरे-धीरे अपने दाएँ।"},
+    "tags": {"pose": "3q_right", "expr": "neutral", "framing": "face"}
+  },
+  "face_lprof": {
+    "kind": "still", "section": "face", "auto": true, "fallback_after": 15,
+    "target": {"framing": "face", "yaw": [55, 90], "pitch": [-10, 10], "hold": 0.5},
+    "title": {"en": "Profile, to your left", "hi": "साइड प्रोफ़ाइल, बाएँ"},
+    "say": {"en": "Keep turning left until I see your profile. If I lose your face, press space.", "hi": "बाएँ घूमते रहो जब तक साइड प्रोफ़ाइल न दिखे। चेहरा गायब हो तो स्पेस दबाओ।"},
+    "tags": {"pose": "profile_left", "expr": "neutral", "framing": "face"}
+  },
+  "face_rprof": {
+    "kind": "still", "section": "face", "auto": true, "fallback_after": 15,
+    "target": {"framing": "face", "yaw": [-90, -55], "pitch": [-10, 10], "hold": 0.5},
+    "title": {"en": "Profile, to your right", "hi": "साइड प्रोफ़ाइल, दाएँ"},
+    "say": {"en": "Now the other profile, to your right.", "hi": "अब दूसरी साइड, दाएँ।"},
+    "tags": {"pose": "profile_right", "expr": "neutral", "framing": "face"}
+  },
+  "face_up": {
+    "kind": "still", "section": "face", "auto": true,
+    "target": {"framing": "face", "yaw": [-8, 8], "pitch": [10, 28], "blend": {"blink": [0, 0.4]}, "hold": 0.5},
+    "title": {"en": "Chin up", "hi": "ठुड्डी ऊपर"},
+    "say": {"en": "Face front, lift your chin a little. Keep your eyes on the lens.", "hi": "सामने देखो, ठुड्डी थोड़ी ऊपर। आँखें लेंस पर।"},
+    "tags": {"pose": "chin_up", "expr": "neutral", "framing": "face"}
+  },
+  "face_down": {
+    "kind": "still", "section": "face", "auto": true,
+    "target": {"framing": "face", "yaw": [-8, 8], "pitch": [-28, -10], "blend": {"blink": [0, 0.45]}, "hold": 0.5},
+    "title": {"en": "Chin down", "hi": "ठुड्डी नीचे"},
+    "say": {"en": "Now chin down a little, eyes still up at the lens.", "hi": "अब ठुड्डी थोड़ी नीचे, आँखें फिर भी लेंस पर।"},
+    "tags": {"pose": "chin_down", "expr": "neutral", "framing": "face"}
+  },
+
+  "expr_smile_teeth": {
+    "kind": "still", "section": "expr", "auto": true,
+    "target": {"framing": "face", "yaw": [-12, 12], "blend": {"smile": [0.5, 1], "jaw": [0.06, 1], "blink": [0, 0.5]}, "hold": 0.4},
+    "title": {"en": "Big smile, teeth", "hi": "बड़ी मुस्कान, दाँत दिखें"},
+    "say": {"en": "Big real smile with teeth. Think of something actually funny.", "hi": "बड़ी असली मुस्कान, दाँत दिखें। कुछ सच में मज़ेदार सोचो।"},
+    "tags": {"pose": "front", "expr": "smile_teeth", "framing": "face"}
+  },
+  "expr_smile_closed": {
+    "kind": "still", "section": "expr", "auto": true,
+    "target": {"framing": "face", "yaw": [-12, 12], "blend": {"smile": [0.4, 1], "jaw": [0, 0.06], "blink": [0, 0.45]}, "hold": 0.4},
+    "title": {"en": "Soft smile, lips closed", "hi": "हल्की मुस्कान, होंठ बंद"},
+    "say": {"en": "Soft smile, lips closed.", "hi": "हल्की मुस्कान, होंठ बंद।"},
+    "tags": {"pose": "front", "expr": "smile_closed", "framing": "face"}
+  },
+  "expr_talk": {
+    "kind": "still", "section": "expr", "auto": true,
+    "target": {"framing": "face", "yaw": [-12, 12], "blend": {"jaw": [0.14, 0.6], "smile": [0, 0.45], "blink": [0, 0.45]}, "hold": 0.3},
+    "title": {"en": "Mid-word", "hi": "बोलते हुए"},
+    "say": {"en": "Say 'sooo' and hold the open mouth, like you're mid-sentence.", "hi": "'सोऽऽ' बोलो और मुँह खुला रखो, जैसे बात के बीच में हो।"},
+    "tags": {"pose": "front", "expr": "talking", "framing": "face"}
+  },
+  "expr_surprise": {
+    "kind": "still", "section": "expr", "auto": true,
+    "target": {"framing": "face", "yaw": [-12, 12], "blend": {"brow": [0.35, 1], "jaw": [0.2, 1]}, "hold": 0.3},
+    "title": {"en": "Surprised", "hi": "हैरान"},
+    "say": {"en": "Surprised! Eyebrows up, mouth open, like you just saw the views.", "hi": "हैरान! भौंहें ऊपर, मुँह खुला, जैसे व्यूज़ देख लिए हों।"},
+    "tags": {"pose": "front", "expr": "surprised", "framing": "face"}
+  },
+  "expr_think": {
+    "kind": "still", "section": "expr", "auto": false,
+    "title": {"en": "Thinking", "hi": "सोचते हुए"},
+    "say": {"en": "Look up and to the side, hand on your chin if you like, thinking. Press space when ready.", "hi": "ऊपर साइड में देखो, चाहो तो हाथ ठुड्डी पर, सोचते हुए। तैयार हो तो स्पेस।"},
+    "tags": {"pose": "front", "expr": "thinking", "framing": "face"}
+  },
+  "expr_laugh": {
+    "kind": "still", "section": "expr", "auto": false, "burst": 8,
+    "title": {"en": "Actually laughing", "hi": "सच में हँसते हुए"},
+    "say": {"en": "Real laugh. Fake it till it gets real. I'll shoot a burst and keep the best.", "hi": "असली हँसी। नकली शुरू करो, असली बन जाएगी। मैं कई फोटो लेकर बेस्ट रखूँगा।"},
+    "tags": {"pose": "front", "expr": "laughing", "framing": "face"}
+  },
+  "expr_serious": {
+    "kind": "still", "section": "expr", "auto": false,
+    "title": {"en": "Serious / 'listen to me'", "hi": "सीरियस / 'सुनो मेरी बात'"},
+    "say": {"en": "Serious face, slight frown, like you're about to say something important.", "hi": "सीरियस चेहरा, हल्की त्योरी, जैसे कोई ज़रूरी बात कहने वाले हो।"},
+    "tags": {"pose": "front", "expr": "serious", "framing": "face"}
+  },
+
+  "waist_front": {
+    "kind": "still", "section": "body", "auto": true,
+    "target": {"framing": "waist", "yaw": [-8, 8], "blend": {"blink": [0, 0.4]}, "hold": 0.6},
+    "title": {"en": "Waist up, front (vlog framing)", "hi": "कमर से ऊपर, सामने (व्लॉग फ्रेम)"},
+    "say": {"en": "Lean back or move the camera so I see your shoulders and chest. This is your vlog framing.", "hi": "पीछे हो जाओ ताकि कंधे और छाती दिखें। यही व्लॉग फ्रेम है।"},
+    "tags": {"pose": "front", "expr": "neutral", "framing": "waist"}
+  },
+  "waist_l34": {
+    "kind": "still", "section": "body", "auto": true,
+    "target": {"framing": "waist", "yaw": [18, 42], "blend": {"blink": [0, 0.4]}, "hold": 0.5},
+    "title": {"en": "Waist up, turned left", "hi": "कमर से ऊपर, बाएँ मुड़े"},
+    "say": {"en": "Same framing, turn your body and head to your left.", "hi": "वही फ्रेम, शरीर और सिर बाएँ घुमाओ।"},
+    "tags": {"pose": "3q_left", "expr": "neutral", "framing": "waist"}
+  },
+  "waist_r34": {
+    "kind": "still", "section": "body", "auto": true,
+    "target": {"framing": "waist", "yaw": [-42, -18], "blend": {"blink": [0, 0.4]}, "hold": 0.5},
+    "title": {"en": "Waist up, turned right", "hi": "कमर से ऊपर, दाएँ मुड़े"},
+    "say": {"en": "And to your right.", "hi": "और अब दाएँ।"},
+    "tags": {"pose": "3q_right", "expr": "neutral", "framing": "waist"}
+  },
+  "waist_gesture": {
+    "kind": "still", "section": "body", "auto": false, "burst": 6,
+    "title": {"en": "Explaining with both hands", "hi": "दोनों हाथों से समझाते हुए"},
+    "say": {"en": "Explain something with both hands in frame, mid-gesture.", "hi": "दोनों हाथ फ्रेम में रखकर कुछ समझाओ, इशारे के बीच में।"},
+    "tags": {"pose": "front", "expr": "talking", "framing": "waist", "hands": "gesture"}
+  },
+  "waist_selfie": {
+    "kind": "still", "section": "body", "auto": false,
+    "title": {"en": "Selfie-arm pose", "hi": "सेल्फ़ी वाला पोज़"},
+    "say": {"en": "Hold one arm out like you're holding the phone for a selfie vlog.", "hi": "एक हाथ आगे करो जैसे सेल्फ़ी व्लॉग के लिए फ़ोन पकड़ा हो।"},
+    "tags": {"pose": "front", "expr": "smile_closed", "framing": "waist", "hands": "selfie"}
+  },
+
+  "full_front": {
+    "kind": "still", "section": "full", "auto": true, "optional": true, "fallback_after": 20,
+    "target": {"framing": "full", "hold": 0.6},
+    "title": {"en": "Full body, front", "hi": "पूरा शरीर, सामने"},
+    "say": {"en": "Step back until I can see your feet. Stand relaxed, arms down.", "hi": "पीछे हटो जब तक पैर न दिखें। आराम से खड़े रहो, हाथ नीचे।"},
+    "tags": {"pose": "front", "framing": "full"}
+  },
+  "full_side": {
+    "kind": "still", "section": "full", "auto": false, "optional": true,
+    "title": {"en": "Full body, side", "hi": "पूरा शरीर, साइड"},
+    "say": {"en": "Turn sideways, still in frame head to toe.", "hi": "साइड में मुड़ो, सिर से पैर तक फ्रेम में।"},
+    "need_face": false, "tags": {"pose": "side", "framing": "full"}
+  },
+  "full_back": {
+    "kind": "still", "section": "full", "auto": false, "optional": true,
+    "title": {"en": "Full body, back", "hi": "पूरा शरीर, पीछे से"},
+    "say": {"en": "Turn your back to the camera. This shows your hair and outfit from behind.", "hi": "कैमरे की तरफ़ पीठ करो। इससे बाल और कपड़े पीछे से दिखेंगे।"},
+    "need_face": false, "tags": {"pose": "back", "framing": "full"}
+  },
+  "full_sit": {
+    "kind": "still", "section": "full", "auto": false, "optional": true,
+    "title": {"en": "Sitting, full", "hi": "बैठे हुए, पूरा"},
+    "say": {"en": "Sit on a chair, whole body in frame, the way you'd sit to vlog.", "hi": "कुर्सी पर बैठो, पूरा शरीर फ्रेम में, जैसे व्लॉग करते वक़्त बैठते हो।"},
+    "tags": {"pose": "front", "framing": "full", "body": "sitting"}
+  },
+
+  "clip_talk": {
+    "kind": "clip", "section": "motion", "seconds": 30, "audio": true, "min_motion": 0.004,
+    "title": {"en": "Talk to the camera (30 s)", "hi": "कैमरे से बात (30 सेकंड)"},
+    "say": {"en": "Talk to the camera for 30 seconds about anything: your day, a rant, a tip. Be yourself; this is how you move.", "hi": "30 सेकंड कैमरे से कुछ भी बात करो: दिन, कोई शिकायत, कोई टिप। जैसे हो वैसे रहो; इससे तुम्हारी हरकतें सीखूँगा।"},
+    "tags": {"motion": "talking", "framing": "waist"}
+  },
+  "clip_hands": {
+    "kind": "clip", "section": "motion", "seconds": 8, "audio": true, "min_motion": 0.008,
+    "title": {"en": "Explaining with hands (8 s)", "hi": "हाथों से समझाना (8 सेकंड)"},
+    "say": {"en": "Explain a step-by-step tip, with your hands in frame.", "hi": "हाथ फ्रेम में रखकर कोई स्टेप-बाय-स्टेप टिप समझाओ।"},
+    "tags": {"motion": "hands_explain", "framing": "waist"}
+  },
+  "clip_react": {
+    "kind": "clip", "section": "motion", "seconds": 7, "min_motion": 0.003,
+    "title": {"en": "Listening + reacting (7 s)", "hi": "सुनना + रिएक्ट (7 सेकंड)"},
+    "say": {"en": "Someone's telling you a story: nod, smile, react, without speaking.", "hi": "कोई कहानी सुना रहा है: सिर हिलाओ, मुस्कुराओ, रिएक्ट करो, बिना बोले।"},
+    "tags": {"motion": "react_nod", "framing": "face"}
+  },
+  "clip_laugh": {
+    "kind": "clip", "section": "motion", "seconds": 6, "audio": true, "min_motion": 0.006,
+    "title": {"en": "Laugh (6 s)", "hi": "हँसी (6 सेकंड)"},
+    "say": {"en": "Laugh at something, a real one if you can.", "hi": "किसी बात पर हँसो, हो सके तो असली हँसी।"},
+    "tags": {"motion": "laugh", "framing": "face"}
+  },
+  "clip_lean": {
+    "kind": "clip", "section": "motion", "seconds": 6, "audio": true, "min_motion": 0.006,
+    "title": {"en": "Lean in, secret (6 s)", "hi": "आगे झुककर, राज़ (6 सेकंड)"},
+    "say": {"en": "Lean in close like you're telling a secret, then sit back.", "hi": "पास आओ जैसे कोई राज़ बता रहे हो, फिर पीछे हो जाओ।"},
+    "tags": {"motion": "lean_in", "framing": "waist"}
+  },
+  "clip_think": {
+    "kind": "clip", "section": "motion", "seconds": 6, "min_motion": 0.004,
+    "title": {"en": "Think, then idea (6 s)", "hi": "सोचो, फिर आइडिया (6 सेकंड)"},
+    "say": {"en": "Look away thinking, then snap back to the camera like you got an idea.", "hi": "सोचते हुए दूर देखो, फिर झट से कैमरे पर जैसे आइडिया आ गया।"},
+    "tags": {"motion": "think_idea", "framing": "face"}
+  },
+  "clip_wave": {
+    "kind": "clip", "section": "motion", "seconds": 5, "audio": true, "min_motion": 0.008,
+    "title": {"en": "Hello + bye wave (5 s)", "hi": "हेलो + बाय (5 सेकंड)"},
+    "say": {"en": "Wave hello like the video's starting, then a bye like it's ending.", "hi": "हाथ हिलाकर हेलो, जैसे वीडियो शुरू हो रहा है, फिर बाय।"},
+    "tags": {"motion": "wave", "framing": "waist"}
+  },
+  "clip_idle": {
+    "kind": "clip", "section": "motion", "seconds": 10,
+    "title": {"en": "Idle, just being (10 s)", "hi": "बस बैठे रहो (10 सेकंड)"},
+    "say": {"en": "Don't talk. Just sit naturally, breathe, blink, small movements. This becomes your idle loop.", "hi": "बोलो मत। आराम से बैठो, साँस लो, पलकें झपकाओ। यह तुम्हारा आइडल लूप बनेगा।"},
+    "tags": {"motion": "idle", "framing": "waist"}
+  },
+  "clip_walk": {
+    "kind": "clip", "section": "motion", "seconds": 8, "optional": true, "need_face": false, "min_motion": 0.01,
+    "title": {"en": "Walk across (8 s)", "hi": "चलते हुए (8 सेकंड)"},
+    "say": {"en": "Walk into frame, across, and out, the way you normally walk.", "hi": "फ्रेम में आओ, चलते हुए पार करो, बाहर जाओ, जैसे आम तौर पर चलते हो।"},
+    "tags": {"motion": "walk", "framing": "full"}
+  },
+
+  "voice_free": {
+    "kind": "voice", "section": "voice", "script": "free", "manual_stop": true, "min_seconds": 60,
+    "title": {"en": "Free talk (1-3 min)", "hi": "खुलकर बात (1-3 मिनट)"},
+    "say": {"en": "Talk freely in your reel voice, the energy you'd post with. Press space to stop when you're done.", "hi": "अपनी रील वाली आवाज़ में खुलकर बोलो, उसी जोश में। ख़त्म हो तो स्पेस दबाओ।"},
+    "tags": {"voice": "free"}
+  },
+  "voice_passage": {
+    "kind": "voice", "section": "voice", "script": "passage", "manual_stop": true, "min_seconds": 30,
+    "title": {"en": "Read the passage", "hi": "पैराग्राफ़ पढ़ो"},
+    "say": {"en": "Read the passage on screen like you're posting it, not like reading in class. Space to stop.", "hi": "स्क्रीन वाला पैराग्राफ़ ऐसे पढ़ो जैसे पोस्ट कर रहे हो, क्लास में पढ़ने जैसा नहीं। रुकने के लिए स्पेस।"},
+    "tags": {"voice": "passage"}
+  },
+  "voice_line": {
+    "kind": "voice", "section": "voice", "script": "line:1", "manual_stop": true,
+    "title": {"en": "Emotion line", "hi": "इमोशन लाइन"},
+    "say": {"en": "Say the line on screen with that emotion. Space to stop.", "hi": "स्क्रीन वाली लाइन उसी इमोशन में बोलो। रुकने के लिए स्पेस।"},
+    "tags": {"voice": "line"}
+  }
+}

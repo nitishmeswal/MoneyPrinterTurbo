@@ -1,0 +1,13 @@
+{
+ "tool": "log_session",
+ "args": {
+  "project_id": "92528895-5f76-4c47-9366-e72de064cd51",
+  "summary": "[BRAIN 1/7 · VISION & DELIVERABLE] Shaktiman video = a 1-minute photoreal 9:16 fan fight, SHAKTIMAAN vs KILVISH, in a destroyed New York-style avenue (the founder asked for an Avengers-1 battle feel). Founder's brief 2026-12-01: start from the founder's two reference photos, realdrama live-action look, real physics, nicer animation throughout, a hook and a dramatic script, the MPT2 fast pipeline, QC done right, loop until finished. Delivered the same day: MPT2/out/shaktimaan/shaktimaan-vs-kilvish.mp4 (61.5 s, 1080x1920, 24 fps, 17 LTX-2.5 shots). The video model generated the Hindi dialogue, lip-sync and impact sound; Hinglish subtitles burned in, synthesized score ducked under speech, end card 'PART 2 CHAHIYE? COMMENT KARO'. Beats: hook (hero crushed into a taxi roof, title slam, Kilvish off-screen: 'Aaj Shaktimaan ka ant hoga!') -> 'Andhera kaayam rahe!' -> 'Kilvish... yeh shehar tera nahi hai' -> darkness floods the street -> the signature spin -> flight -> clash, Kilvish thrown -> Kilvish's blast, hero down -> sneer close-up 'Tera prakash...' -> the chest emblem ignites 'Andhera kitna bhi gehra ho... ek kiran kaafi hai' -> golden beam -> double-palm strike, Kilvish at a crashed bus -> 'Main laut ke aaunga, Shaktimaan... andhera kaayam rahe!' -> 'Jab tak main hoon... ujaala kaayam rahega.' Founder's reaction: not given yet.",
+  "decisions": [
+   "Costumes follow the founder's reference photos; faces are ORIGINAL, never the actors' (no deepfakes of real people): Shaktimaan has a short trimmed beard, Kilvish a gaunt narrow face. Same rule as DEXTER: WHAT IF.",
+   "Character names are kept (fan fight) but never written inside image/video prompts: tags 'the maroon-and-gold hero' / 'the dark sorcerer' (names get painted on signs or pull the actor's face).",
+   "Format: native vertical 704x1280 LTX clips, 1080x1920 cut, about 60 s, Hindi dialogue, Hinglish subtitles."
+  ],
+  "next_action": "Show the founder the 61.5 s cut and get a verdict; if approved, make the seamless-loop post copy (daily-posts/seamless.py) and decide on Part 2."
+ }
+}

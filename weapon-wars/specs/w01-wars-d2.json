@@ -1,0 +1,37 @@
+{
+ "id": "w01-wars-d2",
+ "idea": "wars",
+ "series": "Weapon Wars",
+ "engine": "wars",
+ "account": "wars",
+ "day": 2,
+ "title": "13 Weapons Left",
+ "caption": "Every loser is wiped off the wheel ❌ 13 weapons left. Who's your pick to win it all? 👇",
+ "hashtags": "#dailysensory #weaponwars #pixelart #satisfying #whowins",
+ "a": "flintlock",
+ "b": "plasma-saber",
+ "alive": [
+  "viking-axe",
+  "war-mallet",
+  "katana",
+  "morning-star",
+  "trident",
+  "reaper-scythe",
+  "chainsaw",
+  "flintlock",
+  "frost-spear",
+  "thunder-hammer",
+  "plasma-saber",
+  "alien-dagger",
+  "glitch-sword"
+ ],
+ "out": [
+  "railgun"
+ ],
+ "seed0": 880262,
+ "result": {
+  "winner": "plasma-saber",
+  "loser": "flintlock",
+  "seed": 880781
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "title": "MEMORY LOCK-IN",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "w05",
+ "kind": "pain",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Each assistant's memory is vendor-specific with no shared standard; 2026 import tools move a partial snapshot at best (multiple 2026 analyses). Flayel context block: universal/claude/gpt/cursor/gemini.",
+ "hot": [
+  "own",
+  "partial",
+  "over",
+  "vendor",
+  "follow"
+ ],
+ "project": null,
+ "score": null,
+ "src": "AI memory portability, 2026 (vendor memory is not a shared standard)",
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "ChatGPT remembers you. Claude remembers you. Gemini remembers you."
+  },
+  {
+   "id": 2,
+   "narration": "But each one keeps its own memory, and moving it between them is partial at best."
+  },
+  {
+   "id": 3,
+   "narration": "Switch tools, and you start over."
+  },
+  {
+   "id": 4,
+   "narration": "Flayel's memory belongs to your project, not to one AI company."
+  },
+  {
+   "id": 5,
+   "narration": "It writes the same project five ways. Claude, GPT, Cursor, Gemini, or universal."
+  },
+  {
+   "id": 6,
+   "narration": "Your memory should follow you, not the vendor."
+  }
+ ]
+}

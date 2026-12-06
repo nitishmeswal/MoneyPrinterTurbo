@@ -1,0 +1,20 @@
+{
+ "id": "i06-rules-d4",
+ "idea": "rules",
+ "series": "Rule Switch Test",
+ "format": "stroop-rules",
+ "engine": "play",
+ "account": "play",
+ "day": 4,
+ "title": "Beat This Brain Test?",
+ "caption": "Say it out loud 🧠 The rule changes twice. How far did you get? 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 260388
+}

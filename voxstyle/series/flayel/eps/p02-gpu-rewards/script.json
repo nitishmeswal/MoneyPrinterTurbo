@@ -1,0 +1,50 @@
+{
+ "title": "GPU-REWARDS",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "p02",
+ "kind": "project",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "gpu-rewards Flayel session 2026-11-25: ~23.5 s of RTX 5070 GPU per second of finished video; card runs 81-83 C at 100% fan. gpu-rewards/BRAIN.md + memory: hash-chained ledger, ed25519 signed receipts, proof-of-GPU, random-chunk verify, escrow/stake; e2e on RTX 5070 passed incl. fake-host rejection; first renter = the founder's studio. Next action from Flayel.",
+ "hot": [
+  "GPU",
+  "idle",
+  "proof",
+  "receipt",
+  "renter"
+ ],
+ "project": "gpu-rewards",
+ "score": 27,
+ "src": null,
+ "stage": "building",
+ "beats": [
+  {
+   "id": 1,
+   "narration": "One second of AI video costs this PC twenty-three and a half seconds of GPU."
+  },
+  {
+   "id": 2,
+   "narration": "A ten-minute episode keeps a graphics card at eighty-plus degrees for hours."
+  },
+  {
+   "id": 3,
+   "narration": "gpu-rewards is the fix: rent idle gaming GPUs from friends, overnight."
+  },
+  {
+   "id": 4,
+   "narration": "Each host proves it has a real GPU. Each job comes back with a signed receipt. Random chunks get re-checked."
+  },
+  {
+   "id": 5,
+   "narration": "In its first end-to-end test, it caught and rejected a fake host."
+  },
+  {
+   "id": 6,
+   "narration": "The first renter is the founder's own film studio."
+  },
+  {
+   "id": 7,
+   "narration": "Next step in Flayel: one real clip, on a friend's GPU, end to end."
+  }
+ ]
+}

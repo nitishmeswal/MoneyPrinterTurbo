@@ -1,0 +1,12 @@
+{
+ "f01-pizza-boat":   {"day": 1, "a": "pizza", "b": "boat",  "result": "pizzaboat",  "la": "PIZZA", "lb": "BOAT",  "lr": "PIZZA BOAT", "accent": "#FFB347", "wall": "#16141A", "palette": ["#F6C445", "#D9A35B", "#B3261E", "#F4F1EA", "#C8102E"]},
+ "f02-water-sand":   {"day": 2, "a": "water", "b": "sand",  "result": "sandcastle", "la": "WATER", "lb": "SAND",  "lr": "SANDCASTLE", "accent": "#5EC8FF", "wall": "#10161D", "palette": ["#E3C27A", "#7CC6FF", "#C9A35F", "#2E86DE", "#B08A4A"]},
+ "f03-house-water":  {"day": 3, "a": "house", "b": "water", "result": "houseboat",  "la": "HOUSE", "lb": "WATER", "lr": "HOUSEBOAT",  "accent": "#4FC3F7", "wall": "#11151C", "palette": ["#F2E6D0", "#2E86DE", "#B5442E", "#7CC6FF", "#FFD27A"]},
+ "f04-sand-fire":    {"day": 4, "a": "sand",  "b": "fire",  "result": "vase",       "la": "SAND",  "lb": "FIRE",  "lr": "GLASS",      "accent": "#FF7A2F", "wall": "#18120F", "palette": ["#E3C27A", "#FF5A1F", "#FFD23F", "#C9A35F", "#FF8C1A"]},
+ "f05-coal-pressure":{"day": 5, "a": "coal",  "b": "anvil", "result": "diamond",    "la": "COAL",  "lb": "PRESSURE", "lr": "DIAMOND", "accent": "#9AD8FF", "wall": "#0E1117", "palette": ["#1C1C1E", "#4B4F57", "#3A3A3D", "#7A7F88", "#555558"]},
+ "f06-milk-ice":     {"day": 6, "a": "milk",  "b": "ice",   "result": "icecream",   "la": "MILK",  "lb": "ICE",   "lr": "ICE CREAM",  "accent": "#FF9EC7", "wall": "#171319", "palette": ["#F7F7F2", "#CFF4FF", "#2F6FDB", "#9ADFF5", "#FFFFFF"]},
+ "f07-cloud-ice":    {"day": 7, "a": "cloud", "b": "ice",   "result": "snowflake",  "la": "CLOUD", "lb": "ICE",   "lr": "SNOWFLAKE",  "accent": "#A9E4FF", "wall": "#0E131B", "palette": ["#FFFFFF", "#CFF4FF", "#DCE9F7", "#9ADFF5", "#B8CDE6"]},
+ "f08-grapes-sun":   {"day": 8, "a": "grapes","b": "sun",   "result": "raisins",    "la": "GRAPES","lb": "SUN",   "lr": "RAISINS",    "accent": "#FFB703", "wall": "#161118", "palette": ["#5B2A86", "#FFB703", "#7A3FB0", "#FB8500", "#3E8E41"]},
+ "f09-car-boat":     {"day": 9, "a": "car",   "b": "boat",  "result": "boatcar",    "la": "CAR",   "lb": "BOAT",  "lr": "BOAT CAR",   "accent": "#FF4D4D", "wall": "#13141A", "palette": ["#D62828", "#F4F1EA", "#1B2733", "#3A7BD5", "#C9CED6"]},
+ "f10-egg-fire":     {"day": 10,"a": "egg",   "b": "fire",  "result": "friedegg",   "la": "EGG",   "lb": "FIRE",  "lr": "FRIED EGG",  "accent": "#FFC233", "wall": "#17130F", "palette": ["#F3E4CF", "#FF5A1F", "#FFB000", "#FFD23F", "#FFFFFF"]}
+}

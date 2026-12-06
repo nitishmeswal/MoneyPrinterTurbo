@@ -1,0 +1,20 @@
+{
+ "id": "p13-shredder-d1",
+ "idea": "shredder",
+ "series": "Shredder Drop",
+ "format": "shredder",
+ "engine": "mech",
+ "account": "mech",
+ "day": 1,
+ "title": "Will Any Survive?",
+ "caption": "Two rollers, no mercy ⚙️ How many bounce out alive? Guess 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 830097
+}

@@ -1,0 +1,26 @@
+{
+ "name": "app-bell",
+ "frames": 15,
+ "seconds": 4.278595924377441,
+ "size": null,
+ "events": [
+  {
+   "t": 0.741,
+   "type": "move",
+   "x": 1272.59375,
+   "y": 28.5
+  },
+  {
+   "t": 1.26,
+   "type": "click",
+   "x": 1272.59375,
+   "y": 28.5,
+   "label": "bell"
+  },
+  {
+   "t": 1.341,
+   "type": "mark",
+   "label": "open"
+  }
+ ]
+}

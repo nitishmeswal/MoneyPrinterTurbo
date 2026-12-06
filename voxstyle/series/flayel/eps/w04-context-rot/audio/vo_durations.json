@@ -1,0 +1,35 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w04-context-rot\\audio\\vo\\beat_01.mp3",
+   "duration": 4.008
+  },
+  {
+   "id": 2,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w04-context-rot\\audio\\vo\\beat_02.mp3",
+   "duration": 6.0
+  },
+  {
+   "id": 3,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w04-context-rot\\audio\\vo\\beat_03.mp3",
+   "duration": 3.456
+  },
+  {
+   "id": 4,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w04-context-rot\\audio\\vo\\beat_04.mp3",
+   "duration": 4.464
+  },
+  {
+   "id": 5,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w04-context-rot\\audio\\vo\\beat_05.mp3",
+   "duration": 6.984
+  },
+  {
+   "id": 6,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w04-context-rot\\audio\\vo\\beat_06.mp3",
+   "duration": 2.592
+  }
+ ],
+ "total": 27.5
+}

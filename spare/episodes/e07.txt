@@ -1,0 +1,196 @@
+TITLE Recall
+NUM 7
+
+# ---------------------------------------------------------------- art
+BG meeting: a soulless glass-walled clinic meeting room with a long white table, ergonomic chairs, a whiteboard covered in coloured sticky notes, a projector screen showing a bar chart, a bowl of green apples, a water cooler
+BG guestsuite: a plush hotel-style guest bedroom with a huge bed, a velvet armchair, a minibar, a marble en-suite door, framed photographs of a celebrity chef on every wall
+INS tank5: a tall glowing green growth tank in a dark clinic with a young man's head and shoulders floating inside it, his eyes closed, one corner of his mouth smirking, bubbles rising
+INS mem_kitchen: a hot cramped 1990s restaurant kitchen with flames on the hob, a young chef in whites being screamed at by a huge red-faced head chef holding a ladle
+
+GUEST kerry | en-AU-NatashaNeural | +12% | +6Hz | a peppy HR consultant woman with a high ponytail, a lanyard, a pastel blazer, white trainers and a tablet, smiling with all her teeth
+
+# ---------------------------------------------------------------- script
+@ kitchen sneaky
++ theo@0.35 julian@0.65 trey@0.93
+[sfx ding]
+julian/explain: Letter for you. From the clinic. Product recall.
+theo: Recall?
+julian: Your batch. "We regret to inform owners of Spare Four that units may contain a defect." Ha! "Symptoms include guilt, empathy, and unprompted apologising."
+theo: That's just me.
+julian/explain: "Owners are entitled to a free replacement." A free one, Theo! It's like the iPhone. I get the new one, and they recycle the old one into a Nespresso.
+trey: Mate. They're upgrading you.
+theo: To what?
+julian: Spare Five. Without the conscience. Halloway says he's a dream. Takes everything. Says nothing. Like a Swiss bank.
+[title]
+
+@ meeting office
++ kerry@0.45 halloway@0.7 theo@0.18
+kerry/explain: Hi, Theo! I'm Kerry, from Continuity People. This is just a super-informal chat about your future with the organisation.
+theo: Am I being fired?
+kerry: We don't say fired. We say "transitioned into a jar".
+theo/shock: A jar?
+halloway: If you're lucky, darling. There's a waiting list for jars.
+kerry/explain: So, this is your performance review! Let's start with the positives. Your kidney was a "five out of five, would harvest again".
+theo: Thank you.
+kerry: Areas for development. Obedience. You ran away to Margate.
+theo: I came back.
+kerry: You slept with the client's wife.
+theo: She said it wasn't cheating. She said it was the same DNA.
+kerry/explain: Which is actually a really great point, and I've noted it as a strength in your appraisal. Under "lateral thinking".
+halloway: And there's the conscience. It's getting worse. You apologised to a Roomba.
+theo: It hit my foot. It looked upset.
+kerry: So, the plan. Spare Five decants in three weeks. Until then you're on a performance improvement plan. If you hit your targets, you might just stay on as a backup's backup.
+theo: What are the targets?
+kerry/explain: Drink nothing, feel nothing, say yes to everything, and smile when they take things. Super achievable.
+theo: And if I don't hit them?
+kerry: Then we'll offer you our wellbeing package! It's an app. It plays whale noises while you're dismantled.
+halloway: The whales are lovely. Very calming. One of the boys said it was the best part.
+theo: Did he survive?
+kerry/explain: He gave us five stars! Well. He gave us his eyes. But we took that as five stars.
+
+@ lounge sneaky
++ theo@0.35 poppy@0.7
+poppy: Right. Target one. Feel nothing. I'm going to show you a video of a sad dog.
+theo: OK.
+poppy/explain: It's a three-legged rescue greyhound called Pickle, and nobody came to his birthday party.
+theo/shock: Oh, no.
+poppy: There's a little hat.
+theo: Stop it.
+poppy: Failed. Target two. Say yes to everything. Theo, can I have your kidney?
+theo: Which one?
+poppy/grump: Failed. You've only got one. You should've said yes straight away. Target three. Smile when they take something. I'm taking your sweatshirt.
+theo: Why?
+poppy: For a zine. Smile.
+theo: Is this smiling?
+poppy/explain: You look like a hostage in a Christmas jumper. You're going in a jar, Theo. You're going straight in a jar.
+
+@ clinic tense
++ theo@0.32 halloway@0.68
+[ins tank5 3.0]
+halloway/explain: There he is. Five. Isn't he gorgeous? Look at the jaw. Look at the little smirk.
+theo: He's smirking in his sleep.
+halloway: They do that when the scan goes well. Five's got everything up to twenty-nine. Same as you. Just none of the faff. No guilt. No grief. I left out the bit of the brain that cries at adverts.
+theo: Can he hear me?
+halloway: Probably. Talk to him. Tell him something useful.
+theo: Hi. I'm Theo. I'm... you, but earlier. Look after Poppy. She'll pretend she doesn't need you. Don't let Celeste drink on Mondays. And Trey likes the fridge, but not the bottom shelf, because of the fish.
+[sfx drip]
+theo: And don't let him eat your heart.
+halloway/explain: Oh, sweetheart. He'll be the one doing the eating.
+
+@ tattoo cozy
++ theo@0.35 nadia@0.7
+nadia: Back again, blank page.
+theo: I'm being replaced. They're growing a better one. Without the faulty bits.
+nadia: Which faulty bits?
+theo: The ones that like you.
+[beat 0.8]
+nadia/explain: Wow. OK. Bold. Bit forward for a sofa.
+theo: Sorry.
+nadia: Don't be. I got replaced too, you know. By an app. You upload a photo, it prints a tattoo on a robot arm. Half the price. No conversation.
+theo: Is it any good?
+nadia: Last week it gave a man a tattoo of a cat. He'd asked for his dad.
+theo: What did he do?
+nadia: He kept it. Said it was closer than he'd ever got to the real one.
+nadia/explain: Here's the thing, Theo. They can make a better one of anything. Doesn't matter. People don't love the best one. They love the one that turned up.
+theo: Do you love the one that turned up?
+nadia: Don't push it. I've got a robot to undercut. What do you want today?
+theo: A small one. Next to "mine".
+nadia: Saying?
+theo: "Was here."
+[sfx buzz]
+
+@ clinic chaos
++ halloway@0.7 julian@0.4
+[sfx splash]
+halloway/explain: Surprise! I've decanted him early! He was kicking the glass!
+julian/shock: Is that him? Is that the new one?
+[enter five@0.88]
+five/explain: Morning. You must be Julian. I must say, you've really let yourself go.
+julian/shock: I beg your pardon?
+five: I'm joking. I'm joking. You look fantastic. Like a sunset on a car crash. Where's the champagne?
+julian/explain: Halloway. Halloway, he's perfect.
+halloway: Isn't he? No conscience. Fewer seals. Ten per cent more liver.
+five: Do I have a name? Don't say Theo. Theo's a name for a man who owns a cardigan with a feeling in it.
+julian: You're Five.
+five: Five. Short, unbreakable, quietly superior. Like a gold bar. I love it.
+five/explain: Now, where's the other one? The sorry one? I'd like to see what I'd look like if I'd been raised by a cardigan.
+halloway: He's at the tattooist, darling.
+five: A tattoo! On a spare! That's like graffiti on a hire car.
+julian: That's what I said!
+five: I know. I'm you. We'll be finishing each other's sentences by lunch.
+julian/explain: And each other's drinks!
+
+@ kitchen chaos
++ five@0.55 celeste@0.85 theo@0.2 trey@0.93
+five/explain: Celeste. You're even more beautiful than I remember. And I remember everything.
+celeste: Good God. There's three of you.
+five: Two and a half. Theo's the half. Hi, Theo.
+theo: Hi.
+five/explain: Love the sweatshirt. Very "prisoner who found God".
+celeste: He's awful.
+five: I'm honest. Julian's a liar, Theo's a coward, I'm the only one who'll tell you that your Monday vodka is in the Fairy Liquid bottle.
+celeste/shock: How did you know that?
+five: Julian knows. He's always known. He just doesn't care.
+[beat 0.8]
+celeste: You are a terrible person.
+five/explain: Thank you. Gin?
+trey: Oh, I like him.
+theo/shock: Trey!
+trey: What? He's funny. You've got to admit he's funny.
+theo: He's me without the bit that's sorry.
+trey: Mate, that's what funny is.
+
+@ lounge happy
++ julian@0.35 five@0.65
+julian/explain: Five. My boy. You get it, don't you? The life. The work. The wine.
+five: Course I do. You built something. A brand. A nation's dinner. You don't owe anyone an apology for that.
+julian: Exactly! That's what I keep saying!
+five: And I've watched the old shows. You're a genius, Jules. The way you held a knife. It was like a man holding a baby. If the baby was a knife.
+julian/shock: Thank you. Nobody ever says that.
+five/explain: Because they're jealous. Because they're small. Because they've never risked their liver for their art.
+julian: I have risked my liver! Three times!
+five: And the nation's grateful. Now. Tell me everything you've got planned for your body, and I'll make sure I'm in tip-top condition.
+julian: Liver, autumn. Knees, if I get back into padel. Eyes, maybe. There's a laser thing in Turkey.
+five: I can't wait.
+[beat 0.8]
+julian/explain: Barry! Barry, get in here! I love him! He's the son I never had!
+barry: You've got a son.
+julian: Have I?
+barry: Poppy's brother. Ethan. He's at Durham.
+julian: Oh, Ethan. No. Ethan's a geography student. I mean a real son.
+
+@ spareroom sad
++ theo@0.35 poppy@0.7
+poppy: Five's in the guest suite. With a minibar.
+theo: I'm in the cupboard.
+poppy/explain: He called me "Pops" and asked if I'd done any zines about him yet. I said I'd done one called "Dad 2: The Wankening".
+theo: What did he say?
+poppy: He said he loved it and asked for a signed copy. That's the problem. You can't hurt him. He's too pleased with himself.
+theo: They're end-of-lifing me in three weeks.
+poppy: What does that mean?
+theo: Halloway says a jar, if there's a jar. Reclamation if there isn't.
+poppy: And what's Reclamation?
+theo/explain: I asked. She said, "You know how sausages are made?" And I said yes, and she said, "Well, then."
+[beat 1.0]
+poppy/grump: Over my dead body.
+theo: Please don't say that in this house. Somebody'll take you up on it.
+[zine dad 2: the wankening | issue seven. now with ten percent more liver. no conscience. no refunds.]
+
+@ kitchen_night sneaky
++ five@0.4 trey@0.72
+five: Evening, jar.
+trey: Evening.
+five/explain: Can I ask you something? Professionally. How long did it take him? To use you up?
+trey: Four years. Bit at a time.
+five: And you just let him?
+trey: I didn't know there was another option.
+five: There's always another option. Theo's waiting to be eaten. You waited to be eaten. I'm not waiting.
+trey: What do you mean?
+five/explain: Think about it. Same face. Same voice. Same memories. If something happened to Julian, the world would never know the difference. Except the show would get better.
+trey/shock: You're going to kill him.
+five: Kill? No. I'm going to replace him. It's what spares are for.
+[beat 1.0]
+five: I'm not going to be his spare, Trey. He's going to be mine.
+trey: You know I'll tell Theo.
+five: Tell him. He'll feel terrible about it. It's his best thing.
+[end]

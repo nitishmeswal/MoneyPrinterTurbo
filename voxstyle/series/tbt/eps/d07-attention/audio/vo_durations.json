@@ -1,0 +1,45 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d07-attention\\audio\\vo\\beat_01.mp3",
+   "duration": 8.256
+  },
+  {
+   "id": 2,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d07-attention\\audio\\vo\\beat_02.mp3",
+   "duration": 6.624
+  },
+  {
+   "id": 3,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d07-attention\\audio\\vo\\beat_03.mp3",
+   "duration": 7.488
+  },
+  {
+   "id": 4,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d07-attention\\audio\\vo\\beat_04.mp3",
+   "duration": 5.664
+  },
+  {
+   "id": 5,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d07-attention\\audio\\vo\\beat_05.mp3",
+   "duration": 9.6
+  },
+  {
+   "id": 6,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d07-attention\\audio\\vo\\beat_06.mp3",
+   "duration": 4.344
+  },
+  {
+   "id": 7,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d07-attention\\audio\\vo\\beat_07.mp3",
+   "duration": 8.352
+  },
+  {
+   "id": 8,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d07-attention\\audio\\vo\\beat_08.mp3",
+   "duration": 3.6
+  }
+ ],
+ "total": 53.93
+}

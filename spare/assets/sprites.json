@@ -1,0 +1,322 @@
+{
+ "theo": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {},
+  "shock": {},
+  "grump": {}
+ },
+ "julian": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "trey": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "celeste": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "poppy": {
+  "neutral": {},
+  "shock": {}
+ },
+ "halloway": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "barry": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "brenda": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "judge": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "nadia": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "precious": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "rosemary": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "vicar": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "banker": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "pargeter": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "tank": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "gwen": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "kev": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "rupert": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "sasha": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "five": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "kerry": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "clive": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ },
+ "fivejar": {
+  "neutral": {
+   "eyes": []
+  },
+  "explain": {
+   "eyes": []
+  },
+  "shock": {
+   "eyes": []
+  },
+  "grump": {
+   "eyes": []
+  }
+ }
+}

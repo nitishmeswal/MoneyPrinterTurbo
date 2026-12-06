@@ -1,0 +1,45 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d18-mixture-of-experts\\audio\\vo\\beat_01.mp3",
+   "duration": 7.848
+  },
+  {
+   "id": 2,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d18-mixture-of-experts\\audio\\vo\\beat_02.mp3",
+   "duration": 6.912
+  },
+  {
+   "id": 3,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d18-mixture-of-experts\\audio\\vo\\beat_03.mp3",
+   "duration": 7.008
+  },
+  {
+   "id": 4,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d18-mixture-of-experts\\audio\\vo\\beat_04.mp3",
+   "duration": 7.176
+  },
+  {
+   "id": 5,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d18-mixture-of-experts\\audio\\vo\\beat_05.mp3",
+   "duration": 7.128
+  },
+  {
+   "id": 6,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d18-mixture-of-experts\\audio\\vo\\beat_06.mp3",
+   "duration": 6.384
+  },
+  {
+   "id": 7,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d18-mixture-of-experts\\audio\\vo\\beat_07.mp3",
+   "duration": 6.264
+  },
+  {
+   "id": 8,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d18-mixture-of-experts\\audio\\vo\\beat_08.mp3",
+   "duration": 3.36
+  }
+ ],
+ "total": 52.08
+}

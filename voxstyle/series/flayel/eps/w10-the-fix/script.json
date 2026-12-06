@@ -1,0 +1,45 @@
+{
+ "title": "THE FIX",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "w10",
+ "kind": "pain",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Recap of w01-w09; CTA = activation (start one project, paste it into the next chat).",
+ "hot": [
+  "forgets",
+  "one",
+  "holds",
+  "remembers"
+ ],
+ "project": null,
+ "score": null,
+ "src": "All sources: out/PAIN-POINTS.md",
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Here's the AI market's pain, in one list."
+  },
+  {
+   "id": 2,
+   "narration": "It forgets you. It misses context. It's almost right. Long chats rot. Memory is locked in. You juggle too many tools."
+  },
+  {
+   "id": 3,
+   "narration": "Every one of those comes down to one thing. Your AI doesn't hold your project."
+  },
+  {
+   "id": 4,
+   "narration": "Flayel does. One memory for your project, carried into any AI."
+  },
+  {
+   "id": 5,
+   "narration": "Your AI tools forget. Flayel remembers."
+  },
+  {
+   "id": 6,
+   "narration": "Start one project at flayel dot com, and paste it into your next chat."
+  }
+ ]
+}

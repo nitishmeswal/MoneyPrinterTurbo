@@ -1,0 +1,44 @@
+{
+ "name": "app-crown",
+ "frames": 71,
+ "seconds": 7.781653165817261,
+ "size": null,
+ "events": [
+  {
+   "t": 0.72,
+   "type": "move",
+   "x": 1333.9140625,
+   "y": 439
+  },
+  {
+   "t": 1.248,
+   "type": "click",
+   "x": 1333.9140625,
+   "y": 439,
+   "label": "read-again"
+  },
+  {
+   "t": 1.329,
+   "type": "mark",
+   "label": "reading"
+  },
+  {
+   "t": 7.151,
+   "type": "move",
+   "x": 1334.421875,
+   "y": 480.75
+  },
+  {
+   "t": 7.675,
+   "type": "click",
+   "x": 1334.421875,
+   "y": 480.75,
+   "label": "add-todo"
+  },
+  {
+   "t": 7.755,
+   "type": "mark",
+   "label": "added"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "name": "bird-insight",
+ "frames": 45,
+ "seconds": 8.943335056304932,
+ "size": null,
+ "events": [
+  {
+   "t": 1.192,
+   "type": "mark",
+   "label": "move:bird"
+  },
+  {
+   "t": 1.595,
+   "type": "move",
+   "x": 1398,
+   "y": 826
+  },
+  {
+   "t": 1.668,
+   "type": "click",
+   "x": 1398,
+   "y": 826,
+   "label": "bird"
+  },
+  {
+   "t": 1.764,
+   "type": "mark",
+   "label": "panel"
+  },
+  {
+   "t": 3.274,
+   "type": "mark",
+   "label": "move:insight"
+  },
+  {
+   "t": 3.643,
+   "type": "move",
+   "x": 1226,
+   "y": 862
+  },
+  {
+   "t": 3.709,
+   "type": "click",
+   "x": 1226,
+   "y": 862,
+   "label": "insight"
+  },
+  {
+   "t": 3.814,
+   "type": "mark",
+   "label": "insight"
+  }
+ ]
+}

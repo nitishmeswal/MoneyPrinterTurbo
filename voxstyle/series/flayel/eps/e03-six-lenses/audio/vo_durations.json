@@ -1,0 +1,45 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\e03-six-lenses\\audio\\vo\\beat_01.mp3",
+   "duration": 5.544
+  },
+  {
+   "id": 2,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\e03-six-lenses\\audio\\vo\\beat_02.mp3",
+   "duration": 5.04
+  },
+  {
+   "id": 3,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\e03-six-lenses\\audio\\vo\\beat_03.mp3",
+   "duration": 5.16
+  },
+  {
+   "id": 4,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\e03-six-lenses\\audio\\vo\\beat_04.mp3",
+   "duration": 5.088
+  },
+  {
+   "id": 5,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\e03-six-lenses\\audio\\vo\\beat_05.mp3",
+   "duration": 5.112
+  },
+  {
+   "id": 6,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\e03-six-lenses\\audio\\vo\\beat_06.mp3",
+   "duration": 6.144
+  },
+  {
+   "id": 7,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\e03-six-lenses\\audio\\vo\\beat_07.mp3",
+   "duration": 5.016
+  },
+  {
+   "id": 8,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\e03-six-lenses\\audio\\vo\\beat_08.mp3",
+   "duration": 4.008
+  }
+ ],
+ "total": 41.11
+}

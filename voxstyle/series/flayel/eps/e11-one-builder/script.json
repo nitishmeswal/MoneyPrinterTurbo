@@ -1,0 +1,50 @@
+{
+ "title": "ONE BUILDER'S FLAYEL",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "e11",
+ "kind": "flayel",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "MCP list_projects + list_drafts, 2026-11-28: 7 projects, 16 drafts. Flayel Ship Score 57 (beta). Founder quote (Flayel user feedback): 'what's a better testimonial to a product than this?'",
+ "hot": [
+  "seven",
+  "Sixteen",
+  "testimonial",
+  "Flayel",
+  "projects"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "This is what one builder's head looks like, inside Flayel."
+  },
+  {
+   "id": 2,
+   "narration": "Seven projects. Sixteen draft ideas, most of them spoken out loud."
+  },
+  {
+   "id": 3,
+   "narration": "An AI film studio on one PC. A network for renting idle GPUs. A creature-collecting game."
+  },
+  {
+   "id": 4,
+   "narration": "A neon sudoku. A bike you design by its sound. A tool that shows what you're learning."
+  },
+  {
+   "id": 5,
+   "narration": "And Flayel itself, at Ship Score fifty-seven, tracked inside Flayel."
+  },
+  {
+   "id": 6,
+   "narration": "In the founder's words: what's a better testimonial to a product than this?"
+  },
+  {
+   "id": 7,
+   "narration": "Next, we open the projects, one by one."
+  }
+ ]
+}

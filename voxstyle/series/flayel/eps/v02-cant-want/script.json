@@ -1,0 +1,49 @@
+{
+ "title": "AI CAN'T WANT",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "v02",
+ "kind": "vision",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Flayel's vision bucket fields, as printed in the context block: One-liner, For, Problem, Insight.",
+ "hot": [
+  "want",
+  "why",
+  "founder",
+  "insight"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "AI can write your code, your copy, and your pitch deck."
+  },
+  {
+   "id": 2,
+   "narration": "But it can't want anything."
+  },
+  {
+   "id": 3,
+   "narration": "It doesn't know why this project, why now, or who it's for."
+  },
+  {
+   "id": 4,
+   "narration": "That part is the founder. It's the one input no model update ships."
+  },
+  {
+   "id": 5,
+   "narration": "Flayel stores it first. A one-liner, who it's for, the problem, and your insight."
+  },
+  {
+   "id": 6,
+   "narration": "So every AI you open starts from your why, not from zero."
+  },
+  {
+   "id": 7,
+   "narration": "The AI brings the power. You bring the want."
+  }
+ ]
+}

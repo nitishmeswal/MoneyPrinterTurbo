@@ -1,0 +1,56 @@
+{
+ "title": "WILL THIS MODEL FIT ON MY GPU?",
+ "series": "TOKEN BY TOKEN",
+ "day": 9,
+ "level": 1,
+ "format": "TRY IT",
+ "fmt": "T",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "bytes = params x bits/8. 9.2B x 2 B = 18.4 GB (fp16). Q4_K_M file 5.38 GB (HF). ollama ps: 6.6 GB at 40,960 ctx, 100% GPU. Decode is memory-bandwidth bound: each token reads all weights once.",
+ "hot": [
+  "ten-second",
+  "math.",
+  "two",
+  "bytes.",
+  "eighteen",
+  "twelve.",
+  "fits.",
+  "VRAM.",
+  "faster."
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Before you download any AI model, do this ten-second math. It saves you a seventeen gigabyte mistake."
+  },
+  {
+   "id": 2,
+   "narration": "Size in gigabytes equals parameters in billions, times bytes per parameter."
+  },
+  {
+   "id": 3,
+   "narration": "Full precision, sixteen bit, is two bytes. So a nine billion model needs about eighteen gigabytes. My card has twelve. Doesn't fit."
+  },
+  {
+   "id": 4,
+   "narration": "Eight bit is one byte: about nine gigabytes. Four bit is half a byte: about five. The real file I downloaded was five point four."
+  },
+  {
+   "id": 5,
+   "narration": "Then add room for the context, the model's working memory. With a forty thousand token window, it loaded at six point six gigabytes."
+  },
+  {
+   "id": 6,
+   "narration": "It fits. And it has to: the whole model should sit in VRAM. Spill into normal RAM, and speed falls off a cliff."
+  },
+  {
+   "id": 7,
+   "narration": "Second rule: every new token reads every weight once. So smaller files aren't just smaller. They're faster."
+  },
+  {
+   "id": 8,
+   "narration": "Day ten: how to shrink a model to a third of its size."
+  }
+ ]
+}

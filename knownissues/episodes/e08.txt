@@ -1,0 +1,229 @@
+﻿TITLE Reply All
+NUM 8
+
+# ---------------------------------------------------------------- art
+BG postoffice: a dreary English post office interior with a very long queue rope snaking back and forth, a single open counter window with a clerk, closed shutters on the other windows, a ticket number display, racks of greeting cards and parcel tape, beige lino floor
+BG waiting: a doctor's surgery waiting room with rows of plastic chairs, old magazines, a fish tank, health posters, a reception hatch with a sliding glass window, a number display on the wall
+INS stadium: a football stadium at full time where both teams are lifting the same trophy at once, both sets of fans cheering and looking confused, confetti, the scoreboard glowing
+INS rain: a farm field split exactly in half, pouring rain on the left half and blazing sunshine on the right half, a farmer and a bride in a wedding dress standing either side of the line staring at each other
+INS texts: thousands of mobile phones lying on beds, sofas and kitchen tables all lighting up at the same moment with a new message, seen across a cutaway apartment block at night
+INS inbox: an endless dark archive hall of towering shelves stuffed with billions of unopened letters and envelopes, drifts of letters on the floor, a tiny desk with one lamp
+
+GUEST fan | en-GB-RyanNeural | +2% | -12Hz | a big bald football fan with a painted face, a red and white scarf and a replica shirt, holding a pie
+
+# ---------------------------------------------------------------- script
+@ garage_day office
++ juno@0.3 benny@0.55 aide@0.82
+aide: Doctor Marrow. Following a complaint from Sales, your access is suspended pending review.
+juno/shock: Suspended? For what?
+aide: "Wilful damp." And a bus.
+juno/grump: That bus had it coming.
+aide: Please surrender your Console to the nearest responsible adult.
+[enter todd@0.08]
+todd/explain: Hi.
+[beat 1.0]
+aide: To the nearest adult.
+[enter patch@0.42]
+patch/explain: Ooh! Me!
+aide: To him.
+benny/shock: Me? I work in printers.
+juno/grump: Listen to me. Don't press anything. Don't fix anything. And whatever you do, do not open the inbox.
+benny: What inbox?
+[title]
+
+@ garage_day sneaky
++ benny@0.38 patch@0.65
+benny: There's an inbox.
+patch: She said don't.
+benny: I'm not opening it. I'm looking at the number.
+[screen SUPPORT INBOX | Unread : 108,000,000,000,000 | Oldest : "please let the mammoth miss" | Status : unmonitored]
+benny/shock: A hundred and eight trillion unread?
+patch/explain: That's the general enquiries address! Humans call it "praying".
+benny: Prayers are emails?
+patch: Support requests! They all get the same auto-reply.
+benny: Which is?
+patch: Nothing! It's a very long pause.
+[ins inbox 3.2]
+benny: They've been on hold since the Stone Age.
+patch: Hold is the most stable part of the system!
+benny/grump: Patch. I do this for a living. Do you know what an unread inbox does to me? I can feel it in my teeth.
+
+@ postoffice cozy
++ juno@0.35 deb@0.62
+juno/grump: This is absurd. I need to send one form to head office. I usually just think it at them.
+deb: And now you queue. Like the rest of us.
+juno: How long is this?
+deb: Depends. Is the man at the front buying a stamp, or explaining his life?
+juno/shock: There's one window open. There are six windows.
+deb/explain: The other five are for show. Like your appendix.
+juno/grump: That's a debug port.
+deb: It's a design decision, is what it is.
+juno: I'll use the machine, then.
+[sfx buzz]
+juno/shock: "Unexpected item in bagging area." I wrote that as a joke! It was a placeholder!
+deb: It's the most quoted thing you've ever written.
+juno: My knee hurts.
+deb: That's standing.
+juno/shock: It does that every time?
+deb: Welcome to the product.
+
+@ garage_day office
++ benny@0.38 patch@0.65
+benny: I'll just read a few. "Please let it not rain on Saturday. It's my wedding."
+patch: Aw!
+benny: "Please let it rain on Saturday. Signed, a farmer. Same village."
+patch: Ooh.
+benny: "Please let him text back." "Please let her text back." "Please let me be taller." That's about nine billion of those.
+patch/explain: There's a folder for "taller"!
+benny: "Please let my husband find a job, or a hobby, or a hole." That's my sister's handwriting.
+patch: She sends that one weekly!
+benny/shock: "Please don't let them find the body."
+patch: That one's from thirteen forty. I think he got away with it.
+benny: "Please let United win." "Please let City win." "Please, just let somebody be there." That's it. That's the whole message.
+[beat 1.2]
+benny: I'm answering them.
+patch/shock: All of them? One at a time? You'd finish after the sun does.
+benny: Is there a quicker way?
+patch/explain: There's "select all". And there's "reply all".
+benny: Juno said that was the second most dangerous sentence in the language.
+patch: What was the first?
+benny: "What's the harm."
+[beat 1.0]
+benny/explain: They've waited long enough. Select all. Reply all. "Yes."
+[sfx beep]
+[sfx ding]
+
+[music happy]
+[ins texts 3.0]
+[ins stadium 3.2]
+@ street =
++ fan@0.35 halloran@0.7
+fan/explain: We won! Three all! We both won! They've given us both the cup!
+halloran: How does that work?
+fan: I don't know. I'm thrilled. I think. Who do I sing at?
+halloran/shock: Maureen! My knee! It's stopped! I can do the stairs!
+[ins rain 3.2]
+@ kitchen =
++ todd@0.5
+todd/shock: Babe! Everyone's ex has texted back. All at once. The whole street's just gone quiet.
+[enter deb@0.2]
+deb/grump: Gavin's texted me. Gavin. After nine years. It says "hey".
+todd: Nobody's texted me.
+deb: Nobody prayed for you back, Todd.
+todd: That's fine. I'm more of a broadcast.
+
+@ garage_day chaos
++ benny@0.35 patch@0.62
+benny/explain: It's working! Look! Everyone's getting what they asked for!
+patch: Everybody won the lottery!
+benny: See?
+patch/explain: All nine million of them! They get one pound forty each.
+benny/shock: Oh.
+patch: And everyone who asked to be taller is taller! So nobody is. And every exam's been passed, so they've stopped counting.
+patch/explain: And everyone who prayed to win the argument has won it! Both sides! Every row in the country has ended in a draw, with two people feeling smug.
+benny: That's still mostly good.
+[enter abe@0.88]
+abe: Hello, Benjamin.
+benny/shock: Abe. It's not Thursday.
+abe/explain: No. I've had four hundred thousand new jobs approved since lunch. From the inbox. People do ask for it, you know. For other people.
+benny/shock: I said yes to those?
+abe: You said yes to all of them. Sixty are for the same man. He's a regional manager in Swindon.
+benny: Don't do them!
+abe: I've put them in "pending". But I can't hold a yes for ever. It's a yes.
+patch/explain: Also the wedding's flooded, and on fire!
+
+@ waiting sad
++ juno@0.35 deb@0.65
+juno: Number forty-one. I'm seventy-eight. I've read the same magazine twice. It's about a duchess.
+deb: This is what it's like. You wait. Then somebody tells you it's viral.
+juno/grump: I'd have made the queue shorter.
+deb: You made the queue.
+[beat 1.2]
+juno: Nobody told me it was like this.
+deb/explain: A hundred and eight trillion people told you. You didn't open them.
+juno/shock: How do you know about that?
+deb: Benny rang. He's replied to all of them.
+juno/shock: He's done what?
+deb: He said yes.
+juno/shock: To everything?
+deb/grump: Gavin texted me, Juno. I want that undone first.
+
+@ garage_night tense
++ benny@0.3 juno@0.6 patch@0.85
+juno/grump: I said don't open the inbox.
+benny: I know.
+juno: I said it in my serious voice.
+benny/shock: Half of them wanted the opposite of the other half! Nobody told me they'd cancel out!
+juno/explain: Of course they cancel out. It's a species. That's why nobody ever answered. You can't say yes to all of it, and I couldn't work out who to say no to.
+benny: So you said nothing. For ever.
+juno/grump: It seemed fairest.
+benny: Can you undo it?
+juno: I'm suspended. You're holding the Console. You undo it.
+benny: If I take it all back, they got a reply after ten thousand years, and it was a mistake.
+patch/explain: That would be the worst customer experience ever recorded! I'd have to make a new chart.
+[beat 1.2]
+benny: Hang on. Look at how they end.
+juno: What?
+benny: Scroll down. Any of them. The last line.
+[screen SUPPORT INBOX | "...let it not rain. Are you there?" | "...let him text back. Hello?" | "...is anyone reading these?"]
+benny: They all finish the same way. "Are you there." "Hello." "Is anyone reading this."
+juno: So?
+benny: So nobody wanted the thing, Juno. Not really. They wanted a reply.
+[music sad]
+[beat 1.4]
+benny/explain: Okay. Undo the yes. New message. Reply all.
+juno: Saying what?
+benny: "Received. Sorry for the wait. We can't do this one. But somebody read it."
+juno/grump: That's a rejection.
+benny: It's page one. You say it first. It's the only line in the script I mean.
+[sfx beep]
+[sfx ding]
+[beat 1.6]
+
+@ street cozy
++ halloran@0.4 fan@0.72
+halloran: Maureen. The knee's back. But I've had a letter. They can't do the knee.
+fan: Who can't?
+halloran/explain: I don't know. But they read it. It says so. First time anybody's read anything I've sent.
+fan: We lost, in the end. Both of us. I had a reply as well.
+halloran: What did yours say?
+fan: Same. "Somebody read it." I've framed it.
+
+@ postoffice office
++ juno@0.4 clerk@0.72
+clerk: Next.
+juno/explain: Finally. I've got one form for head office. It's about a reinstatement.
+clerk: Computer's frozen.
+juno/grump: Of course it has.
+clerk: Have you tried turning it off and on again?
+[beat 1.5]
+juno: That's my line.
+clerk: It's everyone's line, love.
+
+@ meeting office
++ plinth@0.4 aide@0.7
+aide: Mr Plinth. The support inbox is at zero.
+plinth/shock: Zero unread? In my quarter?
+aide: A hundred and eight trillion replies. All sent today.
+plinth/explain: Inbox zero. I shall put it in the newsletter. Whose account is it?
+aide: Marrow's.
+plinth: Reinstate her. And find out what she said to them.
+aide: "No", sir. Politely.
+plinth: Remarkable. We should have tried that years ago.
+
+@ garage_night cozy
++ benny@0.35 juno@0.68
+juno: I've been reinstated. For excellent correspondence.
+benny: Congratulations.
+juno: Give me that.
+benny: One second.
+[screen SUPPORT INBOX | Unread : 1 | From : J. Marrow | Sent : the night before launch | Flagged]
+[beat 1.4]
+juno: What is it?
+benny: Nothing. Spam.
+juno/grump: There's no spam. I didn't have time to invent spam.
+benny: Then it's nothing.
+[sfx beep]
+[screen SUPPORT INBOX | 1 message | Marked as unread]
+benny: Here. All yours.
+[end]

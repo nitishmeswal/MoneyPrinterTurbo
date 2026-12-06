@@ -1,0 +1,13 @@
+{
+ "tool": "log_session",
+ "args": {
+  "project_id": "92528895-5f76-4c47-9366-e72de064cd51",
+  "summary": "[START HERE · project digest, the bird injects this] v1 DONE 2026-12-01: SHAKTIMAAN vs KILVISH, a 61.5 s photoreal 9:16 fan fight in a destroyed New York-style avenue -> MPT2/out/shaktimaan/shaktimaan-vs-kilvish.mp4 (17 LTX-2.5 shots, model-generated Hindi dialogue + lip-sync, Hinglish subs, score, hook title, end card 'Part 2 chahiye?'). Founder's verdict: pending. HOW IT IS BUILT: MPT2 engine (cu130 ComfyUI, LTX split preview/final); bible + stages = MPT2/shows/shaktimaan/film.py, edit = cutfilm.py; raw + state = C:\\AI\\mpt2-raw\\shaktimaan (state.json picks/seeds/Whisper); notes = MPT2/CLAUDE.md section 'SHAKTIMAAN vs KILVISH'. RESUME: change one shot = film.py redo sNN -> previews sNN -> check sNN -> finals sNN -> cut. KEY RULES: costumes from the founder's photos, faces ORIGINAL (no actor deepfake: bearded hero, gaunt Kilvish); tags not names in prompts; still prompts moment-first; one motion per clip, cut on impact, aftermath stills for impacts; keep faces clear of smoke; hero LEFT / villain RIGHT; video-qc every cut (vqc + 1-fps scan + zoom strips + Whisper). FULL DETAIL: the sessions 'BRAIN 1/7' (vision) ... 'BRAIN 7/7' (next) logged just before this one, and brain/flayel-sync/2026-12-01/*.json in the repo. Residue: Kilvish's make-up whiter in wides than in his close-up; the spin is a deliberate blur vortex.",
+  "decisions": [
+   "Costumes from the founder's reference photos, faces original: never the actors' faces.",
+   "This video is built on MPT2 (cu130) with film.py as the single source of truth; change shots there, never by hand-editing outputs.",
+   "Every cut passes video-qc (measure, look, listen) before it is shown."
+  ],
+  "next_action": "Show the founder v1 (MPT2/out/shaktimaan/shaktimaan-vs-kilvish.mp4) and ask: approve, list shot changes, or start Part 2."
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "name": "live-voice",
+ "frames": 950,
+ "seconds": 31.911447048187256,
+ "size": null,
+ "events": [
+  {
+   "t": 0.933,
+   "type": "move",
+   "x": 464.4296875,
+   "y": 239
+  },
+  {
+   "t": 1.452,
+   "type": "click",
+   "x": 464.4296875,
+   "y": 239,
+   "label": "mic"
+  },
+  {
+   "t": 1.569,
+   "type": "mark",
+   "label": "listening"
+  },
+  {
+   "t": 20.357,
+   "type": "move",
+   "x": 1170.171875,
+   "y": 843
+  },
+  {
+   "t": 21.285,
+   "type": "click",
+   "x": 1170.171875,
+   "y": 843,
+   "label": "done"
+  },
+  {
+   "t": 21.369,
+   "type": "mark",
+   "label": "writing"
+  },
+  {
+   "t": 24.251,
+   "type": "mark",
+   "label": "got-it"
+  },
+  {
+   "t": 27.255,
+   "type": "move",
+   "x": 1171.359375,
+   "y": 842
+  },
+  {
+   "t": 28.129,
+   "type": "click",
+   "x": 1171.359375,
+   "y": 842,
+   "label": "use"
+  },
+  {
+   "t": 28.218,
+   "type": "mark",
+   "label": "filled"
+  }
+ ]
+}

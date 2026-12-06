@@ -1,0 +1,50 @@
+{
+ "title": "IN YOUR HEAD ISN'T SHIPPED",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "v06",
+ "kind": "vision",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "The founder's Flayel via MCP 2026-11-28: 16 drafts, 7 projects, 1 in beta (Flayel), none launched. Stages idea/building/beta/launched/scaling from ship_score.py; Ship Score inputs are things you did.",
+ "hot": [
+  "Zero",
+  "trap",
+  "world",
+  "ship",
+  "launched"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Here's one founder's Flayel, in numbers."
+  },
+  {
+   "id": 2,
+   "narration": "Sixteen draft ideas. Seven projects. One in beta. Zero launched."
+  },
+  {
+   "id": 3,
+   "narration": "Every idea feels finished in your head. That's the trap."
+  },
+  {
+   "id": 4,
+   "narration": "An idea only counts when the world can see it."
+  },
+  {
+   "id": 5,
+   "narration": "So Flayel tracks the climb. Idea, building, beta, launched, scaling."
+  },
+  {
+   "id": 6,
+   "narration": "And the Ship Score only climbs when you actually ship."
+  },
+  {
+   "id": 7,
+   "narration": "Don't just finish it in your mind. Present it to the world."
+  }
+ ]
+}

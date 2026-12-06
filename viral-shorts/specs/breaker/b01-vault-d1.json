@@ -1,0 +1,23 @@
+{
+ "id": "b01-vault-d1",
+ "idea": "vault",
+ "series": "Break The Vault",
+ "format": "breaker",
+ "engine": "breaker",
+ "account": "play",
+ "day": 1,
+ "title": "Can It Break In?",
+ "caption": "One way in 🔒 Once the ball is inside it can't get out… and the power-ups do the rest. Will it clear the vault in time? YES or NO 👇",
+ "hashtags": "#dailysensory #brickbreaker #satisfying #gaming #oddlysatisfying",
+ "music": {
+  "bpm": 128,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "layout": "vault",
+ "prefer": "yes",
+ "entry": 12,
+ "seed0": 910097
+}

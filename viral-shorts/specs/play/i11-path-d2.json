@@ -1,0 +1,20 @@
+{
+ "id": "i11-path-d2",
+ "idea": "path",
+ "series": "Memory Path",
+ "format": "memory-path",
+ "engine": "play",
+ "account": "play",
+ "day": 2,
+ "title": "A, B, C Or D?",
+ "caption": "Remember the path 🧠 then pick A, B, C or D. Comment your score 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 310194
+}

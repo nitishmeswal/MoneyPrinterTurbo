@@ -1,0 +1,45 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d05-goldfish-memory\\audio\\vo\\beat_01.mp3",
+   "duration": 3.864
+  },
+  {
+   "id": 2,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d05-goldfish-memory\\audio\\vo\\beat_02.mp3",
+   "duration": 7.032
+  },
+  {
+   "id": 3,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d05-goldfish-memory\\audio\\vo\\beat_03.mp3",
+   "duration": 6.144
+  },
+  {
+   "id": 4,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d05-goldfish-memory\\audio\\vo\\beat_04.mp3",
+   "duration": 9.432
+  },
+  {
+   "id": 5,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d05-goldfish-memory\\audio\\vo\\beat_05.mp3",
+   "duration": 6.696
+  },
+  {
+   "id": 6,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d05-goldfish-memory\\audio\\vo\\beat_06.mp3",
+   "duration": 5.688
+  },
+  {
+   "id": 7,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d05-goldfish-memory\\audio\\vo\\beat_07.mp3",
+   "duration": 6.504
+  },
+  {
+   "id": 8,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\tbt\\eps\\d05-goldfish-memory\\audio\\vo\\beat_08.mp3",
+   "duration": 2.184
+  }
+ ],
+ "total": 47.54
+}

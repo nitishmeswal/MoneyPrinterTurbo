@@ -1,0 +1,20 @@
+{
+ "id": "p12-standing-d5",
+ "idea": "standing",
+ "series": "Last Ball Standing",
+ "format": "last-standing",
+ "engine": "mech",
+ "account": "mech",
+ "day": 5,
+ "title": "Survive The Hammer?",
+ "caption": "The hammer keeps spinning 🔨 Which colour is the last one standing? Pick yours 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 820485
+}

@@ -1,0 +1,40 @@
+{
+ "id": "d21-stop-green",
+ "idea": "stop-on-green",
+ "variant": 5,
+ "format": "stop-green",
+ "title": "Can You Beat Round 5?",
+ "rounds": [
+  [
+   0.7,
+   24
+  ],
+  [
+   1.05,
+   17
+  ],
+  [
+   1.5,
+   11
+  ],
+  [
+   2.0,
+   7
+  ],
+  [
+   2.6,
+   4
+  ]
+ ],
+ "account": "reflex-lab",
+ "engine": "reflex",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 167001,
+ "day": 5
+}

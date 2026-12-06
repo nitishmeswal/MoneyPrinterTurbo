@@ -1,0 +1,234 @@
+TITLE Five
+NUM 8
+
+# ---------------------------------------------------------------- art
+BG freezer: the inside of a big industrial walk-in freezer with frost on everything, metal shelves of frozen meat and boxes, hanging plastic strip curtains, a single caged bulb, icicles, a heavy steel door
+BG backstage: a cluttered TV studio backstage corridor with cables taped to the floor, flight cases, a rail of costumes, a fire exit sign shape, a monitor on a stand, a stack of chairs
+INS twojars: a kitchen shelf with olive oil bottles and two large glass pickling jars of pale blue liquid side by side, each holding a man's head, one stubbly and tired, one smug with slicked hair
+INS mem_dad: a 1990s hospital ward at night, a young man in a chef's jacket sitting beside his old father in a hospital bed, holding his hand, a vending machine coffee on the side
+
+GUEST brenda | en-GB-LibbyNeural | +2% | +6Hz | a round cheerful woman of sixty from Stoke with a curly grey perm, a lilac fleece, big glasses and a handbag, waving
+GUEST kez | en-GB-MaisieNeural | +14% | +0Hz | a stressed young TV floor manager with a headset, a clipboard and a black hoodie
+
+# ---------------------------------------------------------------- script
+@ studio happy
++ julian@0.35 five@0.65
+julian/explain: Good evening, Britain! Food is love! Eat it! And tonight, for the first time ever, I've brought my twin!
+five: Evening, Britain. I'm the good-looking one.
+[sfx applause]
+julian: He's not really my twin, he's my... cousin. From Canada.
+five/explain: We're making a dish called "Twins". It's two lamb shanks that look identical, but one of them's been in the oven longer, and it's a bit leathery and orange.
+julian/grump: That's very funny.
+five: Thank you. I've been writing it for three weeks.
+[zine vance and his evil twin | overnight: 16 million. Viewers describe "a strange erotic tension" and "two lamb shanks".]
+[title]
+
+@ kitchen sneaky
++ theo@0.35 trey@0.72
+trey: He's going to do it on the live show.
+theo: Do what?
+trey/explain: Swap. Five told me. Get Julian pissed in the green room. Put him somewhere cold. Go on as him. Nobody notices, because nobody ever looks at Julian, they look at the tan.
+theo: And then what?
+trey: Then he's Julian. He gets the house, the show, the wife, the money, the jar. And you.
+theo: He'd harvest me.
+trey: He'd harvest you for fun, mate. He'd have your knees for a padel tournament.
+theo: So if Julian dies, I'm worse off.
+trey/explain: That's the funny thing about being a spare. Your worst enemy is your life insurance.
+theo: I have to tell him.
+trey: Julian? He won't believe you. He loves Five. Five's the only person who's ever agreed with him who wasn't paid.
+theo: You agree with him.
+trey: I'm paid in fridge time.
+
+@ spareroom tense
++ theo@0.36 poppy@0.7
+poppy: So we let him do it.
+theo: Poppy!
+poppy/explain: What? Five kills Dad, Five becomes Dad. Dad was terrible. Five's terrible but funnier. It's basically an upgrade.
+theo: Five would harvest me.
+poppy: OK, that's a downside.
+theo: And you'd have a dad who isn't even sorry by accident.
+poppy/grump: Dad's never sorry.
+theo: He was sorry once. Fifteen. On the stairs.
+[memory mem_crying 2.8 | NOT YOUR MEMORY]
+poppy: That's not him either. That's the dead one. You keep forgetting.
+theo: I keep hoping.
+poppy/explain: Fine. Plan. You warn him. He doesn't listen. You rescue him. You mess it up. I come and save you both. Same as always.
+theo: That's not a plan, that's a prediction.
+poppy: In this family, darling, that's the same thing.
+
+@ lounge sneaky
++ julian@0.4 theo@0.7
+theo: Julian. Five's going to replace you.
+julian/explain: Don't be jealous, Theo, it's not a good look on my face.
+theo: He told Trey. Tonight. On the live show.
+julian: Trey's a jar.
+theo: Trey's a jar who's heard everything you've ever said in this kitchen.
+julian/grump: That's what worries me about Trey.
+theo: Please. Just don't drink anything he gives you.
+julian/explain: Theo, I've drunk everything everybody's given me for thirty years. I drank a candle at Glastonbury. I'm not going to stop for a jar and a sofa.
+theo: You drank a candle?
+julian: It was a scented one. It said "fig". I thought it was a cocktail.
+
+@ lounge sneaky
++ five@0.4 celeste@0.72
+five/explain: Celeste. Drink?
+celeste: You're Theo with the lights off.
+five: I'm Julian with the lights on. Same equipment. Better software.
+celeste: I've had the equipment, darling. Both versions. It's not the equipment I miss.
+five: Then what do you miss?
+celeste/explain: A man who put vinegar on chips and then apologised to the traffic warden. You've got all his memories, and you'd have nicked her ticket book.
+five: I would. For a laugh.
+celeste: That's why you'll never get past the hallway.
+five/grump: After tomorrow, I'll own the hallway.
+celeste: What's tomorrow?
+five/explain: Nothing. Big show. Wear something nice. Black, ideally. It's slimming at a funeral.
+celeste: Whose funeral?
+five: Figure of speech.
+
+@ backstage tense
++ five@0.4 julian@0.7
+five/explain: Jules. Drink. Before the show. For nerves.
+julian: I don't get nerves.
+five: Then for luck.
+julian: What is it?
+five: It's the Rioja. Notes of blackberry, leather and divorce.
+julian/explain: Ha! That's my line!
+five: I know. I'm you.
+[beat 0.8]
+julian: Five. Do you love me?
+five: Jules, I'd die for you.
+julian: Would you?
+five/explain: Course not. But I'd say it on telly, and that's what counts.
+[sfx thud]
+[beat 1.0]
+five: Kez! Help me get him into the freezer. He's having a lie-down.
+kez: The meat freezer?
+five: It's good for the skin. Everyone in Hollywood does it.
+
+@ freezer tense
++ julian@0.5
+julian: Hello? Hello! Why is it cold? Why is there a lamb looking at me?
+[enter theo@0.15]
+theo: Julian!
+julian/shock: You? What are you doing here?
+theo: Rescuing you.
+[sfx thud]
+[beat 0.8]
+theo/shock: Oh, no. The door.
+julian: Did you just shut us in?
+theo: It's a freezer. It doesn't open from the inside. Why doesn't it open from the inside?
+julian/explain: Because nobody's ever wanted to stay in it, Theo! Brilliant! Great rescue! Ten out of ten! Now we'll both die, and he gets my face, and you get nothing!
+theo: Poppy knows we're here. She'll come.
+julian: Poppy hates me.
+theo: Poppy hates everyone. She's still coming.
+
+@ freezer sad
++ julian@0.6 theo@0.32
+julian: Why did you come?
+theo: Because he'd have done it.
+julian: Done what?
+theo/explain: Let you die. Five. He'd have let you die, and smiled, and done the lamb shanks.
+julian: And you wouldn't?
+theo: I'm the one that's sorry. It's my whole thing. It's the defect.
+[beat 1.0]
+julian: My dad died in a hospital. Ninety-eight. I was thirty. I held his hand and he said, "Don't be like me, son." And I wasn't. I was much, much worse.
+[memory mem_dad 3.2 | NOT YOUR MEMORY]
+theo: I don't have that one.
+julian: It's after your scan. It's only mine.
+theo: What was he like?
+julian/explain: Scared. Of everything. Of dying in a beige hospital with nobody. So I made sure I'd never die. I bought you. I bought Trey. I bought the one before that. I've got a cupboard of me.
+theo: Are you scared now?
+julian: I'm in a freezer with a lamb and a copy of myself who's nicer than me. I'm absolutely shitting it.
+[sfx honk]
+julian/grump: Don't laugh.
+theo: I wasn't.
+julian: You were. You were going to. I'd have laughed.
+[beat 1.2]
+theo: I'm not going to let him have you.
+julian: Why not?
+theo/explain: Because if anybody's going to replace you, it should be someone who'd feel bad about it.
+[sfx thud]
+[enter poppy@0.9]
+poppy: You two look like a pair of fish fingers.
+julian/shock: Poppy! You came!
+poppy: Don't get excited. I came for the sofa.
+trey: And I came for the lamb. Hello, lamb.
+poppy/explain: Five's on the set doing your voice. Badly. He just said "jus" like it's a girl's name.
+julian: He's ruining my brand!
+theo: Your brand is ruining your brand.
+julian/grump: Not now, Theo! Somebody give me a coat. And a whisky. And a spare kidney, mine's gone purple.
+
+@ studio chaos
++ five@0.5 brenda@0.85
+five/explain: Good evening, Britain! Food is love! Eat it! Tonight, I'm going to cook something very special, it's called "starting again".
+brenda: That's not him.
+five: Sorry, madam?
+brenda/explain: I've watched him every Sunday for nineteen years. He'd never say "starting again". He'd say "starting a franchise".
+[enter julian@0.12]
+julian/shock: That's not me! I'm me! He put me in a freezer!
+[enter theo@0.28]
+theo: He's telling the truth!
+[sfx applause]
+kez: There's three of them! Why are there three of them? Which one do I mic?
+five/explain: Ladies and gentlemen, this is a stalker. A deranged fan. And his cousin.
+brenda: Prove it. Prove you're Julian.
+julian: How?
+brenda: Be Julian.
+[beat 0.8]
+julian/explain: Brenda. You look like a thumb that's been to a funeral. Your fleece is a cry for help. And your husband didn't leave you for the bowls club. He left you because you talk during the adverts.
+[beat 1.2]
+brenda/shock: That's him! That's my Julian!
+[sfx applause]
+five/shock: No! I can do that too! Brenda, you look like a, a, a lovely, a sort of...
+julian: You can't do it, son. You haven't got the hate. You were grown in nine months. This took me fifty years.
+
+@ backstage tense
++ halloway@0.62 five@0.3
+[red]
+halloway/explain: Oh, Five. Five, Five, Five. You tried to steal the client.
+five: I tried to improve the client.
+halloway: Darling, that's the same thing in my business.
+five/shock: You can't reclaim me. I'm the upgrade!
+halloway: Here's a little secret, sweetheart. There's always an upgrade. Spare Six is already in the tank. He's lovely. He does yoga.
+five: And what happens to me?
+halloway/explain: Well, you've got ten per cent more liver than you need. And Julian's needed a liver since Glastonbury.
+[sfx zap]
+[ins twojars 2.8]
+halloway: Lovely. Lovely jaw.
+
+@ kitchen sneaky
++ julian@0.42 theo@0.72
+julian/explain: Theo. A word.
+theo: Are you going to thank me?
+julian: God, no. Don't be weird. I'm going to give you something.
+theo: What?
+julian: The guest suite. With the minibar. Five doesn't need it any more, he hasn't got a mouth that's attached to anything.
+theo: Really?
+julian/grump: Don't make a thing of it. It's just a room. It's damp. The minibar's mostly Baileys.
+theo: Thank you.
+julian/explain: Don't thank me. If you thank me, I'll have to feel something, and I've got a pig heart, so it'll come out as a honk.
+[sfx honk]
+julian: See? See what you've done?
+
+@ kitchen_night cozy
++ theo@0.35 trey@0.65 fivejar@0.86
+fivejar/grump: This is degrading.
+trey: You get used to it.
+fivejar: How long did it take you?
+trey: Couple of years. Then one day you realise the hummus never judges you.
+fivejar/explain: I had a plan, Trey. I had a whole life. The house, the show, the wife. I was going to cook for the Queen.
+theo: She's dead.
+fivejar: Then I was going to cook at her.
+[beat 1.0]
+theo: How's the liver?
+fivejar/grump: Inside Julian. He's celebrating with a cocktail. He's drinking my liver's housewarming.
+theo: I'm sorry.
+fivejar: Don't. Don't be sorry. You're always sorry. It makes it so much worse.
+trey: That's the conscience, mate. He's got it on loan from all of us.
+theo/explain: Thank you. For not letting me be eaten by you.
+fivejar: I'd have done it beautifully, you know. With a jus.
+trey: Hey, Five. What do you do for fun?
+fivejar: I don't know. I've never been bored.
+trey: Welcome to the shelf.
+[parts THEO, SPARE 4 | kidneys : 1 of 2 | heart : still mine | liver : still mine | Julian : saved, God help us]
+[end]

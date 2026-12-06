@@ -1,0 +1,37 @@
+{
+ "id": "w01-wars-d8",
+ "idea": "wars",
+ "series": "Weapon Wars",
+ "engine": "wars",
+ "account": "wars",
+ "day": 8,
+ "title": "Spin. Fight. Eliminate.",
+ "caption": "Every loser is wiped off the wheel ❌ 7 weapons left. Who's your pick to win it all? 👇",
+ "hashtags": "#dailysensory #weaponwars #pixelart #satisfying #whowins",
+ "a": "plasma-saber",
+ "b": "katana",
+ "alive": [
+  "war-mallet",
+  "katana",
+  "morning-star",
+  "reaper-scythe",
+  "chainsaw",
+  "frost-spear",
+  "plasma-saber"
+ ],
+ "out": [
+  "railgun",
+  "flintlock",
+  "viking-axe",
+  "thunder-hammer",
+  "glitch-sword",
+  "trident",
+  "alien-dagger"
+ ],
+ "seed0": 881048,
+ "result": {
+  "winner": "plasma-saber",
+  "loser": "katana",
+  "seed": 887103
+ }
+}

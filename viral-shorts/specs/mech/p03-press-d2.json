@@ -1,0 +1,20 @@
+{
+ "id": "p03-press-d2",
+ "idea": "press",
+ "series": "Hydraulic Press",
+ "format": "press",
+ "engine": "mech",
+ "account": "mech",
+ "day": 2,
+ "title": "Press vs Rubber Ball",
+ "caption": "The press goes down to 50 tons 🗜️ Will it survive? YES or NO 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 730194
+}

@@ -1,0 +1,46 @@
+{
+ "title": "WHERE YOUR MEMORY LIVES",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "e10",
+ "kind": "flayel",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Flayel architecture (MCP context): browser holds no config, keys or tokens and talks only to its own origin (BFF, httpOnly cookies, X-Flayel-BFF secret); the API is the only thing with database credentials; Postgres RLS on every table; the bird has its own session; a device = one auth session (WhatsApp-style list); an IDE = a personal MCP token.",
+ "hot": [
+  "browser",
+  "keys",
+  "yours",
+  "token",
+  "locked"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Your project memory is your edge. So where does it actually live?"
+  },
+  {
+   "id": 2,
+   "narration": "Not in your browser. Flayel's web app holds no keys, no tokens and no config."
+  },
+  {
+   "id": 3,
+   "narration": "It only talks to its own server, which keeps your session in a sealed cookie."
+  },
+  {
+   "id": 4,
+   "narration": "Only Flayel's API can touch the database. And every table checks, row by row, that the data is yours."
+  },
+  {
+   "id": 5,
+   "narration": "The bird gets its own session, every device shows up in one list, and every IDE gets its own token."
+  },
+  {
+   "id": 6,
+   "narration": "Memory you can trust, because it's locked where it lives."
+  }
+ ]
+}

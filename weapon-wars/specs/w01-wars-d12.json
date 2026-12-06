@@ -1,0 +1,37 @@
+{
+ "id": "w01-wars-d12",
+ "idea": "wars",
+ "series": "Weapon Wars",
+ "engine": "wars",
+ "account": "wars",
+ "day": 12,
+ "title": "Final 3. Who Goes Out?",
+ "caption": "Every loser is wiped off the wheel ❌ 3 weapons left. Who's your pick to win it all? 👇",
+ "hashtags": "#dailysensory #weaponwars #pixelart #satisfying #whowins",
+ "a": "reaper-scythe",
+ "b": "morning-star",
+ "alive": [
+  "morning-star",
+  "reaper-scythe",
+  "plasma-saber"
+ ],
+ "out": [
+  "railgun",
+  "flintlock",
+  "viking-axe",
+  "thunder-hammer",
+  "glitch-sword",
+  "trident",
+  "alien-dagger",
+  "katana",
+  "chainsaw",
+  "war-mallet",
+  "frost-spear"
+ ],
+ "seed0": 881572,
+ "result": {
+  "winner": "morning-star",
+  "loser": "reaper-scythe",
+  "seed": 887108
+ }
+}

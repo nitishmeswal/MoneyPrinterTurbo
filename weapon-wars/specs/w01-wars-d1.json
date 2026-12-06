@@ -1,0 +1,36 @@
+{
+ "id": "w01-wars-d1",
+ "idea": "wars",
+ "series": "Weapon Wars",
+ "engine": "wars",
+ "account": "wars",
+ "day": 1,
+ "title": "14 Weapons. Only 1 Survives.",
+ "caption": "Every loser is wiped off the wheel ❌ 14 weapons left. Who's your pick to win it all? 👇",
+ "hashtags": "#dailysensory #weaponwars #pixelart #satisfying #whowins",
+ "a": "morning-star",
+ "b": "railgun",
+ "alive": [
+  "viking-axe",
+  "war-mallet",
+  "katana",
+  "morning-star",
+  "trident",
+  "reaper-scythe",
+  "chainsaw",
+  "flintlock",
+  "frost-spear",
+  "thunder-hammer",
+  "plasma-saber",
+  "alien-dagger",
+  "glitch-sword",
+  "railgun"
+ ],
+ "out": [],
+ "seed0": 880131,
+ "result": {
+  "winner": "morning-star",
+  "loser": "railgun",
+  "seed": 886013
+ }
+}

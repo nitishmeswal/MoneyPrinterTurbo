@@ -53,7 +53,8 @@ export type Spec = {
   [k: string]: unknown;
 };
 
-export const lookOf = (spec: Spec): Look => LOOKS[spec.account] ?? LOOKS['ball-arena'];
+// a spec can re-theme its account look (spec.look = {bg, bg2, glow, accent, track, needle, ...})
+export const lookOf = (spec: Spec): Look => ({ ...(LOOKS[spec.account] ?? LOOKS['ball-arena']), ...((spec.look as Partial<Look>) ?? {}) });
 
 // ------------------------------------------------------------------ frame
 

@@ -1,0 +1,50 @@
+{
+ "title": "YOUR IDE READS IT",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "e06",
+ "kind": "flayel",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Flayel MCP tools (live 2026-11-28): list_projects, get_project_context, list_drafts, get_draft, check_inbox (items dropped onto the IDE from Flayel), log_session. An IDE = a personal MCP token (MCP decisions). This series was planned by reading Flayel through that MCP. Founder quote: 'Drag and drop my idea to the IDE and make it start working.'",
+ "hot": [
+  "MCP",
+  "token",
+  "session",
+  "IDE",
+  "read"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "This video series was planned by an AI that read one founder's Flayel."
+  },
+  {
+   "id": 2,
+   "narration": "No intro call. No fifteen-minute context dump. It just read."
+  },
+  {
+   "id": 3,
+   "narration": "Flayel speaks MCP, the standard way AI tools plug into outside data."
+  },
+  {
+   "id": 4,
+   "narration": "Connect your IDE once with a personal token, and Claude Code or Cursor can list your projects, read their context, and open your draft ideas."
+  },
+  {
+   "id": 5,
+   "narration": "Drop an idea from your phone, and it shows up in the IDE's inbox."
+  },
+  {
+   "id": 6,
+   "narration": "When the work is done, the AI logs the session back into Flayel."
+  },
+  {
+   "id": 7,
+   "narration": "So the next tool starts exactly where the last one stopped."
+  }
+ ]
+}

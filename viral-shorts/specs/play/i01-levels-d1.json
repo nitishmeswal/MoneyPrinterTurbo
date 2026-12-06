@@ -1,0 +1,20 @@
+{
+ "id": "i01-levels-d1",
+ "idea": "levels",
+ "series": "Stop On Green: 10 Levels",
+ "format": "levels",
+ "engine": "play",
+ "account": "play",
+ "day": 1,
+ "title": "Can You Reach Level 10?",
+ "caption": "Pause on green ⏸️ Every level is faster and the zone gets smaller. What level did you reach? 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 210097
+}

@@ -1,0 +1,20 @@
+{
+  "name": "English",
+  "whisper_lang": "en",
+  "free_prompt": "Talk about anything: what you did today, something that annoyed you, a tip you swear by, a thing you're excited about. Keep going for at least a minute. Pauses and laughs are good.",
+  "passage": {
+    "text": "Okay so, real talk. I tried waking up at five a.m. for a whole week, and honestly? Day one, I felt like a genius. Day two, I was still kind of okay. By Thursday I was eating cereal at midnight, wondering why I do this to myself. But here's the thing nobody tells you: it was never about the alarm. It was about what I did in the first twenty minutes. No phone, no emails, just water, a quick walk, and one thing I actually wanted to do. That's it. That's the whole secret. Would I do it again? Probably. Would I recommend it? Ask me next month. Anyway, if you've ever tried this, tell me in the comments, because I genuinely want to know if it's just me. Quick question though: why is coffee so expensive now?"
+  },
+  "lines": [
+    {"emotion": "excited", "text": "No way. No way! This actually worked!"},
+    {"emotion": "deadpan", "text": "Yeah. That went exactly as badly as I expected."},
+    {"emotion": "quiet, close", "text": "Okay, I'm going to tell you something I've never said on here."},
+    {"emotion": "curious question", "text": "Wait, have you ever noticed this?"},
+    {"emotion": "laughing", "text": "I can't, I genuinely can't, this is so stupid."},
+    {"emotion": "confident", "text": "Here's exactly how to do it, step by step."},
+    {"emotion": "annoyed", "text": "Why does this keep happening to me every single time?"},
+    {"emotion": "warm", "text": "Thank you, seriously. You guys are the best."},
+    {"emotion": "fast hook", "text": "Stop scrolling, you need to see this."},
+    {"emotion": "slow, thinking", "text": "Hmm... actually, let me think about that again."}
+  ]
+}

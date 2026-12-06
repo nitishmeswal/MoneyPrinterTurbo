@@ -1,0 +1,40 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\p01-match-match\\audio\\vo\\beat_01.mp3",
+   "duration": 4.224
+  },
+  {
+   "id": 2,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\p01-match-match\\audio\\vo\\beat_02.mp3",
+   "duration": 3.48
+  },
+  {
+   "id": 3,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\p01-match-match\\audio\\vo\\beat_03.mp3",
+   "duration": 8.784
+  },
+  {
+   "id": 4,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\p01-match-match\\audio\\vo\\beat_04.mp3",
+   "duration": 6.048
+  },
+  {
+   "id": 5,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\p01-match-match\\audio\\vo\\beat_05.mp3",
+   "duration": 5.688
+  },
+  {
+   "id": 6,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\p01-match-match\\audio\\vo\\beat_06.mp3",
+   "duration": 5.496
+  },
+  {
+   "id": 7,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\p01-match-match\\audio\\vo\\beat_07.mp3",
+   "duration": 2.568
+  }
+ ],
+ "total": 36.29
+}

@@ -1,0 +1,20 @@
+{
+ "id": "i05-gauge-d4",
+ "idea": "gauge",
+ "series": "Pressure Test",
+ "format": "gauge",
+ "engine": "play",
+ "account": "play",
+ "day": 4,
+ "title": "One Frame From Boom",
+ "caption": "Pause in the MAX band or the boiler blows 💥 Which round did you save? 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 250388
+}

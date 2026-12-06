@@ -1,0 +1,32 @@
+{
+ "name": "app-overview",
+ "frames": 69,
+ "seconds": 6.834285020828247,
+ "size": null,
+ "events": [
+  {
+   "t": 0.91,
+   "type": "move",
+   "x": 610.0390625,
+   "y": 207.5
+  },
+  {
+   "t": 2.135,
+   "type": "move",
+   "x": 331,
+   "y": 333.75
+  },
+  {
+   "t": 2.665,
+   "type": "click",
+   "x": 331,
+   "y": 333.75,
+   "label": "copy-context"
+  },
+  {
+   "t": 2.774,
+   "type": "mark",
+   "label": "copied"
+  }
+ ]
+}

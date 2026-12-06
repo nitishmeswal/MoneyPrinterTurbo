@@ -1,0 +1,55 @@
+{
+ "title": "671 BILLION, BUT ONLY 37 AT A TIME",
+ "series": "TOKEN BY TOKEN",
+ "day": 18,
+ "level": 3,
+ "format": "UNDER THE HOOD",
+ "fmt": "H",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "DeepSeek-V3 technical report (Dec 2024): 671B total, 37B activated per token. MoE models: Mixtral, DeepSeek-V3, Qwen3 MoE, Llama 4.",
+ "hot": [
+  "six",
+  "thirty-seven",
+  "experts.",
+  "experts",
+  "router",
+  "idle",
+  "memory.",
+  "brain"
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "DeepSeek V3 has six hundred seventy-one billion parameters. But for each token, it only uses thirty-seven billion. How?"
+  },
+  {
+   "id": 2,
+   "narration": "Mixture of experts. Instead of one giant feed-forward block, each layer has many smaller ones, called experts."
+  },
+  {
+   "id": 3,
+   "narration": "A tiny router looks at each token and sends it to just a few experts. Like a switchboard operator patching your call through."
+  },
+  {
+   "id": 4,
+   "narration": "Every other expert sits idle for that token. So you get the knowledge of a huge model, with the compute of a much smaller one."
+  },
+  {
+   "id": 5,
+   "narration": "And the experts aren't neat specialists, like the math one or the French one. They split the work in ways humans can barely read."
+  },
+  {
+   "id": 6,
+   "narration": "The catch: every expert still has to sit in memory. Cheap to run per token, heavy to host."
+  },
+  {
+   "id": 7,
+   "narration": "That's why so many frontier open models are mixtures of experts. More brain, per unit of compute."
+  },
+  {
+   "id": 8,
+   "narration": "Day nineteen: when AI stops talking and starts doing."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "p06-bridge-d2",
+ "idea": "bridge",
+ "series": "Bridge Load Test",
+ "format": "bridge",
+ "engine": "mech",
+ "account": "mech",
+ "day": 2,
+ "title": "When Will It Snap?",
+ "caption": "Balls keep pouring onto the bridge 🌉 Guess how many it takes to break it 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 760194
+}

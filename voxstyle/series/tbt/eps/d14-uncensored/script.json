@@ -1,0 +1,56 @@
+{
+ "title": "WHAT \"UNCENSORED\" AI REALLY MEANS",
+ "series": "TOKEN BY TOKEN",
+ "day": 14,
+ "level": 2,
+ "format": "EXPLAINED",
+ "fmt": "E",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "facts": "Arditi et al. 2024, 'Refusal in Language Models Is Mediated by a Single Direction'. Abliteration = orthogonalise weights against that direction. Heretic automates it; our model's name includes 'heretic'. Our test: no better at real work (voxstyle director 0/4), and an asked-for profane line came out clean.",
+ "hot": [
+  "uncensored.",
+  "refuse",
+  "single",
+  "direction",
+  "arrow.",
+  "Abliteration",
+  "heretic",
+  "smarter,",
+  "you."
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Some AI models online are labelled uncensored. I downloaded one. Here's what's actually going on inside."
+  },
+  {
+   "id": 2,
+   "narration": "Normal models are trained to refuse some requests. That refusal is learned, like everything else."
+  },
+  {
+   "id": 3,
+   "narration": "In 2024, researchers found something wild. In many models, refusing is controlled mostly by a single direction in the model's internal signals. One arrow."
+  },
+  {
+   "id": 4,
+   "narration": "Abliteration finds that arrow, then edits the weights so the model can't point that way anymore. No retraining needed."
+  },
+  {
+   "id": 5,
+   "narration": "Tools like Heretic do it automatically. The model I ran literally has heretic in its name."
+  },
+  {
+   "id": 6,
+   "narration": "But here's what people miss. It removes the refusals, not the limits. It learns nothing new. It isn't smarter, and the edit can make it a little worse."
+  },
+  {
+   "id": 7,
+   "narration": "My test? It was no better at real work. I even asked it for a profane line. It wasn't profane."
+  },
+  {
+   "id": 8,
+   "narration": "Uncensored means no guardrails. So the guardrail is you. Day fifteen: local versus paid AI."
+  }
+ ]
+}

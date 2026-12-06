@@ -1,0 +1,45 @@
+{
+ "title": "ALMOST RIGHT",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "w03",
+ "kind": "pain",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Stack Overflow 2025 survey: 66% say their biggest AI frustration is solutions that are 'almost right, but not quite'; 46% distrust AI accuracy (up from 31%), 3% highly trust; 49,000+ responses, 177 countries.",
+ "hot": [
+  "almost",
+  "distrust",
+  "guess",
+  "guesses"
+ ],
+ "project": null,
+ "score": null,
+ "src": "Stack Overflow Developer Survey 2025 (49,000+ developers)",
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Sixty-six percent of developers say their biggest AI frustration is answers that are almost right, but not quite."
+  },
+  {
+   "id": 2,
+   "narration": "That's the 2025 Stack Overflow survey. Forty-nine thousand developers."
+  },
+  {
+   "id": 3,
+   "narration": "And trust is falling. Forty-six percent now distrust AI accuracy. Only three percent highly trust it."
+  },
+  {
+   "id": 4,
+   "narration": "Almost right often means the AI had to guess what it didn't know about your project."
+  },
+  {
+   "id": 5,
+   "narration": "Flayel fills that in. Your decisions, your constraints, your stack."
+  },
+  {
+   "id": 6,
+   "narration": "Fewer guesses. Fewer almost-rights."
+  }
+ ]
+}

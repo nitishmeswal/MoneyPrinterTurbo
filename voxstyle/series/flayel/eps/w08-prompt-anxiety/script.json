@@ -1,0 +1,45 @@
+{
+ "title": "PROMPT ANXIETY",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "w08",
+ "kind": "pain",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Hostinger Oct 2026, 1,002 U.S. AI users: 67% experience prompt anxiety; more than 1 in 4 say writing the right prompt takes longer than doing the task; rewriters lose ~16 h/year.",
+ "hot": [
+  "anxiety",
+  "longer",
+  "half",
+  "question"
+ ],
+ "project": null,
+ "score": null,
+ "src": "Hostinger survey (Oct 2026), 1,002 U.S. AI users",
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Sixty-seven percent of AI users say they get prompt anxiety."
+  },
+  {
+   "id": 2,
+   "narration": "More than one in four say writing the right prompt takes longer than doing the task itself."
+  },
+  {
+   "id": 3,
+   "narration": "That's a 2026 Hostinger survey of a thousand AI users."
+  },
+  {
+   "id": 4,
+   "narration": "Half of a good prompt is context. Who you are, what you're building, what you've decided."
+  },
+  {
+   "id": 5,
+   "narration": "Flayel writes that half for you, every time."
+  },
+  {
+   "id": 6,
+   "narration": "You just ask the question."
+  }
+ ]
+}

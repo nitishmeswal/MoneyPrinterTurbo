@@ -1,0 +1,20 @@
+{
+ "id": "p16-trapdoor-d1",
+ "idea": "trapdoor",
+ "series": "Trapdoor Lottery",
+ "format": "trapdoor",
+ "engine": "mech",
+ "account": "mech",
+ "day": 1,
+ "title": "How Many Are Left?",
+ "caption": "Every few seconds a trapdoor opens 🕳️ How many are left at the end? Guess 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 860097
+}

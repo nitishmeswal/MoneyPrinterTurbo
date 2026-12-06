@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\engine\render.py", line 88, in <module>
+    main()
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\engine\render.py", line 44, in main
+    f = load(film_dir)
+        ^^^^^^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\engine\render.py", line 22, in load
+    return m.build()
+           ^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 222, in build
+    pearl_imgs = pearls()
+                 ^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 79, in pearls
+    src = still("s083").convert("RGBA")
+          ^^^^^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 73, in still
+    pick = json.load(open(os.path.join(os.path.dirname(RAW), "state.json")))["pick"].get(shot, "a")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\AI\\realdrama-raw\\flayel-raw\\state.json'

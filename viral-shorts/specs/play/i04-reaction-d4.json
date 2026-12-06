@@ -1,0 +1,20 @@
+{
+ "id": "i04-reaction-d4",
+ "idea": "reaction",
+ "series": "Reaction Test",
+ "format": "reaction",
+ "engine": "play",
+ "account": "play",
+ "day": 4,
+ "title": "Faster Than 250 ms?",
+ "caption": "Pause the second it turns GREEN ⚡ Your paused frame shows your time. Comment your ms 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 240388
+}

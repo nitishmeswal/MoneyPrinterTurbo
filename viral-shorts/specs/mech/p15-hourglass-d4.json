@@ -1,0 +1,20 @@
+{
+ "id": "p15-hourglass-d4",
+ "idea": "hourglass",
+ "series": "Hourglass Race",
+ "format": "hourglass",
+ "engine": "mech",
+ "account": "mech",
+ "day": 4,
+ "title": "Which One Wins?",
+ "caption": "Three hourglasses, different necks ⏳ Which one empties first? Pick 1, 2 or 3 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 850388
+}

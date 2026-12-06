@@ -1,0 +1,13 @@
+{
+ "tool": "log_session",
+ "args": {
+  "project_id": "92528895-5f76-4c47-9366-e72de064cd51",
+  "summary": "[BRAIN 2/7 · ARCHITECTURE / RETRACE PATH] Code: MPT2/shows/shaktimaan/film.py is the bible + stage runner (LOOK, PLACE, CAST, CAST_UP for close-ups, VOICE, PHYSICS rules, 17 SHOTS = still text, act text, lines, seconds, fx, sfx); cutfilm.py is the edit (TRIM, MIRROR, hook title, subtitles, score, sfx, end card, master audio chain). Engine reused: MPT2/engine/ltx.py (LTX-2.5 split into stage 1 preview + stage 2 final, content-addressed keys), comfyctl.py (headless ComfyUI under C:\\AI\\mpt2-env, torch cu130 = fused NVFP4, 2.4x faster), realdrama/engine/comfy.py (Z-Image-Turbo stills, Qwen-Image-Edit-2511), realdrama/engine/audio.py (score cues tension/epic/hero + hit/whoosh sfx), MPT2/engine/cut.py helpers, voxstyle look.py fonts. Raw files on the NVMe: C:\\AI\\mpt2-raw\\shaktimaan (cast/, refs/, stills/, preview/, final/, contact sheets, state.json = picks, redo salts, stage-1 keys, Whisper scores and speech spans). Trace: MPT2/runs/shaktimaan/trace.jsonl. Founder's reference photos: MPT2/shows/shaktimaan/refs/. Re-run order (repo .venv python, film.py <cmd>): cast 4 -> pick cast_SHAKTI=d cast_KILVISH=c -> costume -> stills [ids] [cand=xy] -> pick sNN=x -> fix sNN \"instruction\" -> previews -> check -> sheet preview -> redo sNN + previews sNN -> finals -> cut. Every stage skips finished work; same prompt + seed + still = the same take.",
+  "decisions": [
+   "Final picks: s01=f s02=a s03=d s04=a s05=b s06=a s07=a s08=c s09=c s10=c s11=d s12=e (Qwen fix of c) s13=e s14=b s15=e s16=c s17=b; the face pass is switched off for every shot (state.json 'unface').",
+   "Redo salt 1 (new motion seed + re-worded act) on s06 s08 s10 s12 s14 s16; every other shot is its first take.",
+   "Editing a shot's still or act text changes its cache key = a new take; re-render it with redo + previews + finals for that shot only."
+  ],
+  "next_action": "To change one shot: film.py redo sNN; film.py previews sNN; film.py check sNN; film.py finals sNN; film.py cut (cut ~2 min)."
+ }
+}

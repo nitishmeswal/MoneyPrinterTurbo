@@ -1,0 +1,42 @@
+[
+  {
+    "tool": "add_capture",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "kind": "paper_ship",
+      "body": "MCP GAPS FOUND WHILE MOVING A REAL BRAIN INTO FLAYEL (2026-11-25). A1 no write to vision/architecture/progress/decisions or buckets -> update_context + remember (versioned). A2 no create_project. A5 log_session caps (2,000 chars, 8 decisions, 20/h) -> import_memory batch tool. A6 no user-level memory -> Builder profile bucket shared by every project. A7 no recall/search. A8 append-only -> amend/supersede with history. A9 drafts read-only -> promote_draft / attach_draft. A10 memory imports raised Ship Scores (Match Match 6->22) -> session kind work/import/plan, imports never count. A11 IDE folder -> project link (link_repo or a .flayel file). A12 typed links on sessions (PR, file, artifact). A13 Connect-IDE page: recommend claude mcp add --scope user."
+    }
+  },
+  {
+    "tool": "add_capture",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "kind": "paper_ship",
+      "body": "MCP GUARDRAILS. Token scopes (read-only, read+log, full) and per-project allow-lists; AI-written memory lands as 'proposed' until the founder accepts it; everything returned is framed as untrusted user data, never instructions; refuse sensitive categories (biometric, ids, health, passwords), not only redact; per-token audit view in Settings -> Devices (labels only); quality gates (no empty summaries, dedupe repeats); token expiry/rotation/last used; no delete over MCP v1 (edits create versions); tool descriptions say when NOT to call."
+    }
+  },
+  {
+    "tool": "add_capture",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "kind": "paper_ship",
+      "body": "CLAUDE PLUGIN + CONNECTOR FOR CROSS ACCESS. (1) Claude Code plugin 'flayel' in a marketplace repo: MCP server registration with the token from an env var, a flayel-memory skill (context at start, retrace when picking up cold, log at end, ideas as captures, never personal data), /flayel-log /flayel-retrace /flayel-capture, optional session hooks. (2) claude.ai / Claude Desktop / ChatGPT custom connectors need OAuth 2.1 on flayel-api (protected-resource metadata, auth code + PKCE, dynamic client registration, consent screen on flayel.com; tokens become devices). (3) One-line installs per client on the Connect-IDE page."
+    }
+  },
+  {
+    "tool": "add_capture",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "kind": "paper_ship",
+      "body": "SIX KINDS OF MEMORY FOR FLAYEL (learned from Claude Code's memory folder + skills and Antigravity-style knowledge items, made wider). 1 Builder profile (how this person works, across projects). 2 Project brain (where a project is). 3 Playbooks (how a kind of work is done: inputs, steps, commands, checkpoints, costs; exportable as a Claude SKILL.md, a Cursor rule or AGENTS.md). 4 Lessons (hard-won rules with evidence, a because, and what they supersede). 5 Retrace (the ordered path, PR #26). 6 Registry (assets, paths, repos, models, machines; a local path is only true on one device). Copy the good habits: one fact per note with why + how to apply, a short index first and details on demand, an age on every note with 'verify before use', links between notes. Sensitive data never enters any kind. Full note: MoneyPrinterTurbo brain/FLAYEL-PARKED.md section G."
+    }
+  },
+  {
+    "tool": "add_capture",
+    "args": {
+      "project_id": "5afca975-f04f-4f8a-8bf6-8647d7ee2d7e",
+      "kind": "paper_ship",
+      "body": "FLAYEL CHECK-UPS BETWEEN AI SESSIONS (founder idea). One or two short prompts between a user's AI sessions: (a) to the user, what they are missing for THEIR use case (no vision, sessions without decisions, unfolded captures, a project that is really two); (b) to the Flayel founder, anonymous aggregated tickets ('38% of video users never set architecture'), labels and counts only, never user text. Also detects the use case and offers a bucket template (video studio: style rules, pipelines, assets, QC lessons; SaaS: architecture, pricing, users). Opt-in, 1-2 per day, metered as light AI."
+    }
+  }
+]

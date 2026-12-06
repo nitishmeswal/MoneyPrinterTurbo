@@ -1,0 +1,22 @@
+{
+ "id": "s01-spin-d3",
+ "idea": "spin",
+ "series": "Perfect Frame",
+ "format": "spin",
+ "engine": "spin",
+ "account": "play",
+ "day": 3,
+ "title": "Pause On The Perfect Frame",
+ "caption": "Pause when all 4 rings line up 🌀 It gets faster every 5 seconds and only ONE frame per speed is perfect. What speed did you catch Bombardiro Crocodilo on? 👇",
+ "hashtags": "#dailysensory #italianbrainrot #brainrot #pausechallenge #challenge",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "image": "bombardiro",
+ "character": "Bombardiro Crocodilo",
+ "seed0": 950291
+}

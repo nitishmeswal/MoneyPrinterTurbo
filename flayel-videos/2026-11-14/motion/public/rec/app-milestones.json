@@ -1,0 +1,44 @@
+{
+ "name": "app-milestones",
+ "frames": 224,
+ "seconds": 7.2064049243927,
+ "size": null,
+ "events": [
+  {
+   "t": 0.811,
+   "type": "move",
+   "x": 520,
+   "y": 259
+  },
+  {
+   "t": 1.34,
+   "type": "click",
+   "x": 520,
+   "y": 259,
+   "label": "title"
+  },
+  {
+   "t": 1.421,
+   "type": "type",
+   "text": "20 paying customers"
+  },
+  {
+   "t": 3.027,
+   "type": "move",
+   "x": 405.5,
+   "y": 508
+  },
+  {
+   "t": 3.546,
+   "type": "click",
+   "x": 405.5,
+   "y": 508,
+   "label": "record"
+  },
+  {
+   "t": 3.627,
+   "type": "mark",
+   "label": "recorded"
+  }
+ ]
+}

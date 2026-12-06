@@ -1,0 +1,56 @@
+{
+ "id": "d24-stop-green",
+ "idea": "stop-on-green",
+ "variant": 8,
+ "format": "stop-green",
+ "title": "Can You Beat All 7?",
+ "rounds": [
+  [
+   1.4,
+   17
+  ],
+  [
+   1.85,
+   12
+  ],
+  [
+   2.3,
+   9
+  ],
+  [
+   2.8,
+   6
+  ],
+  [
+   3.3,
+   4
+  ],
+  [
+   3.8,
+   3
+  ],
+  [
+   4.4,
+   2
+  ]
+ ],
+ "look": {
+  "bg": "#050506",
+  "bg2": "#1A0B26",
+  "glow": "rgba(255,138,28,0.10)",
+  "accent": "#FF8A1C",
+  "needle": "#FF8A1C",
+  "track": "rgba(130,60,210,0.85)"
+ },
+ "account": "reflex-lab",
+ "engine": "reflex",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 172001,
+ "day": 10
+}

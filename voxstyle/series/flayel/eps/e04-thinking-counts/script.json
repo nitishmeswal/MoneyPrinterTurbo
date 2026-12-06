@@ -1,0 +1,51 @@
+{
+ "title": "THINKING COUNTS",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "e04",
+ "kind": "flayel",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "flayel-api routes/captures.py: captures = 'a thought on a walk, a decision made in a call, a feature shipped on paper'; 'Thinking without shipping still counts: a project whose founder keeps capturing stays fresh, and the Crown turns paper ships into first steps.'",
+ "hot": [
+  "captures",
+  "paper",
+  "ships",
+  "Crown",
+  "fresh",
+  "counts"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Most of your building happens when you're not building."
+  },
+  {
+   "id": 2,
+   "narration": "A thought on a walk. A decision in a call. A feature you shipped, but only on paper."
+  },
+  {
+   "id": 3,
+   "narration": "Flayel calls those captures. Thoughts, and paper ships."
+  },
+  {
+   "id": 4,
+   "narration": "Drop one in, in seconds, and it lands in your project's memory instead of a random notes app."
+  },
+  {
+   "id": 5,
+   "narration": "Then the Crown, Flayel's AI cofounder, reads them, and turns paper ships into first steps."
+  },
+  {
+   "id": 6,
+   "narration": "And a project you keep capturing for stays fresh, even on days you don't ship."
+  },
+  {
+   "id": 7,
+   "narration": "Thinking counts. Flayel counts it."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+# Recurring guests and sets, available to every episode.
+GUEST halloran | en-NZ-MitchellNeural | +0% | -10Hz | a short round bald old man with a white moustache, brown cardigan, beige trousers and tartan slippers
+GUEST aide | en-IN-NeerjaNeural | +4% | +0Hz | a small neat office worker with a blank white egg-shaped head and a tiny smile, grey skirt suit, holding a tablet
+GUEST reg | en-GB-ThomasNeural | +2% | +2Hz | a cheerful scruffy middle-aged bin man with stubble, a flat cap, a faded orange boiler suit and fingerless gloves, holding a litter picker
+GUEST pluto | en-US-RogerNeural | +4% | -6Hz | a small round grey-brown dwarf planet character with a furious frowning face, heart-shaped pale patch on its surface, and two tiny angry arms, floating
+GUEST priya | en-IN-NeerjaExpressiveNeural | +4% | +0Hz | a cheerful young British Indian woman baker with a long black plait, a flour-dusted yellow apron over a striped top, rolled-up sleeves and a paper hat
+GUEST caller | en-IE-EmilyNeural | -8% | -12Hz | an elderly woman with white curly hair and a lilac cardigan holding a telephone
+GUEST clerk | en-GB-LibbyNeural | -2% | +6Hz | a bored bank clerk woman with big glasses, a navy uniform with a neck scarf and a name badge
+GUEST brie | en-US-AvaNeural | +6% | +6Hz | a relentlessly cheerful young woman with a huge smile, a bouncy blonde ponytail, a white blazer over a gold top, white trousers, a lanyard and a tablet hugged to her chest
+GUEST crow | en-KE-AsiliaNeural | -6% | -14Hz | a very old dignified female crow with ragged black feathers, one cloudy white eye, a tiny grey knitted shawl and a small walking stick made from a twig
+GUEST gaz | en-AU-WilliamMultilingualNeural | +2% | -10Hz | a huge thuggish seagull with mean yellow eyes, a stolen chip in his beak and a tiny tattoo on one wing
+GUEST judge | en-NG-AbeoNeural | -8% | -12Hz | a stern judge whose whole body is a large grey square tick-box with a severe face, wearing a white curly barrister's wig, tiny arms holding a wooden gavel
+GUEST fineprint | en-US-SteffanNeural | +38% | +0Hz | a tall thin sinister lawyer whose body and suit are made entirely of tiny dense lines of printed text, half-moon glasses, long fingers holding a thick contract

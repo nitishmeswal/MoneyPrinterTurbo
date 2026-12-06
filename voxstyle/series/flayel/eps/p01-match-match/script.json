@@ -1,0 +1,49 @@
+{
+ "title": "MATCH MATCH",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "p01",
+ "kind": "project",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Match Match = the video studio brain (Flayel sessions 2026-11-25). realdrama/CLAUDE.md: RTX 5070 12 GB, Z-Image stills, LTX-2.5 video + dialogue audio in one pass, Whisper checks every clip; POWER LEVEL: 4 ep02 = 9:58; studio viewer (studio/view.cmd). Next action from Flayel.",
+ "hot": [
+  "studio",
+  "Whisper",
+  "viewer",
+  "one"
+ ],
+ "project": "Match Match",
+ "score": 28,
+ "src": null,
+ "stage": "building",
+ "beats": [
+  {
+   "id": 1,
+   "narration": "What if a whole AI film studio ran on one gaming PC?"
+  },
+  {
+   "id": 2,
+   "narration": "That's Match Match, tracked in Flayel at Ship Score twenty-eight."
+  },
+  {
+   "id": 3,
+   "narration": "One twelve-gigabyte graphics card. Stills from Z-Image. The video and the actors' voices from LTX two point five, in one pass."
+  },
+  {
+   "id": 4,
+   "narration": "Whisper transcribes every clip and checks it against the script. Bad takes get rendered again."
+  },
+  {
+   "id": 5,
+   "narration": "Its first show is POWER LEVEL: 4, a ten-minute AI drama, cut into shorts."
+  },
+  {
+   "id": 6,
+   "narration": "A live studio viewer shows every stage, so the founder approves instead of asking."
+  },
+  {
+   "id": 7,
+   "narration": "Next step in Flayel: web series two."
+  }
+ ]
+}

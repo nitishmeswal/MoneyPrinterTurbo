@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\engine\render.py", line 88, in <module>
+    main()
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\engine\render.py", line 44, in main
+    f = load(film_dir)
+        ^^^^^^^^^^^^^^
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\engine\render.py", line 21, in load
+    spec.loader.exec_module(m)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\nitis\Desktop\MoneyPrinterTurbo\voxstyle\films\flayel-v2-local\film.py", line 245
+    f.add(Layer(cut("jade", height=800), 1530
+               ^
+SyntaxError: '(' was never closed

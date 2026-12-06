@@ -1,0 +1,193 @@
+TITLE Master Copy
+NUM 9
+
+# ---------------------------------------------------------------- art
+BG pub: an old dark London pub with a long wooden bar, brass beer pumps, a dartboard, red velvet stools, a fruit machine glowing in the corner, a fireplace, horse brasses on the beams
+BG office: a gaudy agent's office with gold discs and signed celebrity photos on every wall, a huge glass desk, a white leather sofa, a fake palm tree, a view of Soho rooftops
+BG cemetery: a London cemetery in grey drizzle with crooked old headstones, ivy, a dark yew tree, a gravel path and a fresh bunch of supermarket flowers on one grave
+INS barcode: an extreme close-up of a small faded black barcode tattoo on the side of a man's neck, hidden under thick orange fake tan, a cotton pad wiping the tan away
+INS photo1999: a faded 1999 instant photograph pinned to a corkboard, two identical young men side by side, one healthy in a chef's jacket, one pale in a hospital gown and bandages
+INS mem_crash: a motorbike lying on its side on a wet black road at night in the rain, its headlight still on, a dropped bunch of flowers on the tarmac, 1999
+
+# ---------------------------------------------------------------- script
+@ recovery happy
++ julian@0.45 halloway@0.75
+julian/explain: New liver! Ten per cent more! It's like moving into a bigger flat! I can feel all the extra room!
+halloway: Lovely. Lovely liver. Now, routine bloods, darling, and then a quick scan for the paperwork.
+julian: Scan what?
+halloway: Your barcode. For the transplant register.
+julian/grump: I haven't got a barcode. I'm the Original.
+halloway/explain: Mm. Hold still.
+[ins barcode 2.6]
+[sfx beep]
+halloway: Julian Vance. Spare One. Decanted June nineteen ninety-nine. List price, eight thousand pounds.
+[beat 1.2]
+julian/shock: Eight thousand?
+halloway: Nineteen ninety-nine prices, darling. Everything was cheaper. Phones were the size of a shoe.
+julian/shock: Spare One? Spare? Spare of who?
+halloway: Oh. Oh, dear. Nobody told you.
+[title]
+
+@ kitchen chaos
++ julian@0.45 theo@0.15 celeste@0.7 trey@0.86 fivejar@0.96
+julian/shock: I'm a spare! I'm a bloody spare! I've got a barcode! I've been wiping it off with fake tan for twenty-seven years!
+celeste: I did wonder why you tanned your neck.
+julian: You never said!
+celeste/explain: Darling, there were so many other questions.
+trey: So that's why you never do scars.
+julian: Shut up, jar! Shut up! You're a copy of a copy!
+trey: Mate. So are you. Just an earlier copy.
+fivejar: Hang on. So I'm a copy of a copy of a copy of a copy?
+trey: You're basically a rumour, Five.
+fivejar/grump: I was going to cook for royalty.
+celeste: So. Let me get this straight. I married a copy. Then I slept with a copy of the copy. And there's a copy of the copy in a jar next to the olive oil.
+theo: Two jars.
+celeste/explain: I'm basically a library.
+julian/grump: Where's the Original? Who is he? Where's the man I'm a spare of?
+theo: That's like the time I opened the cafe on Holloway Road.
+[memory mem_cafe 3.0 | NOT YOUR MEMORY]
+theo/shock: That's not yours either. Is it? That was him. The real one.
+
+@ office sneaky
++ barry@0.6 julian@0.3
+barry: Mate. Sit down.
+julian: I don't want to sit down, Barry. I've been sitting down for twenty-seven years. In a body I thought was mine.
+barry/explain: Julian Vance. The real one. Twenty-nine. Chef. Little cafe on Holloway Road. Gave soup away to bus drivers. Lovely bloke. Terrible businessman.
+julian: And?
+barry: June ninety-nine. He'd just been offered a telly show. A pilot. He was riding his motorbike home with flowers for his mum.
+[memory mem_crash 3.2 | NOT YOUR MEMORY]
+barry: Wet road. Lorry. Gone.
+julian: And the show?
+barry/explain: The show was booked, mate. Twelve episodes. Sponsorship from a gravy company. Contracts signed. I'd have lost the lot.
+julian: So you grew a new one.
+barry: The Act had just passed. Halloway was a junior then. She had a scan of him from a health check. Six weeks later, you came out of a tank, and I put you on the telly.
+julian/shock: You never told me?
+barry: You never asked who you were, mate. You only ever asked what the ratings were.
+[ins photo1999 2.6]
+julian: Who's that? In the gown?
+barry/explain: That's you. Day two. Next to the photo of him. I had them side by side to check the face. Couldn't tell the difference.
+julian: And Mum?
+barry: Rosemary knew. She knew the minute you walked in. She said, "That's not my boy, Barry. My boy's in the ground." And then she said, "But you've paid for the gravy now, haven't you."
+
+@ cemetery sad
++ julian@0.45 theo@0.72
+julian: "Julian Vance. Nineteen seventy to nineteen ninety-nine. He gave it away." That's the epitaph?
+theo: Rosemary chose it.
+julian/grump: "He gave it away." She's having a go. She's having a go at me from a gravestone.
+theo: I think she meant the soup.
+julian/explain: Everyone thinks I'm going to be buried in Highgate with a view. Turns out I'm already buried in Walthamstow, next to a man called Derek.
+theo: He's not you.
+julian/shock: He's more me than I am! He's got my name, my birthday and a better review!
+[beat 1.0]
+julian: Did he know? That he'd be copied?
+theo: He signed a form at a health check. For a free blood pressure test.
+julian: Twenty-seven years of me, for a free blood pressure test.
+theo: It was high.
+julian/grump: Of course it was. He knew what was coming.
+
+@ lounge sad
++ julian@0.5
+julian: Eight thousand pounds.
+[enter poppy@0.85]
+poppy: Dad.
+julian: Don't. Don't call me that.
+poppy: Then what do I call you?
+julian/explain: Spare One. Lot number one. Eight grand. I'm a fridge, Poppy. I'm the original fridge. I've been running about telling everyone I'm an architect, and I'm the building.
+poppy: So am I real?
+julian: You're real. You were born. Your mum screamed at me for nineteen hours. You're the only real thing I ever made.
+poppy: Then that's something.
+julian/grump: You hate me.
+poppy: I do. But I hate you as a person. Do you understand? I've always hated you as a person. That doesn't change because you've got a barcode.
+[beat 1.0]
+julian: That's the nicest thing you've ever said to me.
+poppy/explain: Don't get used to it. I'm doing a zine. "My Dad Is a Photocopy And So Is Everyone."
+julian: Am I in it?
+poppy: You're the cover.
+[zine my dad is a photocopy | issue nine. everybody is a copy of somebody. most of us are just better at hiding the barcode.]
+
+@ clinic office
++ halloway@0.62 theo@0.3
+theo: You knew.
+halloway/explain: I was twenty-six, darling. A junior. He was my first. You never forget your first. Lovely spleen. Terrible attitude.
+theo: You put a dead man's memories into Julian. Then Julian's memories into Trey. Then into me.
+halloway: Well, they're the same memories. Just less of them each time. Copies lose a bit. Julian lost the kindness. Trey lost the will to live. You lost basil.
+theo: Why basil?
+halloway/explain: Honestly? No idea. Possibly a smudge on the scanner.
+theo: And the memories in my head. The beach. The dog. The cafe. Whose are they?
+halloway: The Original's. Julian the first. The real one.
+theo: Then they're not Julian's either.
+halloway: No, darling. Nobody in that house has ever had a single memory of their own. Except Poppy. And possibly Celeste, though she's tried to drink most of hers.
+[beat 1.0]
+halloway: Oh, and one more thing. You'll want to know. It's a bit awkward.
+theo: What?
+halloway/explain: First copies don't last. Twenty-five years, on average. He's at twenty-seven. He's running on fumes, pig, and a liver from a man called Five.
+theo/shock: He's dying?
+halloway: Everything at once, darling. Very soon. And when it goes, it'll be all of you he needs. Every last bit.
+
+@ lounge sad
++ celeste@0.62 theo@0.3
+celeste: So. I married a photocopy.
+theo: You married someone who meant it at the time.
+celeste/explain: Darling, nobody in that registry office meant anything. The registrar was drunk. The witness was a man we'd met in the chip shop.
+theo: I remember him. Derek.
+celeste/shock: Derek! Christ. I haven't thought about Derek in twenty years.
+theo: He's buried next to the real Julian, apparently.
+celeste: Of course he is. Derek always got the best seat.
+[beat 1.0]
+celeste: Is any of it real, Theo? The chips? The vinegar? The traffic warden?
+theo: The chips were real. You were there. That's the only bit nobody copied.
+celeste/explain: Then I'll keep that. Everything else can go to the dry cleaner's.
+
+@ pub cozy
++ julian@0.35 theo@0.68
+julian/explain: Two pints of bitter, two whiskies, and whatever the strongest thing is that you're legally allowed to set fire to.
+theo: I can't drink.
+julian: Have a pint. I'm going to be using your liver anyway. Might as well break it in.
+theo: That's the nicest thing you've ever said to me.
+julian: Everyone's saying that today. I must be dying.
+theo: You are.
+julian/grump: I know. Halloway rang. She did it in her happy voice.
+[beat 1.0]
+julian: Did he like it? The real one? Being alive?
+theo/explain: He loved it. He liked bus drivers. He liked his mum. He liked soup. He let a dog called Biscuit sleep in his bed.
+julian: I don't remember the dog. You remember a dog I don't remember. I've got his face and his name and his mother, and you've got his dog.
+theo: I can tell you about the dog.
+julian: Go on, then.
+theo/explain: Biscuit was scruffy. One ear up, one ear down. He was scared of the hoover. He ate a whole birthday cake once, with the candles, and he was fine. He was sick on the vicar, but he was fine.
+[beat 1.0]
+julian: Christ. I'd have liked that dog.
+theo: He'd have liked you.
+julian/grump: He wouldn't. Nobody does. I've made sure.
+theo: Why?
+julian/explain: Because I knew. Not in words. But I always knew there was somebody I was supposed to be, and I was the cheap version. So I made the cheap version louder. If you're a fake, Theo, you'd better be a famous one.
+
+@ pub happy
++ julian@0.35 theo@0.68
+julian/explain: Darts?
+theo: I've never played.
+julian: Neither have I. The real one did. Every Friday. I've watched the videos. He was rubbish.
+theo: Then why do you want to play?
+julian: Because I want to be rubbish at something he was rubbish at. It's the closest I'll get to a family resemblance.
+[sfx thud]
+theo: You hit the fruit machine.
+julian/explain: And it paid out! Look! Four pounds twenty! First money I ever won that wasn't for being me!
+theo: That's what Poppy gave me. For emergencies.
+julian: Then it's yours. Take it. Emergency fund. You're going to need it, mate. I'm the emergency.
+
+@ pub sad
++ julian@0.35 theo@0.68
+julian: So I'm not a monster who used to be nice. I'm a photocopy who never was.
+theo: You're a copy who chose.
+julian/shock: That's worse! That's so much worse! You can't say that to a dying man!
+theo: Sorry.
+julian: Don't. You always say sorry. Do you know how annoying it is, to be apologised to by a better version of yourself? It's like being forgiven by a mirror.
+[beat 1.2]
+julian: When I go. You're going to have to be me.
+theo: What?
+julian/explain: Somebody's got to do the show. Pay for the house. Look after Poppy. Take Celeste to the weather awards. There's no one else, Theo. You're the last copy. You're the master copy now.
+theo: I don't want to be you.
+julian: Good. Then you'll be good at it.
+[sfx ding]
+julian: Last orders! Two more! On the spare!
+[zine everyone is a photocopy | issue nine and a half. the original died in 1999 carrying flowers. he was nice. you would have liked him.]
+[end]

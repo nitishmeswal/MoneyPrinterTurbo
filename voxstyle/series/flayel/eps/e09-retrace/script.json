@@ -1,0 +1,49 @@
+{
+ "title": "RETRACE",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "e09",
+ "kind": "flayel",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Flayel last session 2026-11-25 + docs/RETRACE.md (flayel-api PR #26, not merged): retrace = founder's words + context block, then every session and capture oldest-first; next steps: Retrace button (Copy for AI / Rebuild from here), a 'because' on every decision. Shown as IN THE WORKS.",
+ "hot": [
+  "reasons",
+  "Retrace",
+  "because",
+  "rebuild"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "AI work keeps the results, and loses the reasons."
+  },
+  {
+   "id": 2,
+   "narration": "Six weeks later you still have the code, but not why you chose it."
+  },
+  {
+   "id": 3,
+   "narration": "So Flayel is building Retrace."
+  },
+  {
+   "id": 4,
+   "narration": "It replays a project the way you thought it. Your own words first, then every session and every capture, oldest to newest."
+  },
+  {
+   "id": 5,
+   "narration": "Every decision will carry its because."
+  },
+  {
+   "id": 6,
+   "narration": "Hand it to any AI, and it can rebuild from any point, with your reasoning intact."
+  },
+  {
+   "id": 7,
+   "narration": "Results are easy to keep. Retrace keeps the reasons."
+  }
+ ]
+}

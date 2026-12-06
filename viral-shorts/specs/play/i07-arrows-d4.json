@@ -1,0 +1,20 @@
+{
+ "id": "i07-arrows-d4",
+ "idea": "arrows",
+ "series": "Arrow Test",
+ "format": "arrow-stroop",
+ "engine": "play",
+ "account": "play",
+ "day": 4,
+ "title": "Don't Read The Word",
+ "caption": "Say where the ARROW points, not what it says ➡️ Then the rule flips. Comment your score 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 270388
+}

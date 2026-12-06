@@ -1,0 +1,22 @@
+{
+ "id": "s01-spin-d1",
+ "idea": "spin",
+ "series": "Perfect Frame",
+ "format": "spin",
+ "engine": "spin",
+ "account": "play",
+ "day": 1,
+ "title": "Fix Tung Tung Tung Sahur",
+ "caption": "Pause when all 4 rings line up 🌀 It gets faster every 5 seconds and only ONE frame per speed is perfect. What speed did you catch Tung Tung Tung Sahur on? 👇",
+ "hashtags": "#dailysensory #italianbrainrot #brainrot #pausechallenge #challenge",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "image": "tungtung",
+ "character": "Tung Tung Tung Sahur",
+ "seed0": 950097
+}

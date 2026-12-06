@@ -1,0 +1,56 @@
+{
+ "id": "d25-stop-green",
+ "idea": "stop-on-green",
+ "variant": 9,
+ "format": "stop-green",
+ "title": "Only 1% Finish This",
+ "rounds": [
+  [
+   1.5,
+   16
+  ],
+  [
+   1.95,
+   12
+  ],
+  [
+   2.4,
+   8
+  ],
+  [
+   2.9,
+   6
+  ],
+  [
+   3.4,
+   4
+  ],
+  [
+   3.9,
+   3
+  ],
+  [
+   4.5,
+   2
+  ]
+ ],
+ "look": {
+  "bg": "#050506",
+  "bg2": "#1A0B26",
+  "glow": "rgba(255,138,28,0.10)",
+  "accent": "#FF8A1C",
+  "needle": "#FF8A1C",
+  "track": "rgba(130,60,210,0.85)"
+ },
+ "account": "reflex-lab",
+ "engine": "reflex",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 171001,
+ "day": 9
+}

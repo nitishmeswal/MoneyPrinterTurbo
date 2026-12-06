@@ -1,0 +1,36 @@
+GPU mesh test: render AI video clips on your GPU (thanks for helping!)
+====================================================================
+
+What happens
+  Your PC joins a small private test network. While you're away from the PC, it renders
+  short AI video clips (5 s each, LTX-2.5) for my video studio, then sends them back.
+  Every minute of work is signed by your PC and recorded in a public ledger you can check.
+  This is a TEST: you earn test credits, not real money, until payouts are legally set up.
+
+What you need
+  - Windows 10/11, an NVIDIA RTX card with 12 GB or more (an RTX 5070 is ideal)
+  - 32 GB RAM, and about 25 GB free on an SSD (not a hard disk: models load ~400x slower)
+  - ComfyUI for Windows (the portable zip from github.com/comfyanonymous/ComfyUI/releases)
+
+Setup (one time, ~30 min, mostly the 20 GB download)
+  1. Unzip ComfyUI portable to an SSD, e.g. C:\ComfyUI_windows_portable
+  2. Open PowerShell in this folder and run:
+       powershell -ExecutionPolicy Bypass -File setup-host.ps1 -ComfyDir "C:\ComfyUI_windows_portable\ComfyUI"
+     It adds two ComfyUI add-ons, downloads the video model, and writes start-rented-comfyui.bat.
+  3. Double-click start-rented-comfyui.bat and leave its window open.
+     (It is a separate ComfyUI on port 8189 with its own folders: it never touches your own ComfyUI or files.)
+  4. Open GPUScope.exe -> Earn:
+       Network (coordinator): the https:// address I send you
+       ComfyUI: http://127.0.0.1:8189
+     Press "Join network & start". Your GPU first passes a 2-second check that proves it's real.
+
+While it runs
+  - Jobs only start after 10 minutes without mouse/keyboard, and stop the moment you come back.
+  - A job also stops if your GPU reaches 88 C.
+  - The Earn page shows every job, every signed receipt, and what it earned.
+  - To stop: press Stop on the Earn page, or just close start-rented-comfyui.bat.
+
+What a job can and can't do
+  It runs a fixed video workflow in the separate ComfyUI. Encoded prompts are loaded with a safe
+  loader that cannot run code. The job sees only that ComfyUI's own input/output folders.
+  Because this is a friends-only test, jobs come only from me.

@@ -1,0 +1,225 @@
+TITLE Decanted
+NUM 1
+
+# ---------------------------------------------------------------- art
+BG clinic: a basement cloning clinic with a row of tall glass growth tanks full of glowing green liquid, tubes and cables, a steel gurney, white tiles, a cheerful poster of a smiling cartoon kidney on the wall, harsh fluorescent strip lights
+BG kitchen: a huge luxurious modern celebrity kitchen with a marble island, copper pans hanging from a rack, open wooden shelves with jars and olive oil bottles and cookbooks, a range cooker, a wine fridge, tall windows onto a London garden
+BG kitchen_night: the same huge luxurious celebrity kitchen at night, lights off, blue moonlight through tall windows, a glowing wine fridge, copper pans in silhouette, open shelves with jars, a single under-cabinet light
+BG spareroom: a tiny windowless box room under the stairs used as a bedroom, a narrow camp bed, a sloped ceiling, a mop and bucket, a fuse box, a single bare light bulb, boxes of tinned tomatoes stacked to the ceiling
+BG studio: a bright TV cooking show studio set with a fake country kitchen, a big island with a hob, fake windows with fake flowers, studio lights and cameras around the edge, tiered seats of a live audience
+BG theatre: a stark hospital operating theatre with a steel operating table under a huge round surgical lamp, heart monitors, trays of shiny instruments, drip stands, white tiles
+INS jarshelf: a kitchen shelf with olive oil bottles, spice jars, cookbooks and a large glass pickling jar of pale blue liquid holding a sleeping man's head with stubble
+INS wine: a long lavish banquet table with hundreds of glasses of red wine, a huge Christmas tree with gold baubles, cheese boards, spilled wine everywhere
+INS kidney: a single kidney sitting on a silver platter with a sprig of parsley, like a fancy restaurant dish under a spotlight
+INS mem_lasagne: a 1980s terraced house kitchen, a mother in a flowery apron with pears on it making lasagne while a small boy on a stool licks a wooden spoon, warm afternoon light
+INS mem_dog: a small boy hugging a scruffy brown terrier on a grey English beach with waves, a father in a cagoule holding a kite, 1980s
+INS mem_chef: a grim motorway roadside cafe car park at night in the 1990s, rain, a red sign glowing, a steamed-up old hatchback car with its windows completely fogged
+INS mem_crying: a teenage boy in a school uniform crying alone on the stairs of a small house while his parents argue behind a door
+
+# ---------------------------------------------------------------- script
+@ clinic tense
++ halloway@0.62
+[sfx splash]
+[enter theo@0.3]
+halloway/explain: Good morning! Happy birthday! You're twenty-nine.
+theo/shock: Where am I? Why am I wet? Why am I naked?
+halloway: Continuity Clinic. Wet because you've been in a tank for nine months. Naked because I'm a professional.
+theo: Who am I?
+halloway/explain: You're Julian Vance. Well. You're Julian Vance's spare. Batch four. Lovely skin. Lovely spleen.
+theo: A spare what?
+halloway: A spare Julian Vance. Like a tyre, but with a pancreas.
+theo/shock: I remember things. A beach. A dog called Biscuit. I remember losing my virginity in a Little Chef car park.
+[memory mem_chef 3.0 | NOT YOUR MEMORY]
+halloway: That's his. Those are all his. You've got everything up to twenty-nine. After that he stopped getting scanned. He said the machine added years.
+theo: So what happens now?
+halloway/explain: You go home with him and you stay healthy. No smoking. No drinking. No contact sports. No falling in love, it's murder on the heart. And when he breaks something, we take yours.
+theo/shock: Take what?
+halloway: Whatever he's broken. He's very hard on his body. Last spare lasted four years. Mostly as a head.
+theo: And if I say no?
+halloway: You can't. You're inventory. Legally you're a sort of very expensive fridge.
+theo: I don't want to be a fridge.
+halloway: Nobody wants to be a fridge, darling. Fridges just are.
+[sfx beep]
+halloway/explain: Oh, and your testicles are fine. Julian asked. He'd like them kept somewhere cool.
+[zine you are inventory | Spare Parts Act, section 4: a spare may be stored, transported, or lightly used.]
+[title]
+
+@ kitchen happy
++ julian@0.45 barry@0.76
+julian/explain: Food is love. Eat it. No. Food is love! Eat it! Barry, which was better?
+barry: Mate, they're the same.
+julian: The second one had more pain in it. People love a bit of pain in a catchphrase.
+barry/explain: People love you, Jules. Forty years. National treasure. You could punch a nun on the telly and they'd ask what she'd done.
+julian: I did punch a nun. Two thousand and nine. It was a charity boxing thing.
+barry: And the ratings went up.
+[enter halloway@0.12]
+halloway: Delivery for Mr Vance! One spare, slightly damp.
+[enter theo@0.27]
+julian/shock: Oh my God. Barry. Look. It's my face on a stranger.
+barry: Spittin' image. Bit less orange.
+julian/explain: He's gorgeous. Was I that gorgeous? I was, wasn't I? Christ, I'd have slept with me. I did, a few times, in the nineties. Mirrors.
+theo: Hello. I'm Theo.
+julian/grump: You're not Theo. Who told him he was Theo?
+halloway: He chose it in the van. They do that. The last one wanted to be called Gandalf.
+julian: Listen, Theo. You are the most important thing I own. More important than the Aga. Do you know what that means?
+theo: That you love me?
+julian: That you're insured. Celeste! Come and see my backup!
+[enter celeste@0.9]
+celeste/grump: Oh. There are two of you now.
+julian: Isn't it wonderful?
+celeste: It's my worst nightmare with better posture.
+celeste: Does it drink?
+halloway: Absolutely not. Not a drop. He's the clean one.
+celeste/explain: Then I'll have his.
+
+@ kitchen sneaky
++ theo@0.35
+trey: Psst. New boy.
+theo/shock: Who said that?
+trey: Up here. Next to the balsamic.
+[ins jarshelf 2.4]
++ theo@0.35 trey@0.7
+theo/shock: You're a head.
+trey: Well spotted. They said you were the clever one.
+theo: Are you me?
+trey/explain: I'm Three. Spare number three. Call me Trey. Everybody does, except him. He calls me "the jar".
+theo: What happened to the rest of you?
+trey: Liver, two thousand and nineteen. Lungs, the Ibiza years. Heart, a Brit Awards afterparty. He used my knees for a charity fun run. He came fourth.
+theo: And they just left your head?
+trey/explain: He likes having someone to talk to who agrees with him. I'm cheaper than therapy. I go "you're right, Jules," and he puts me in the fridge for a nap.
+theo/shock: That's horrible.
+trey: It's fine. It's cosy in the fridge. I've got a view of the hummus.
+theo: What about one and two?
+trey/grump: Don't ask about one and two.
+theo: What happened to one and two?
+trey: One was perfect. Went in the eighties. Two lost his sense of humour, then everything else. Every copy comes out a bit worse. Two couldn't take a joke. I couldn't take anything.
+theo: So what's wrong with me?
+trey: Give it a week. You'll find out.
+theo: He looks after himself, though? He's a chef. He must eat well.
+trey: Mate. It's Christmas. He's doing a live wine special tonight.
+[ins wine 2.4]
+trey: You've got about four hours of kidney left. Enjoy it. Wee on something nice.
+
+@ spareroom cozy
++ theo@0.36 poppy@0.7
+poppy: So you're the new one.
+theo: Hi! I'm Theo. You're Poppy. I remember you!
+poppy/grump: No, you don't. He got scanned before I was born. You remember a version of my dad with hair on his chest instead of his back.
+theo: Then how do I know your name?
+poppy: It's on my door. In glitter. I was six. I've been meaning to change it to something with a knife in it.
+poppy/explain: I'm doing a zine about you. Issue one. "My dad grew a man in a bucket so he never has to stop drinking."
+theo: That's a bit long for a title.
+poppy: It's a zine. Nobody reads them. That's the point.
+poppy: Can I glue your face onto a horse?
+theo: Why?
+poppy: Art.
+theo/explain: OK. But a nice horse.
+poppy: Uncle Photocopy, you're the only person in this house who's never done anything wrong.
+theo: I've been alive for six hours.
+poppy: Exactly. Make it last.
+theo: Is he a good dad?
+poppy/explain: He came to one parents' evening. He signed the teachers' boobs.
+[zine my dad grew a man in a bucket | issue one. free. please do not tell my dad. tell everyone else.]
+
+@ kitchen cozy
++ theo@0.4 celeste@0.72 trey@0.92
+theo/explain: I made dinner! Lasagne. Like his mum used to make. I remember every step. She had an apron with pears on it, and she'd let me lick the spoon and say, "Don't tell your father."
+[memory mem_lasagne 3.2 | NOT YOUR MEMORY]
+theo: She let him lick the spoon.
+celeste: That woman hasn't let anyone lick anything since nineteen ninety-one.
+celeste/grump: It's lovely. It's lovely, and something's missing.
+theo: Basil. I can't taste basil. I put in loads. Nothing.
+trey/explain: That's your thing, mate. Every copy loses something. You can't taste basil. I couldn't taste anything. The next one won't be able to taste blood.
+celeste: How lovely. A cook who can't taste. You'll fit right in on television.
+theo: Where is everyone? It's Christmas Eve.
+celeste: Poppy's in her room hating us. Julian's live on Channel Four, drinking twelve wines. And I'm here, drinking the thirteenth.
+celeste/explain: We haven't had sex since the Olympics. The London one. He did it during the opening ceremony and stopped to watch the Queen jump out of the helicopter.
+trey: In fairness, that was a good bit.
+celeste: It was the best part of both.
+
+@ studio chaos
++ julian@0.5
+julian/explain: Good evening, Britain! Food is love. Eat it! Tonight, the twelve wines of Christmas! Wine number one, a cheeky Rioja. Notes of blackberry, leather and divorce!
+[sfx pop]
+julian: Wine number four. A Chilean Merlot. Pairs beautifully with a second Chilean Merlot.
+[sfx pop]
+julian/explain: Wine number eight. I've lost the card. Doesn't matter! It's red, it's wet, it's mine.
+barry: Mate! Slow down! You've got four more!
+julian/explain: Barry, I've got a spare! I am the only man in Britain with a backup! Wine number nine is all of them! At once! Out of a vase!
+[sfx applause]
+[sfx thud]
+[beat 1.0]
+barry: Is he breathing? Can somebody check if he's breathing? Not you, love, you're the audience.
+
+@ theatre tense
+[red]
++ theo@0.32 halloway@0.62
+halloway: Right, darling. Deep breath. You'll feel a little scratch and then a large absence.
+theo/shock: Is it going to hurt?
+halloway/explain: Not during. Afterwards, enormously. But you'll get a lovely scar. Julian doesn't do scars, so we put them all on you. You're basically his scrapbook.
+theo: Will he come and see me?
+halloway: He'll be very busy. Recovery's exhausting for a celebrity. So many interviews.
+theo: Can I keep it? In a jar? Like Trey?
+halloway: It'll be inside Julian, darling. That's sort of the point.
+[sfx zap]
+[ins kidney 2.4]
+halloway/explain: Lovely. Lovely kidney.
+[parts THEO, SPARE 4 | kidneys : 1 of 2 | liver : yes | heart : yes | basil : no | Christmas : no]
+
+@ kitchen happy
++ julian@0.45 barry@0.74
+julian/explain: Barry, I've had an idea. A book. "My Kidney and Me: a recovery journey."
+barry: Love it. What did you recover from?
+julian: Adversity.
+barry: You fell asleep in a cheese board on live television.
+julian/explain: I faced death, Barry. I looked death in the eye, and I said, "Not tonight. I've got a spare."
+barry: Can't put that on the cover.
+julian: Fine. "Not tonight." Big letters. My face. Looking out to sea. A single tear. Someone else's.
+[enter theo@0.12]
+theo: Hi. Sorry. Quick question. About my kidney.
+julian/explain: The hero! Barry, this is the lad. Brilliant kidney. Bit floppy. Brilliant.
+theo/explain: I just wondered if maybe you could drink a bit less? Only until I've healed?
+[beat 0.8]
+julian/shock: Barry, did my fridge just give me notes?
+barry: Sounded like notes.
+julian/explain: Theo. Mate. I didn't grow you so I could cut down. I grew you so I'd never have to.
+julian: Now go and lie down. You're leaking on the Aga.
+[exit theo]
+barry: Bit harsh, mate.
+julian/grump: He's me, Barry. You can't be harsh to yourself. Ask any of my therapists. All three of them killed themselves.
+barry: One of them was a hit and run.
+julian: He wasn't looking where he was going. Classic avoidance.
+
+@ kitchen_night sad
++ theo@0.4 trey@0.72
+theo: He's going to use me up.
+trey: Yep.
+theo: All of me?
+trey/explain: In order of fun. Liver first. Then the heart. Lungs, if he gets back on the fags. Eyes, if he ever reads a book. He won't. You'll keep the eyes.
+theo: And then what? A jar?
+trey: If you're lucky. If you're very lucky, a jar with a window.
+theo: Do you have a window?
+trey: I've got the extractor fan. In summer I can hear the garden.
+[beat 1.2]
+theo: I remember the sea. His dad taking him. Biscuit chasing the waves. The kite.
+[memory mem_dog 3.4 | NOT YOUR MEMORY]
+theo: I've got the whole sea in my head, and I've never been.
+trey: That's the bit nobody tells you. You get his past. You don't get a future. You get a waiting room with a really good view.
+theo: That's the saddest thing I've ever heard.
+trey: You're nine months old. Give it time.
+theo: Did he ever cry? I remember him crying. Fifteen, on the stairs.
+[memory mem_crying 3.0 | NOT YOUR MEMORY]
+trey/grump: Not since. He paid a man to cry for him once. For a documentary. Got a BAFTA.
+theo/explain: OK. Then I'm going to have a life. A small one. In the gaps.
+trey: That's the spirit. What's first?
+theo: I'm going to taste basil.
+trey: You can't taste basil.
+theo/explain: Then I'm going to really try.
+[enter julian@0.12]
+julian/explain: Lads! Big news! I'm taking up base jumping!
+theo/shock: What?
+julian: I've got a spare! I'm basically immortal! Food is love! Eat it! Jump off things!
+[exit julian]
+[beat 0.8]
+trey: Well. Lovely knowing your legs.
+[end]

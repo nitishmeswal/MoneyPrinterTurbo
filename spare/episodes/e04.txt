@@ -1,0 +1,226 @@
+TITLE Proof of Life
+NUM 4
+
+# ---------------------------------------------------------------- art
+BG ministry: a grim government office waiting room with rows of bolted plastic chairs, a ticket machine, a long counter with glass screens, beige walls, a dying pot plant, flickering strip lights, a clock
+BG lounge: an enormous expensive white living room with a long cream sofa, a huge abstract painting, a glass coffee table with a bowl of lemons, a giant TV, a drinks trolley, floor-to-ceiling windows onto a garden at night
+INS forms: a gigantic towering mountain of paper forms and folders in a grey office, almost touching the ceiling, with a tiny man in a grey sweatshirt standing at the bottom
+INS tank: a single empty glass growth tank in a dim clinic, drained, with a little puddle of green liquid at the bottom and loose tubes hanging, lonely and sad
+INS mem_birth: a 1970s hospital maternity ward, a tired young mother with big permed hair holding a tiny newborn baby wrapped in a yellow blanket, a bunch of carnations
+
+GUEST pargeter | en-NZ-MitchellNeural | -4% | -6Hz | a grey bald civil servant of sixty in a brown cardigan and a striped tie, reading glasses on his nose, a rubber stamp in his hand, a mug of tea
+BG bank: a stuffy old-fashioned private bank with marble columns, dark wood desks, green banker's lamps, a huge round vault door, a portrait of a man in a powdered wig
+GUEST banker | en-IN-PrabhatNeural | +6% | -4Hz | a slick young private banker in a navy three-piece suit with a pocket square, gelled hair, a fountain pen and a smile that doesn't reach his eyes
+GUEST tank | en-US-AvaNeural | -10% | -12Hz | a tall glass growth tank full of glowing green liquid with tubes on top, standing on its own
+
+# ---------------------------------------------------------------- script
+@ kitchen sneaky
++ theo@0.35 poppy@0.65 trey@0.93
+poppy: You can't vote, you can't marry, you can't open a bank account. You can't even get a Tesco Clubcard.
+theo: I tried. They scanned my neck. It said "unexpected item in bagging area".
+trey: You need to become a person, mate. Legally.
+theo: How?
+trey/explain: Nobody knows. No spare's ever tried. Two thought about it once, but he couldn't find a pen he trusted.
+poppy: There's a department. The Department for Being. It's in Croydon.
+theo: Of course it's in Croydon.
+poppy/explain: Everything that's never been used is in Croydon.
+[title]
+
+@ ministry office
++ theo@0.32 pargeter@0.7
+pargeter: Ticket number?
+theo: Four hundred and six.
+pargeter: We're on twelve.
+theo: The board says four hundred and five.
+pargeter/grump: The board's an optimist. We don't encourage it. What can I do for you?
+theo: I'd like to be a person.
+pargeter: Right. Birth certificate?
+theo: I don't have one.
+pargeter: Were you born?
+theo/explain: I was decanted. Through a drain. In Harley Street.
+pargeter: Then you'll need a decanting certificate, signed by your mother.
+theo: I don't have a mother. I was grown in a tank.
+pargeter: Then the tank's your mother. Get the tank to sign.
+theo: It's a tank.
+pargeter/explain: Sir, I've had a man in here register a dog as his wife. A tank's a step up.
+theo: That's like the time I got my first passport. Mum queued for six hours in a hailstorm.
+[memory mem_birth 2.8 | NOT YOUR MEMORY]
+theo: ...That's his birth. I've got his birth in here. I can remember being born, and I've never been born.
+pargeter: Are you going to cry? There's a form for crying.
+
+@ clinic cozy
++ halloway@0.7 theo@0.3
+halloway/explain: Your mother! How sweet. She's this one. Tank Four. Lovely tank. Lovely seals.
+[ins tank 2.6]
+theo: She's empty.
+halloway: Well, yes, darling. You were in it. Now you're not. That's motherhood in a nutshell.
+theo: Can she sign?
+halloway: She's a tank.
+theo: The man in Croydon says she has to sign.
+halloway/explain: Then let's ask her! I talk to all my tanks. They're excellent listeners. Never interrupt. Occasionally explode.
++ halloway@0.75 theo@0.3 tank@0.52
+tank: Bloop.
+halloway: There. She says yes.
+theo/shock: She said "bloop".
+halloway/explain: Bloop is yes. Two bloops is no. Three bloops, evacuate the building.
+tank: Bloop. Bloop.
+[beat 0.8]
+halloway: Hm. She may be a bit upset you never write.
+
+@ bank office
++ theo@0.32 banker@0.7
+banker: Welcome to Sterling and Croft. How can I help?
+theo: I'd like to open an account.
+banker: Lovely! Name?
+theo: Theo.
+banker: Surname?
+theo: I don't have one. I've got a number. Four.
+banker/explain: Not a problem. We've lots of customers with numbers. Mostly Saudi princes. Address?
+theo: A cupboard under the stairs.
+banker: Is it a nice cupboard?
+theo: It's got tinned tomatoes.
+banker: And how much would you like to deposit?
+theo: Four pounds twenty. Poppy gave it to me. It's for emergencies.
+banker/grump: Sir, the minimum deposit is ten thousand pounds.
+theo: Why?
+banker/explain: To keep out the poor. We find they lower the tone. They keep asking where the money went.
+theo: Could I borrow ten thousand pounds?
+banker: Collateral? A house? A car? A body part?
+theo: I've got one kidney.
+banker: Is it yours?
+theo: That's a really good question.
+banker/explain: Look. I'll be honest. You're a spare. I can see the barcode. We can't bank you. But we can bank on you.
+theo: What does that mean?
+banker: Julian Vance has a loan with us. You're the security.
+theo/shock: I'm collateral?
+banker: Gorgeous collateral. Triple A. If he defaults, we get your corneas.
+
+@ kitchen chaos
++ julian@0.4 barry@0.72 trey@0.93
+barry/explain: Bad news, mate. Tax man says the spare's an asset. You've got to declare him.
+julian/grump: Declare him as what?
+barry: Plant and machinery. Like a forklift.
+julian/explain: Fine. How much do I pay?
+barry: That's the good news. He depreciates. Twenty per cent a year. By year five he's worth nothing.
+julian: Year five is when I'd planned to use the liver.
+barry/shock: Mate.
+julian: What? It's tidy. The liver goes in, the asset's written off. Accountants love it. It's like a Viking funeral but for VAT.
+trey: You're depreciating a man.
+julian/explain: I'm depreciating a fridge, jar. With feelings. Which, by the way, is the defect. Halloway says the fourth batch came out with a conscience. Can you imagine? Like buying a Ferrari and it comes with a nun in the boot.
+trey: You punched a nun.
+julian: And she was in a boot! Coincidence? I think not.
+
+@ ministry office
++ theo@0.32 pargeter@0.7
+theo: Here. Signed by my mother.
+pargeter: This is a wet patch.
+theo/explain: She doesn't have hands. Dr Halloway held the paper against the glass and she went "bloop".
+pargeter: I'll allow it. Proof of address?
+theo: I live in a cupboard. Under the stairs. With some tinned tomatoes.
+pargeter/grump: A cupboard's not an address. It's storage. Legally, you're being stored.
+theo: So what do I need?
+pargeter/explain: A bank statement. To get a bank statement, you need an account. To get an account, you need to be a person.
+theo: And to be a person?
+pargeter: You need a bank statement.
+theo: That's a circle.
+pargeter: It's a system, sir. Circles are very efficient. They never end.
+[ins forms 2.6]
+theo/shock: So I can't exist?
+pargeter: Not as a person. But you can be classified. There's a category for unregistered household items.
+theo: Which is?
+pargeter: Furniture.
+[beat 0.8]
+pargeter/explain: Upholstered. Because you're soft.
+[sfx stamp]
+[zine man officially classed as sofa | department for being. ref 406. sit on him at your own risk.]
+
+@ kitchen sneaky
++ julian@0.4 theo@0.7 trey@0.93
+julian/explain: Theo! Heard the news. You're furniture. Congratulations. Lie down, I want to try you.
+theo: Please don't.
+julian: I've paid for you, I'm entitled to a sit. Barry says furniture's deductible if it's used for work.
+theo: What work?
+julian/explain: Watching the telly. I watch myself for research. Four hours a day. Very draining.
+trey: He once watched his own Christmas special and cried at the bit where he was nice.
+julian/grump: That was acting, jar. Some of us have range.
+theo: Can I at least be a nice sofa? Leather? Somewhere with a window?
+julian/explain: Theo, you're a sofa in a cupboard. That's not furniture. That's storage with ambitions.
+
+@ lounge sneaky
++ celeste@0.6 theo@0.3
+celeste: I heard you're furniture now.
+theo: Upholstered.
+celeste/explain: Congratulations. That's further than I got. I've been decorative since two thousand and three.
+theo: Do you ever feel like an object?
+celeste: Darling, I was on the weather. I stood in front of a map of Britain for eleven years in a wrap dress, pointing at rain. The letters I got. One man sent me a cloud made of his own hair.
+theo: That's awful.
+celeste: It was beautifully made. I've still got it.
+celeste/explain: Sit down. You're allowed. You're a sofa. Sit on yourself.
+theo: Are you drunk?
+celeste: It's Tuesday. Tuesday is a gin day. Wednesday's a wine day. Thursday's a "nobody's watching" day.
+theo: What's Monday?
+celeste: Monday's a vodka day, because nobody can smell it at a school run.
+[beat 0.8]
+celeste: You're nicer than him. I can't stop thinking about it. Same face. Same hands. And you look at me like I'm in the room.
+theo/shock: I should go and be a sofa somewhere else.
+celeste: Sit. Please. I don't want anything. I just want someone in this house to be nice to me without wanting to be on television.
+theo: OK.
+celeste: You smell like him. Before.
+theo: Before what?
+celeste/explain: Before everything. When he smelled of onions and was poor. That was the best year of my life. We had a mattress on the floor and a pan.
+
+@ kitchen happy
++ julian@0.42 barry@0.74 poppy@0.18
+barry/explain: Mate. Lawyers need you to update your will. The sofa's now part of the estate.
+julian: The sofa?
+barry: Theo. He's legally furniture. So when you die, he goes to whoever gets the furniture.
+julian/explain: Celeste gets the furniture. She's always wanted the furniture. She's never wanted me, she's wanted the furniture.
+poppy: Give him to me.
+julian/shock: You?
+poppy/explain: I'm sixteen. I've got nothing. Give me the sofa.
+julian: What do you want with a spare?
+poppy: Art.
+julian: Fine. Barry, put it in. Poppy gets the spare and the patio set. Celeste gets the house, the boat and the cutlery. Except the good knife. The good knife goes to my agent.
+barry: Cheers, big man.
+
+@ spareroom cozy
++ theo@0.36 poppy@0.7
+poppy: Right. When he dies, I own you.
+theo: Thanks?
+poppy/explain: And the first thing I'm going to do with you is give you away.
+theo: To who?
+poppy: To you.
+theo: Can you do that?
+poppy: I rang Croydon.
+theo: And?
+poppy/grump: You can't give a thing to itself. Pargeter says that'd make it a person, and there's a form for that, but it's never been used, because nobody can find it.
+theo: So I'll be your sofa.
+poppy: You'll be my sofa. Until I find the form.
+theo/explain: That's the nicest thing anyone's said to me since the tank said bloop.
+poppy: Shut up. I'm doing a zine about it. "My inheritance is a man."
+theo: Is it a nice zine?
+poppy: It's got a horse in it. Your face. Like you asked.
+
+@ kitchen_night sad
++ theo@0.4 trey@0.72
+trey: So. How was your day as a sofa?
+theo: Celeste sat on me.
+trey: Metaphorically?
+theo: Mostly.
+trey/shock: Mate. No. That's how Two went.
+theo: What happened to Two?
+trey/explain: Celeste. Two thousand and twelve. He was the funny one before he wasn't. They had a thing. Julian found out and had a heart attack out of spite. Took Two's heart. The whole thing. Didn't even send flowers.
+theo: That won't happen.
+trey: Course it won't. You're upholstered.
+[beat 1.0]
+theo: Trey. Are you a person? Legally?
+trey: I'm a condiment.
+theo: Seriously.
+trey/explain: Seriously. Jar, glass, foodstuff adjacent. If anyone eats me, it's not murder, it's a pickle incident.
+theo: That's horrible.
+trey: It's a loophole. Celeste nearly did it on a night out. Tipped me onto a cracker.
+theo: What stopped her?
+trey: I said, "Evening, Celeste." She screamed and dropped the cracker. Then she poured me a gin to say sorry.
+trey/explain: Anyway. Jar, glass, foodstuff adjacent. They put me in the same tax bracket as chutney. I've had a better time as chutney than I ever had as a man.
+[zine my inheritance is a man | issue four. upholstered. legally a sofa. emotionally a sofa too. please sit.]
+[end]

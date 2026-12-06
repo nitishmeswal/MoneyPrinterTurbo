@@ -1,0 +1,41 @@
+{
+ "title": "TOO MANY AIs",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "w06",
+ "kind": "pain",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Inflection AI 2026 survey of ~1,000 U.S. weekly chatbot users: ChatGPT 91%, Gemini 64%, Claude 29% (multi-select). Pew 2026: no single dominant pattern; many use several.",
+ "hot": [
+  "one",
+  "over",
+  "bird",
+  "every"
+ ],
+ "project": null,
+ "score": null,
+ "src": "Inflection AI survey, 2026 (~1,000 weekly chatbot users)",
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Most AI users don't stick to one assistant."
+  },
+  {
+   "id": 2,
+   "narration": "In a 2026 survey of weekly chatbot users, ninety-one percent used ChatGPT, sixty-four percent Gemini, and twenty-nine percent Claude."
+  },
+  {
+   "id": 3,
+   "narration": "That's one project, explained over and over, to several AIs."
+  },
+  {
+   "id": 4,
+   "narration": "Flayel's bird carries your project into whichever one you open."
+  },
+  {
+   "id": 5,
+   "narration": "One memory. Every assistant."
+  }
+ ]
+}

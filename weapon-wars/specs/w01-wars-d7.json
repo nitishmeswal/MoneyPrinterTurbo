@@ -1,0 +1,37 @@
+{
+ "id": "w01-wars-d7",
+ "idea": "wars",
+ "series": "Weapon Wars",
+ "engine": "wars",
+ "account": "wars",
+ "day": 7,
+ "title": "8 Left. Who's Next?",
+ "caption": "Every loser is wiped off the wheel ❌ 8 weapons left. Who's your pick to win it all? 👇",
+ "hashtags": "#dailysensory #weaponwars #pixelart #satisfying #whowins",
+ "a": "morning-star",
+ "b": "alien-dagger",
+ "alive": [
+  "war-mallet",
+  "katana",
+  "morning-star",
+  "reaper-scythe",
+  "chainsaw",
+  "frost-spear",
+  "plasma-saber",
+  "alien-dagger"
+ ],
+ "out": [
+  "railgun",
+  "flintlock",
+  "viking-axe",
+  "thunder-hammer",
+  "glitch-sword",
+  "trident"
+ ],
+ "seed0": 880917,
+ "result": {
+  "winner": "morning-star",
+  "loser": "alien-dagger",
+  "seed": 882128
+ }
+}

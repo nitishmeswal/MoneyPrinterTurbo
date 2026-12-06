@@ -1,0 +1,21 @@
+{
+  "title": {"en": "Voice only (any language)", "hi": "सिर्फ़ आवाज़ (कोई भी भाषा)"},
+  "minutes": 12,
+  "about": "Voice data in the chosen script language. Run once per language you will post in.",
+  "steps": [
+    {"use": "devices"},
+    {"use": "room_tone"},
+    {"use": "voice_free"},
+    {"use": "voice_passage"},
+    {"use": "voice_line", "id": "voice_line_1", "script": "line:1"},
+    {"use": "voice_line", "id": "voice_line_2", "script": "line:2"},
+    {"use": "voice_line", "id": "voice_line_3", "script": "line:3"},
+    {"use": "voice_line", "id": "voice_line_4", "script": "line:4"},
+    {"use": "voice_line", "id": "voice_line_5", "script": "line:5"},
+    {"use": "voice_line", "id": "voice_line_6", "script": "line:6"},
+    {"use": "voice_line", "id": "voice_line_7", "script": "line:7"},
+    {"use": "voice_line", "id": "voice_line_8", "script": "line:8"},
+    {"use": "voice_line", "id": "voice_line_9", "script": "line:9"},
+    {"use": "voice_line", "id": "voice_line_10", "script": "line:10"}
+  ]
+}

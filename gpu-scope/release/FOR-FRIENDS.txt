@@ -1,0 +1,30 @@
+GPU Scope: GPU Week experiment (thanks for helping!)
+==================================================
+
+What it is
+  A small Windows app that shows everything about your graphics card, and can
+  record for a week how your GPU is used: when it's busy, when it sits idle,
+  how hot it gets and what it costs in electricity. At the end you get a report
+  (and tips if your GPU runs hot).
+
+What you need
+  - Windows 10 or 11
+  - Any NVIDIA GPU from GTX 900-series or newer works fully (RTX 20/30/40/50 best).
+    AMD/Intel GPUs: the app runs, with fewer details.
+
+How to do it (2 minutes)
+  1. Put GPUScope.exe anywhere (e.g. Desktop) and double-click it.
+     Windows may say "Windows protected your PC" because the app isn't signed
+     by a big company: click "More info" -> "Run anyway".
+  2. Click "GPU Week" on the left, read what is and isn't recorded, tick what
+     you're OK with, then click "I agree: start recording".
+  3. Use your PC normally for 7 days. Close the window whenever you like;
+     the recorder keeps running quietly (under 1% CPU) and restarts with Windows.
+  4. After a week, open the app -> GPU Week -> "Export report (.zip)".
+     A zip appears on your Desktop. Open it and look inside if you like, then send it to me.
+  5. Done? Click "Withdraw & delete" to stop recording and erase everything.
+
+Privacy in one line
+  Only GPU numbers + "seconds since you last touched the mouse/keyboard" (a
+  number, never what you typed). App names only if you tick that box.
+  Nothing is uploaded; you send the zip yourself.

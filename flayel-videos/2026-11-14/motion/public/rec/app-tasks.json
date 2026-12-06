@@ -1,0 +1,62 @@
+{
+ "name": "app-tasks",
+ "frames": 159,
+ "seconds": 8.78457498550415,
+ "size": null,
+ "events": [
+  {
+   "t": 0.944,
+   "type": "move",
+   "x": 344,
+   "y": 366.5
+  },
+  {
+   "t": 1.467,
+   "type": "click",
+   "x": 344,
+   "y": 366.5,
+   "label": "tick:Ship the 3-step auto-schedule"
+  },
+  {
+   "t": 1.55,
+   "type": "mark",
+   "label": "ticked:Ship the 3-step auto-schedule"
+  },
+  {
+   "t": 3.193,
+   "type": "move",
+   "x": 344,
+   "y": 315.5
+  },
+  {
+   "t": 3.719,
+   "type": "click",
+   "x": 344,
+   "y": 315.5,
+   "label": "tick:Skip weekends: reminders only on business days"
+  },
+  {
+   "t": 3.801,
+   "type": "mark",
+   "label": "ticked:Skip weekends: reminders only on business days"
+  },
+  {
+   "t": 5.443,
+   "type": "move",
+   "x": 1056.15625,
+   "y": 444
+  },
+  {
+   "t": 5.966,
+   "type": "click",
+   "x": 1056.15625,
+   "y": 444,
+   "label": "plan"
+  },
+  {
+   "t": 6.047,
+   "type": "mark",
+   "label": "planned"
+  }
+ ]
+}

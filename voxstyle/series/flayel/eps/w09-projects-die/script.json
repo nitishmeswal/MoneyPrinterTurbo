@@ -1,0 +1,46 @@
+{
+ "title": "PROJECTS DIE BETWEEN SESSIONS",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "w09",
+ "kind": "pain",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "DEV Community: 'My GitHub graveyard has 27 dead projects'; 'Reviving abandoned projects with AI coding assistants': 'The core issue is context loss.' Ship Score recency drops after 7/14/30 quiet days.",
+ "hot": [
+  "dead",
+  "context",
+  "remembers",
+  "quiet",
+  "seconds"
+ ],
+ "project": null,
+ "score": null,
+ "src": "Builders on DEV Community, 2026 (first-hand accounts)",
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "One developer counted twenty-seven dead side projects in their GitHub."
+  },
+  {
+   "id": 2,
+   "narration": "Another builder put it simply. The core issue is context loss."
+  },
+  {
+   "id": 3,
+   "narration": "You come back after two weeks, and neither you nor the AI remembers how it works."
+  },
+  {
+   "id": 4,
+   "narration": "Flayel keeps the thread. Your last session, your next action, what you decided."
+  },
+  {
+   "id": 5,
+   "narration": "And your Ship Score drops when a project goes quiet, so you notice before it dies."
+  },
+  {
+   "id": 6,
+   "narration": "Come back in seconds, not days."
+  }
+ ]
+}

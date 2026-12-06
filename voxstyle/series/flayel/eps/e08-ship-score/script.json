@@ -1,0 +1,54 @@
+{
+ "title": "THE SHIP SCORE",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "e08",
+ "kind": "flayel",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "flayel-api app/domain/ship_score.py: deterministic 0-100, weights memory 20, sessions 15, recency 10 (<=7 days 10, <=14 6, <=30 3, else 0), execution 20 (todos + milestones), progress 13, traction 22 (stage, MRR, users). 'The AI ... produces qualitative insight only; the number lives here.' TypeScript twin pinned by shared golden fixtures.",
+ "hot": [
+  "Ship",
+  "Score",
+  "formula",
+  "climbs",
+  "zero"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "How far along is your project, really?"
+  },
+  {
+   "id": 2,
+   "narration": "Flayel answers with one number, from zero to a hundred. The Ship Score."
+  },
+  {
+   "id": 3,
+   "narration": "And every point comes from something you actually did."
+  },
+  {
+   "id": 4,
+   "narration": "Twenty for the memory you filled. Fifteen for sessions you logged. Ten for working this week."
+  },
+  {
+   "id": 5,
+   "narration": "Twenty for tasks and milestones you closed. Thirteen for progress you posted. Twenty-two for real traction."
+  },
+  {
+   "id": 6,
+   "narration": "No AI guesses the number. It's a formula, the same in the app and the API."
+  },
+  {
+   "id": 7,
+   "narration": "Go quiet for a month, and your recency points drop to zero. Ship, and it climbs."
+  },
+  {
+   "id": 8,
+   "narration": "You can't vibe your way up. You ship your way up."
+  }
+ ]
+}

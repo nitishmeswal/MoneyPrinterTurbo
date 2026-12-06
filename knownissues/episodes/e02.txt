@@ -1,0 +1,235 @@
+TITLE Temporary Fix
+NUM 2
+
+# ---------------------------------------------------------------- art
+BG fence: two small English back gardens divided by a low wooden fence on a bright morning, washing line, a shed, flower pots, a plastic garden chair, brick terraced houses behind
+BG abe_office: a tiny cluttered windowless office off a beige service corridor, towers of filing cabinets and paper folders up to the ceiling, an old desk with a kettle and a single mug, an enormous wall planner covering one whole wall, a coat hook with a black coat, a dim desk lamp
+BG ward: a chaotic overcrowded hospital emergency ward, rows of beds and trolleys packed together, curtains, drip stands, monitors, a waiting area overflowing with chairs, harsh strip lighting
+BG park: a small English town park on a mild afternoon, a wooden bench under a tree, a duck pond, pigeons on the path, an ice cream van in the distance
+BG okafor_lounge: a warm cosy old lady's living room in late afternoon light, a big armchair with a crocheted blanket, framed family photographs covering the wall, a side table with a teapot and cups, patterned carpet, lace curtains, a wooden sideboard
+INS planner: a gigantic wall planner calendar that stretches away into the distance with billions of tiny squares, every square ticked off by hand in pen, a single small empty mug in front of it
+INS sea: a tall thin old man in a brown cardigan seen from behind, standing alone on a pebble beach looking at a huge calm grey sea under a pale sky, shoes in his hand
+INS chair: an empty armchair with a crocheted blanket in a cosy living room at dusk, a cup of tea steaming on the side table, golden light through lace curtains, framed photographs on the wall
+
+GUEST okafor | en-NG-EzinneNeural | -6% | -10Hz | a small sharp-eyed Nigerian grandmother of eighty-one with a bright patterned head wrap, a purple cardigan over a patterned dress, glasses on a chain and a walking stick
+GUEST pell | en-GB-MaisieNeural | +6% | -14Hz | a very young exhausted junior doctor with messy ginger hair, a crumpled white coat, a stethoscope and a coffee stain on his shirt
+GUEST patient | en-AU-WilliamMultilingualNeural | +0% | +0Hz | a cheerful stocky man in a football shirt and shorts with a long javelin sticking straight through his chest and out of his back
+GUEST antrobus | en-GB-ThomasNeural | -10% | -14Hz | a tiny ancient wrinkled old man of one hundred and four in striped pyjamas, sitting up in a hospital bed with the blanket pulled up
+
+# ---------------------------------------------------------------- script
+@ fence cozy
++ benny@0.3 okafor@0.7
+okafor: Benjamin. You are standing like a question mark.
+benny: Morning, Mrs Okafor.
+okafor: Take this. Jollof. You will bring the tub back. The last boy who kept my tub, I went to his wedding and I told everyone.
+benny: Told them what?
+okafor/explain: Whatever came to mind.
+benny: You want anything from the shop?
+okafor: At my age? I don't even buy green bananas.
+[enter juno@0.1]
+[sfx beep]
+juno: Hm.
+benny: What's "hm"?
+juno: Nothing. Calendar.
+benny/shock: That's her name. "Okafor, F. Today. Four forty p.m." Is that a meeting?
+juno: Of a kind.
+[title]
+
+@ garage_day office
++ benny@0.3 juno@0.7 patch@0.5
+benny/shock: She's going to die? Today? You have to fix it!
+juno: It's on the list. Known issue number one. "Death."
+benny: You left death in?
+juno/explain: It was never meant to be death. It was a clean-up script. We were short on memory. You can't keep everybody. Believe me, I asked.
+benny: So who wrote it?
+juno: Nobody. We ran out of time. So Abe said he'd do it by hand. Two weeks. Just until I'd written the proper one.
+benny: And?
+juno/grump: And I've been busy.
+patch/explain: For thirteen point eight billion years!
+juno/grump: Nobody likes a timestamp, Patch.
+
+@ abe_office sad
++ abe@0.5
+[ins planner 3.0]
++ benny@0.2 juno@0.42 abe@0.75
+abe: Juno. Hello. You'll have to forgive the mess. I'm a little behind. I'm still doing Tuesday.
+benny: You're Death?
+abe/explain: Abe. I do the clean-up. It's a temporary position.
+benny: You do all of them? Yourself?
+abe: I like to be there. It seems rude otherwise.
+benny: When did you last have a day off?
+abe: I had a lunch. In the Cretaceous. I felt dreadful about it. When I came back, it was all birds.
+benny/explain: Okay. I work in a call centre, and I know this face. This is the face of a man who has been "just covering" since the dawn of time. He needs a day off.
+juno/grump: If he stops, nothing dies.
+benny: For one day! What's the harm in nobody dying for one day?
+juno: That is the most dangerous sentence in the English language. The second is "reply all".
+abe: I wouldn't know what to do with a day.
+benny: That's how you know you need one.
+[beat 1.0]
+juno/grump: Fine. One day. Clean-up paused.
+[sfx beep]
+
+@ ward chaos
++ deb@0.3 pell@0.68
+deb/grump: Pell. Why are there four hundred people in my eight-bed bay?
+pell/shock: Nobody's dying!
+deb: That's the idea of a hospital.
+pell/explain: No. I mean nobody. Since nine o'clock. Look at him.
+[enter patient@0.5]
+patient/explain: Morning! Javelin. Went right through. Any chance of a sandwich?
+deb: He should be dead.
+pell: He's asked twice if he can keep it.
+patient: It's a good javelin.
+pell/shock: There's a man who's been under a bus since breakfast. He's fine. He's livid, but he's fine.
+deb: So it still hurts. They just don't leave.
+pell: Yes!
+deb/grump: That isn't a miracle. That's nursing.
+
+@ park cozy
++ abe@0.38 benny@0.68
+abe: So. What does one do?
+benny: Nothing. That's the day off.
+abe: I see. And how will I know when I've finished?
+benny: You don't finish. You just stop being worried about it.
+abe: Hm. I know all these pigeons, you know. That one's a Thursday.
+benny: Maybe don't look at the pigeons.
+abe/explain: I've been to every ending there has ever been. Every single one. I don't think I've ever seen a middle.
+benny: This is a middle.
+[beat 1.4]
+abe: It's very good, isn't it? Nobody tells you.
+benny: What do you like? When you're not working?
+abe: I like it when they've got their slippers on. It means they were comfortable.
+benny: I meant hobbies.
+abe/explain: I've a spider plant. It's the same one. Since the beginning. I've never had the heart.
+abe: A man gave me this. It's cold on purpose.
+benny: It's an ice cream.
+abe/explain: He asked if I wanted a flake. I said I would prefer not to be one. He laughed. I have never made anyone laugh. It's usually the opposite.
+benny: What do people normally say to you?
+abe: "Already?" Mostly. Sometimes "about time". Once, "is this about the parking?"
+benny: What's the nicest thing anyone's said?
+abe: A woman in Lisbon asked if I'd eaten.
+[music wonder]
+[ins sea 4.0]
+
+@ ward chaos
++ deb@0.25 pell@0.55 antrobus@0.82
+pell: Mr Antrobus is a hundred and four. He said his goodbyes at breakfast.
+antrobus/grump: I did the speech. It was a good speech. They cried. Now I'm sat here like a lemon.
+deb: You might feel better tomorrow.
+antrobus/shock: I don't want to feel better! They've already divided the furniture! Do you know what it took to get Linda to agree about the sideboard?
+deb: I'm going to find whoever did this, and I'm going to put them on the bin rota.
+pell: The mortuary rang. They want to know if they should go home.
+deb/grump: Tell them to come up here and hold a drip.
+pell: And there's a goldfish in reception.
+deb: Why is there a goldfish in reception?
+pell/explain: A child flushed it in March. It's come back. It would like a word.
+[enter patient@0.08]
+patient/explain: Still here! Had the sandwich. Is there a pudding?
+deb/grump: You have a javelin through your lung.
+patient: I've a second stomach for pudding. It's well clear of the javelin.
+
+@ abe_office tense
++ juno@0.35 abe@0.65 benny@0.12
+juno: You're back. Good. There's a backlog. A hundred and fifty thousand people, and every mayfly since nine.
+abe: I'm not coming back, Juno.
+juno/shock: What?
+abe: I saw the sea. It's enormous, and it doesn't do anything. I'd like to do that.
+juno/grump: You can't resign. It's two weeks!
+abe: You said two weeks.
+juno: I said a lot of things. I was shipping.
+abe/explain: Then write the proper one.
+juno: I can't write it in an afternoon. It's the hardest thing in the product.
+abe: Then do it by hand. I did.
+[exit abe]
+[beat 1.2]
+juno/explain: Fine. How hard can it be? Start small. One mayfly. Born at lunch. It's had a full life.
+[sfx beep]
+[beat 1.3]
+benny: Well?
+juno/grump: It looked at me.
+benny: It's a mayfly.
+juno/shock: It has a name! I didn't know they had names. Who gave them all names?
+[enter patch@0.6]
+patch/explain: You did! Column D!
+patch/explain: I can help! I've drafted a message. "Hi! It looks like you're trying to die!"
+juno: No.
+patch: There's a little animation!
+juno/grump: No.
+benny: What's the first one on the list?
+[sfx beep]
+juno: Okafor. F. Four forty. She's overdue.
+
+@ okafor_lounge sad
++ okafor@0.7 juno@0.35 benny@0.15
+okafor: You're late.
+juno: There's been a staffing issue.
+okafor: Mm. I have buried a husband, two sisters and one extremely stupid dog. I know what you are. You have the look of management.
+benny: Mrs Okafor, she can take you off the list. She can just skip you. Juno, tell her.
+juno: I could. It's one line.
+okafor/grump: Skip me?
+benny: You'd just carry on!
+okafor: And do what? Watch you get old? Watch this street turn over, and over? Benjamin. Sit.
+okafor/explain: I am not afraid of it ending, love. I am afraid of it being skipped. A thing with no end is not a life. It's a queue.
+[beat 1.6]
+okafor: Does it hurt?
+juno: I don't know. I never tested it.
+okafor: Typical.
+okafor: And after? Is there anything?
+juno: There's a loading screen.
+okafor: For how long?
+juno: I never finished that either.
+okafor: Benjamin. Your friend is not a comfort.
+benny: She's better with pipes.
+okafor: You will stay. And he will make the tea. Properly. Not like last time.
+benny: What was wrong with last time?
+okafor: You know what you did.
+[music sad]
+[beat 2.2]
+[enter abe@0.9]
+abe: Hello, Folasade.
+okafor: Are you the regular one?
+abe: I am.
+okafor: Good. She's hopeless.
+[beat 1.5]
+[ins chair 5.0]
+
+@ abe_office sad
++ juno@0.35 abe@0.68
+juno: You came back.
+abe: She'd have had you standing there till Christmas.
+juno: I've never been to one. Not one. I built it, and I never went.
+abe: I know. I've signed the visitor book for both of us.
+[beat 1.2]
+abe/explain: I'll carry on. But I want Thursdays.
+juno: Thursdays. Done. Who covers Thursdays?
+[beat 1.0]
+
+@ ward office
++ deb@0.3 pell@0.65
+pell/shock: Forty beds just emptied. All at once.
+deb: I have never been so relieved, and so appalled.
+pell: Mr Antrobus went with a smile.
+deb: He'd got the sideboard back.
+
+@ fence cozy
++ benny@0.35 juno@0.65
+benny: I washed the tub.
+juno: There's nobody to give it to.
+benny: That's not the rule. The rule is you bring it back.
+[beat 1.3]
+juno: I opened the file. The proper one. It's just a line that says "to do".
+benny: And?
+juno: And now it's two lines.
+benny: What's the second one?
+juno: "Ask Abe."
+
+@ ward sneaky
++ antrobus@0.68 patch@0.4
+patch/explain: Hi! It looks like you're trying to die! Would you like help?
+antrobus/shock: Who are you? I thought I'd gone!
+patch: That was a different Mr Antrobus! Very common name on this ward.
+antrobus/grump: I'd like the other fellow.
+patch/explain: He's off Thursdays! Please rate your experience out of five.
+antrobus: One.
+patch: That's all the stars you'll be able to see!
+[end]

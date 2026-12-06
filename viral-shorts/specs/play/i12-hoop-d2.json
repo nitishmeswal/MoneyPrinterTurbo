@@ -1,0 +1,20 @@
+{
+ "id": "i12-hoop-d2",
+ "idea": "hoop",
+ "series": "Pause In The Hoop",
+ "format": "hoop",
+ "engine": "play",
+ "account": "play",
+ "day": 2,
+ "title": "Only A Few Frames",
+ "caption": "Pause when the ball is INSIDE the hoop ⏸️ It's only in there for a few frames. How many did you get? 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 320194
+}

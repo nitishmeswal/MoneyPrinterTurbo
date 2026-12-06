@@ -1,0 +1,33 @@
+{
+ "id": "i01-levels-d8",
+ "idea": "levels",
+ "series": "Stop On Green: 10 Levels",
+ "format": "levels",
+ "engine": "play",
+ "account": "play",
+ "day": 8,
+ "title": "How Far Can You Get?",
+ "caption": "Pause on green ⏸️ Every level is faster and the zone gets smaller. What level did you reach? 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 210776,
+ "speedMul": 1.8,
+ "look": {
+  "bg": "#050506",
+  "bg2": "#1A0B26",
+  "glow": "rgba(255,138,28,0.10)",
+  "accent": "#FF8A1C",
+  "needle": "#FF8A1C",
+  "trackBar": [
+   "#3D1660",
+   "#1C0930",
+   "rgba(155,80,230,0.85)"
+  ]
+ }
+}

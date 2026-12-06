@@ -1,0 +1,45 @@
+{
+ "title": "SOUNDAERO",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "p06",
+ "kind": "project",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Soundaero (Flayel, Ship Score 10, no sessions): founder's words: car/bike model render, tweak aerodynamics, exhaust, cylinders, all based on sound tuning; sound meter on the right, design on the left; 'we have to work on the accuracy of getting the systems right'. Next = core flow for one user.",
+ "hot": [
+  "sound",
+  "exhaust",
+  "meter",
+  "accuracy"
+ ],
+ "project": "Soundaero",
+ "score": 10,
+ "src": null,
+ "stage": "idea",
+ "beats": [
+  {
+   "id": 1,
+   "narration": "What if you designed a bike by how you want it to sound?"
+  },
+  {
+   "id": 2,
+   "narration": "That's Soundaero, an idea in Flayel."
+  },
+  {
+   "id": 3,
+   "narration": "On the left, the car or the bike. Exhaust, cylinders, aerodynamics. On the right, a live sound meter."
+  },
+  {
+   "id": 4,
+   "narration": "Change the exhaust, and the sound changes. Pick the sound you want, and the design follows."
+  },
+  {
+   "id": 5,
+   "narration": "The hard part, in the founder's own words: getting the accuracy of the systems right."
+  },
+  {
+   "id": 6,
+   "narration": "Ship Score ten. Next step: the first working loop, for one real user."
+  }
+ ]
+}

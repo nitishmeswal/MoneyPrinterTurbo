@@ -1,0 +1,30 @@
+{
+ "beats": [
+  {
+   "id": 1,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w06-too-many-ais\\audio\\vo\\beat_01.mp3",
+   "duration": 3.168
+  },
+  {
+   "id": 2,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w06-too-many-ais\\audio\\vo\\beat_02.mp3",
+   "duration": 9.456
+  },
+  {
+   "id": 3,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w06-too-many-ais\\audio\\vo\\beat_03.mp3",
+   "duration": 4.272
+  },
+  {
+   "id": 4,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w06-too-many-ais\\audio\\vo\\beat_04.mp3",
+   "duration": 4.128
+  },
+  {
+   "id": 5,
+   "file": "C:\\Users\\nitis\\Desktop\\MoneyPrinterTurbo\\voxstyle\\series\\flayel\\eps\\w06-too-many-ais\\audio\\vo\\beat_05.mp3",
+   "duration": 2.136
+  }
+ ],
+ "total": 23.16
+}

@@ -1,0 +1,18 @@
+> C:\AI\comfy-env\Scripts\python.exe -m pip download --no-deps -d C:\AI\wheels\cu130 --index-url https://download.pytorch.org/whl/cu130 torch==2.11.0 torchvision torchaudio
+Looking in indexes: https://download.pytorch.org/whl/cu130
+Collecting torch==2.11.0
+  Downloading torch-2.11.0%2Bcu130-cp312-cp312-win_amd64.whl.metadata (29 kB)
+Collecting torchvision
+  Downloading torchvision-0.29.1%2Bcu130-cp312-cp312-win_amd64.whl.metadata (5.8 kB)
+Collecting torchaudio
+  Downloading torchaudio-2.11.0%2Bcu130-cp312-cp312-win_amd64.whl.metadata (7.0 kB)
+Downloading torch-2.11.0%2Bcu130-cp312-cp312-win_amd64.whl (1915.2 MB)
+   ---------------------------------------- 1.9/1.9 GB 10.2 MB/s  0:02:50
+Downloading torchvision-0.29.1%2Bcu130-cp312-cp312-win_amd64.whl (6.6 MB)
+   ---------------------------------------- 6.6/6.6 MB 13.0 MB/s  0:00:00
+Downloading torchaudio-2.11.0%2Bcu130-cp312-cp312-win_amd64.whl (1.7 MB)
+   ---------------------------------------- 1.7/1.7 MB 9.4 MB/s  0:00:00
+Saved c:\ai\wheels\cu130\torch-2.11.0+cu130-cp312-cp312-win_amd64.whl
+Saved c:\ai\wheels\cu130\torchvision-0.29.1+cu130-cp312-cp312-win_amd64.whl
+Saved c:\ai\wheels\cu130\torchaudio-2.11.0+cu130-cp312-cp312-win_amd64.whl
+Successfully downloaded torch torchvision torchaudio

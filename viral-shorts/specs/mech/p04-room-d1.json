@@ -1,0 +1,20 @@
+{
+ "id": "p04-room-d1",
+ "idea": "room",
+ "series": "Crusher Room",
+ "format": "crusher-room",
+ "engine": "mech",
+ "account": "mech",
+ "day": 1,
+ "title": "Will It Escape The Room?",
+ "caption": "The walls close in every second 😬 One way out. Will it escape? YES or NO 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 740097
+}

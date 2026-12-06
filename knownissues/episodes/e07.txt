@@ -1,0 +1,245 @@
+﻿TITLE Customer Success
+NUM 7
+
+# ---------------------------------------------------------------- art
+BG showroom: a gleaming white and gold product showroom floating in a starry void, a perfect luxurious bed on a rotating plinth under spotlights, a glowing golden ring logo on the wall, velvet ropes, a glass table with brochures and champagne flutes
+BG flat: a bright stylish modern city apartment with huge windows and a skyline view, a big sofa, a kitchen island, plants, wooden floor, a welcome gift basket on the table
+INS basket: an absurdly enormous cellophane-wrapped gift basket full of fruit, muffins, candles and balloons completely filling a small garage bedroom, a gold ribbon on top
+INS launch: a giant gold curtain on a stage in a white void with a huge countdown clock above it and thousands of identical empty white chairs
+
+
+# ---------------------------------------------------------------- script
+@ meeting office
++ plinth@0.35 aide@0.62
+plinth: Item nine. Biscuits. I'd like to revisit the decision on biscuits.
+[enter chad@0.85]
+chad/explain: Plinth! My guy! Don't get up. You can't, I know, it's a meeting.
+plinth: Mr Vanta. Sales isn't on the invite.
+chad: Sales is the invite. Universe Two launches Friday. Gold curtain. Fourteen thousand chairs. One problem.
+plinth: Which is?
+chad/grump: Legal says I can't switch off the old one while there's a ticket open. And somebody has one. Open. Six weeks.
+[beat 1.0]
+aide: We agreed nobody would tell Sales.
+plinth: It's a single customer. A man in a garage.
+chad/explain: Then make him happy! It's one guy. Who's on it?
+plinth: Marrow.
+chad: Marrow builds things. I close things.
+[title]
+
+@ garage_day happy
++ benny@0.28 juno@0.52 chad@0.78
+[ins basket 2.8]
+chad/explain: Benny! Chad Vanta, V.P. of Sales. Love the space. Very honest.
+benny/shock: There's a pineapple on my bed.
+chad: That's a welcome pineapple. Marrow, you're off the account.
+juno/grump: You can't take me off. I've got to stay within one door of him. It's in the agreement.
+chad: Then stay. Quietly. Benny, meet your Customer Success Manager.
+[enter brie@0.92]
+brie/explain: Hi, Benny! I'm Brie! I am so excited to go on this journey with you.
+benny: What journey?
+brie: Yours! Tell me. What does delight look like, to you?
+benny: I don't know. Nobody's asked.
+brie/explain: Well, I'm asking. And I'm listening. I've got all day. I've got all week. I've literally got until Friday.
+juno/grump: What happens Friday?
+chad: Nothing. Launch. Gold curtain. Don't worry about it.
+
+@ kitchen cozy
++ deb@0.25 todd@0.55 chad@0.82
+chad/explain: And you must be the sister. Night shifts. Twelve years. When did you last sleep, Deb? Properly?
+deb/grump: Two thousand and fourteen. A Tuesday. I think about it a lot.
+chad: What if I told you Universe Two comes with sleep that works?
+deb: I'd say you were a liar in a gold suit.
+chad/explain: One night. Free trial. Premium tier. No obligation.
+todd/shock: Hold on. I'm her agent. What else is in Premium?
+chad: Knees. Closure. Free will.
+todd: We've got free will.
+chad: You've got the trial version. It shows.
+todd: And what's in Basic?
+chad/explain: Basic's great. Ad-supported dreams. Weather by subscription. Free will, with suggestions.
+deb/grump: Suggestions from who?
+chad: Partners.
+todd/shock: I've always wanted partners.
+
+@ garage_day office
++ benny@0.3 brie@0.65 juno@0.92
+brie/explain: So what I'm hearing is, you feel overlooked at work.
+benny: A bit. Yeah.
+brie: I hear you. And I understand how frustrating that must be.
+[sfx ding]
+brie/explain: Done! You're team leader. With a lanyard.
+benny/shock: Just like that?
+[screen CUSTOMER SATISFACTION | 35% | Ticket #1 : OPEN]
+juno/shock: Thirty-five? I gave him forty thousand pounds and got twelve!
+brie: Did you ask him if he wanted it?
+juno/grump: I'm an engineer.
+brie/explain: Let's do a vision board! Benny, where do you see yourself in five years?
+benny: In five years' time.
+brie: Love that. So grounded.
+juno/grump: He's describing a calendar.
+brie: And he's doing it beautifully.
+brie/explain: And the garage. How does the garage make you feel?
+benny: Like I'm being stored.
+brie: I hear you. And I understand how frustrating that must be.
+
+@ flat happy
++ benny@0.35 brie@0.68
+benny/shock: This is a flat. With a window. That opens!
+brie/explain: Two bedrooms. One's for the bike.
+benny: I've never lived anywhere the damp didn't know my name.
+[screen CUSTOMER SATISFACTION | 52% | Ticket #1 : OPEN]
+brie: Fifty-two! Benny, we are smashing it.
+[enter juno@0.9]
+[sfx beep]
+[sfx drip]
+benny: Is that... damp?
+brie/shock: It was dry a second ago.
+[enter patch@0.12]
+patch/explain: Juno did it! With the Console! I saw her!
+juno/grump: Patch.
+patch: She's also made your bus late, and put the bike back in front of the door.
+benny/shock: Why?
+juno: I don't know.
+patch/explain: For six weeks you've been trying to make the number go up. Now it's going up, and you're pushing it down. Would you like help understanding your feelings?
+juno/grump: No.
+patch: I've made a chart!
+juno: No.
+
+@ showroom wonder
++ deb@0.4 chad@0.75
+chad/explain: Eight hours. Uninterrupted. No bleeps, no bins, no husband saying "are you awake".
+deb: And then I give it back.
+chad: If you want to.
+[beat 2.4]
+[sfx ding]
+deb/shock: Oh.
+chad: How was it?
+deb/explain: I had a dream. With a plot. I've woken up, and I'm not angry at a cupboard. I've got an opinion about a cushion. Is this what people are like?
+chad: Premium people.
+deb/shock: Where do I sign?
+[enter todd@0.12]
+todd/explain: Not so fast. My client doesn't sign anything until I've seen the tote bag.
+
+@ flat tense
++ benny@0.3 brie@0.6 chad@0.85
+[screen CUSTOMER SATISFACTION | 71% | Ticket #1 : OPEN]
+chad/explain: Seventy-one! Brie, you are a machine. Benny, sign here, it's just the welcome pack.
+benny: Can I read it first?
+chad/shock: Read it?
+brie: Nobody reads it.
+benny: I read all of them. It's how I found the form.
+[beat 1.2]
+benny: Clause fourteen. "Upon launch of Universe Two, Universe One will be discontinued."
+chad: Standard.
+benny/shock: "Existing users will not be migrated."
+[music tense]
+[enter juno@0.08]
+juno/shock: Not migrated?
+chad/grump: It's a fresh install. Clean data. We're not porting fourteen billion years of legacy users. Have you met them?
+benny: So when my ticket closes...
+chad: The old one switches off. That's all.
+benny/shock: With everybody in it!
+chad/explain: Painlessly! It's in the brochure. Forty per cent less grief.
+juno: You can't sunset a product with a ticket open.
+chad: Which is why Brie's here.
+[ins launch 3.2]
+brie/shock: Wait. I didn't know that part. I thought we were just doing delight.
+chad: We are. Until Friday.
+
+@ garage_night tense
++ benny@0.3 juno@0.65 patch@0.5
+benny: So if I'm happy, everything ends.
+juno: If the number hits a hundred. Yes.
+benny: My sister. The street. Mr Halloran. The bakery.
+juno: And the geese. For balance.
+benny/shock: Everything exists because I'm a bit miserable in a garage?
+juno: At the moment.
+[beat 1.2]
+benny/explain: That's amazing.
+juno: What?
+benny/explain: I matter! My misery is load-bearing! I've never been important before!
+[screen CUSTOMER SATISFACTION | 80% | Ticket #1 : OPEN]
+juno/shock: Stop being pleased about it!
+benny/shock: I can't help it! I've got a purpose!
+patch/explain: Eighty-one!
+juno/grump: Think about something sad. Think about the dog.
+benny: I made my peace with the dog.
+juno: Mondays!
+benny: I moved the bike!
+juno/explain: Go online. Read the comments. Under anything.
+benny: I did. Somebody called Gary agreed with me. I feel seen.
+patch/explain: Eighty-four!
+juno/shock: I have spent six weeks fixing you, and you pick now for it to work?
+
+@ kitchen office
++ deb@0.3 todd@0.7
+deb/grump: It's worn off. I'm tired again. I'm angry at the cupboard.
+todd: So sign. Get it back.
+deb: I read the bottom, Todd. They switch the street off. I get eight hours, and Mr Halloran gets deleted.
+todd: He does hate me.
+deb: It was the best night of my life. And it isn't worth a hedge.
+[beat 1.0]
+deb: I kept the pillow.
+todd/explain: Good. Because I may have signed something.
+deb/shock: Todd.
+todd: I've sold my free will. But look at the tote.
+deb/grump: How will we tell?
+todd: That's what he said.
+
+@ flat chaos
++ benny@0.3 brie@0.62 juno@0.9
+[screen CUSTOMER SATISFACTION | 93% | Ticket #1 : OPEN]
+brie: Benny, you look troubled. Talk to me. What's coming up for you?
+benny: I'm trying to be unhappy and I can't. You've been too nice. Nobody's ever listened to me like you do.
+brie/explain: I hear you. And I understand how frustrating that must be.
+[beat 1.4]
+benny: Say that again.
+brie: I hear you. And I understand how frustrating that must be.
+benny/shock: That's page four.
+brie: Sorry?
+benny/explain: "I hear you, and I understand how frustrating that must be." It's the empathy line. Page four of the support script. I say it forty times a day. I said it to a woman whose printer was haunted.
+brie/shock: It's a very good script.
+benny: I know. I use it. I've never meant it once.
+[beat 1.2]
+[screen CUSTOMER SATISFACTION | 12% | Ticket #1 : OPEN]
+brie/shock: Twelve. Chad's going to sack me.
+benny: I'm sorry. You were really good at it.
+brie: I did hear you, though. I think. It's hard to tell from inside.
+
+@ garage_night sad
++ benny@0.32 juno@0.68
+benny: You were wrecking it. The damp. The bus. Before you knew about Friday.
+juno: Yes.
+benny: Why?
+juno/grump: I told you. I don't know.
+benny: Juno.
+[beat 1.4]
+juno: If you're satisfied, I go home. I've wanted to go home for six weeks. Then a woman with a ponytail nearly managed it in an afternoon, and I put damp on your ceiling.
+benny: You'd got used to the garage.
+juno/grump: I've got used to the bin rota. That's different.
+benny: So now what? I can't ever be happy?
+juno: You can go up to ninety-nine.
+benny: That's quite a lot of room.
+juno: You've never been past thirty-one without a parasite.
+[beat 1.2]
+juno: I need you unhappy. I would like it noted that I didn't want that to be easy.
+benny: Noted.
+[beat 0.8]
+benny: It's fine.
+juno: Good. Keep saying that.
+
+@ meeting sneaky
++ chad@0.3 plinth@0.62 aide@0.86
+chad/grump: Twelve per cent. Fine. We do it the other way.
+plinth: Which way is that?
+chad: Legal.
+aide/shock: Nobody's seen Legal since the fine print got out.
+chad/explain: Then somebody find me a magnifying glass.
+
+@ showroom sneaky
++ brie@0.5
+brie: Hello? Support? I've been let go, and I don't know who I am if nobody's delighted. I'd like to open a ticket.
+[screen ONTOLOGIC SUPPORT | We're sorry. | Tickets are limited to one per universe.]
+brie/shock: One per universe?
+[beat 1.2]
+brie: I hear me. And I understand how frustrating that must be.
+[end]

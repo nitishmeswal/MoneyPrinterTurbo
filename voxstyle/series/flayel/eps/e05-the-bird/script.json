@@ -1,0 +1,50 @@
+{
+ "title": "THE BIRD",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "e05",
+ "kind": "flayel",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "The bird = Flayel's Chrome MV3 extension with its own session (MCP architecture). Filmed 2026-11-14: inject into a fresh Perplexity chat, Insight on a Stripe docs page. Supports ChatGPT, Claude, Gemini, Perplexity (flayel-videos README).",
+ "hot": [
+  "bird",
+  "tap",
+  "insight",
+  "memory",
+  "context"
+ ],
+ "project": null,
+ "score": null,
+ "src": null,
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "Your project lives in Flayel. Your work happens in fifty other tabs."
+  },
+  {
+   "id": 2,
+   "narration": "So Flayel has a bird."
+  },
+  {
+   "id": 3,
+   "narration": "It's a Chrome extension that sits on every page you open."
+  },
+  {
+   "id": 4,
+   "narration": "Start a fresh AI chat, tap the bird, and your project context drops straight into the prompt."
+  },
+  {
+   "id": 5,
+   "narration": "Reading docs? Ask the bird for an insight, and it answers with your project in mind."
+  },
+  {
+   "id": 6,
+   "narration": "ChatGPT, Claude, Gemini, Perplexity. Same bird. Same memory."
+  },
+  {
+   "id": 7,
+   "narration": "Your memory, one tap away, on any page."
+  }
+ ]
+}

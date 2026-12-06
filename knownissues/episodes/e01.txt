@@ -1,0 +1,267 @@
+TITLE Ticket Number One
+NUM 1
+
+# ---------------------------------------------------------------- art
+BG callcentre: a cramped grey open-plan call centre at night, rows of tiny cubicles with headsets and old monitors, a sad motivational poster, flickering strip lights, one desk in the foreground
+BG garage_night: a converted suburban garage used as a bedroom at night, single bed, small desk with a glowing laptop, bare breeze-block walls with a damp patch, a bicycle, cardboard boxes, a roll-up garage door, warm lamp light
+BG garage_day: the same converted suburban garage bedroom in daylight, single bed, small desk with laptop, breeze-block walls, a bicycle, cardboard boxes, and a plain grey metal door with an orange sign set into the back wall
+BG kitchen: a small cluttered English family kitchen in the morning, fridge covered in magnets and rotas, kettle, a table with cereal boxes, recycling bins by the back door, window with grey daylight
+BG lounge: an old man's tidy brown living room, floral wallpaper, a gas fire, a big armchair, a ceiling with a spreading damp stain, net curtains
+BG backoffice: an endless beige service corridor behind reality, exposed colourful pipes and valves running along the walls and ceiling, fluorescent lights, yellow hazard tape, fire extinguisher, a mop bucket, doors receding into the distance
+BG street: a quiet English suburban terraced street on an overcast day, brick houses, wheelie bins on the pavement, parked small cars, a hedge, lamp posts
+BG street_fire: the same English suburban terraced street at dusk in chaos, a hedge on fire, overturned wheelie bins, smoke, rubbish in the road, orange glow in the windows
+BG hq: a vast white corporate open-plan office floating in a starry void, endless rows of identical white desks, glass meeting rooms, a huge orange logo shaped like a ring on the wall, potted plants
+INS door: a plain grey metal door with an orange sign glowing as it appears in the breeze-block wall of a dark garage bedroom, light spilling around its edges, dramatic low angle
+INS money: a small garage bedroom completely filled with enormous piles of banknotes, cash stacked over the bed and bicycle, notes fluttering in the air
+INS riot: a crowd of furious middle-aged English neighbours in dressing gowns and cardigans arguing in a suburban street at dusk, shaking fists at each other, a burning hedge behind them
+
+GUEST caller | en-IE-EmilyNeural | -8% | -12Hz | an elderly woman with white curly hair and a lilac cardigan holding a telephone
+GUEST halloran | en-NZ-MitchellNeural | +0% | -10Hz | a short round bald old man with a white moustache, brown cardigan, beige trousers and tartan slippers
+GUEST tourist | en-CA-ClaraNeural | +0% | +0Hz | a middle-aged woman tourist with a sun visor, a bum bag, a camera and an orange lanyard round her neck
+GUEST aide | en-IN-NeerjaNeural | +4% | +0Hz | a small neat office worker with a blank white egg-shaped head and a tiny smile, grey skirt suit, holding a tablet
+
+# ---------------------------------------------------------------- script
+@ callcentre office
++ benny@0.5
+benny: Thank you for calling PrintWell support. This is Benny. Have you tried turning it off and on again?
+caller: I did. Now it only prints pictures of my late husband.
+benny: Okay. Is it printing them in colour?
+caller: Yes.
+benny: Then I'm so sorry, but the printer is working. That's just how it tells you the cartridge is full.
+caller: He's at a wedding. It isn't ours.
+benny/shock: I'm going to put you through to a different kind of support.
+[card 3:07 a.m.]
+
+@ garage_night cozy
++ benny@0.45
+benny: Terms and conditions. Section forty. "The printer may develop opinions." Yeah. Saw that coming.
+benny: Hang on. That link's at the bottom of every contract I've ever read. Same tiny writing. "Contact the manufacturer."
+benny: Manufacturer of what?
+[screen CONTACT THE MANUFACTURER | Product: Everything | Describe your issue: _]
+benny: "Product: everything." Fine. Describe your issue.
+[screen CONTACT THE MANUFACTURER | Product: Everything | Describe your issue: my life isn't working | [ SEND ]]
+benny: Send. And now I'll hear nothing for six to eight weeks.
+[sfx thud]
+[music tense]
+[ins door 3.2]
+[enter juno@0.75]
+juno: Have you tried turning it off and on again?
+benny/shock: My life?
+juno: It's a legitimate fix. It's just a bit permanent.
+[title]
+
+@ garage_night office
++ benny@0.3 juno@0.7
+benny/shock: There's a door in my wall. There wasn't a door in my wall.
+juno: There's always a door. You just need a lanyard. Juno Marrow. Principal engineer. I built this.
+benny: The garage?
+juno/grump: The universe. The garage is somebody's nephew. You can tell.
+benny: You built the universe.
+juno/explain: To a deadline. We said we'd patch it after launch. Then there was a reorganisation, and a lunch, and then it had been fourteen billion years.
+benny: And in all that time nobody complained?
+juno: Everybody complained. Constantly. To the sky, to their mothers, to the internet. Nobody ever filled in the form.
+juno/explain: You are ticket number one. Which means, until you click "satisfied", I am not allowed to be more than one door away from you.
+benny: Is that why you look like that?
+juno/grump: This is my face. It's had a long quarter.
+[enter patch@0.5]
+[sfx pop]
+patch/explain: Hi! It looks like you're trying to exist. Would you like help?
+benny/shock: What is that?
+juno/grump: That's Patch. He was the help assistant. We removed him before launch.
+patch/explain: I was too helpful!
+juno: He told the dinosaurs about the meteor. Every morning. For a year.
+patch: They gave me one star. By the end it was the only star they could see!
+benny: Okay. So you can just fix my life?
+juno/explain: I can edit anything. This is the Console. Watch. Your wall is damp.
+[sfx beep]
+juno: Now it isn't.
+benny/shock: Wow. Wait. Where did the damp go?
+juno: Somewhere else. That's the one rule. You can't delete a problem. You can only move it.
+
+@ lounge =
++ halloran@0.5
+[sfx drip]
+halloran/shock: Maureen! The ceiling's doing it again!
+
+@ garage_night =
++ benny@0.3 juno@0.7 patch@0.5
+benny: Was that Mr Halloran?
+juno: Statistically, it's always someone.
+
+@ kitchen cozy
++ deb@0.22 benny@0.5 todd@0.8
+deb/grump: Benny. Why is there a woman in a hi-vis vest asleep in my recycling?
+benny: She's an engineer. She built the universe. She has to stay until I'm happy.
+deb: I have just done fourteen hours in A and E. A man came in with a second, smaller man inside him. I do not have the energy to be surprised.
+deb: Is she staying?
+benny: Looks like it.
+deb/grump: Then she's on the bin rota.
+todd/shock: Hold on. Built the universe? As in, she owns the I.P.?
+[enter juno@0.36]
+juno/grump: Who's this?
+deb: That's Todd. My husband. He's between ventures.
+todd/explain: I'm pre-revenue. There's a difference.
+juno: There isn't.
+
+@ garage_day office
++ benny@0.3 juno@0.7 patch@0.5
+juno/explain: Right. "My life isn't working." That's not a bug report, that's a mood. I need specifics. What's broken?
+benny: I don't know. Nothing's on fire. It's just... is this it?
+juno/grump: "Is this it." I'll put that down as money.
+[sfx beep]
+[ins money 2.8]
+benny/shock: That's forty thousand pounds!
+juno: And?
+[screen CUSTOMER SATISFACTION | 12% | Ticket #1 : OPEN]
+juno/grump: Twelve per cent? I gave you forty grand!
+benny: It's great! It's really great. It's just, where did it come from?
+
+@ lounge =
++ halloran@0.5
+halloran/shock: Maureen! The bank says we've never existed!
+
+@ garage_day =
++ benny@0.3 juno@0.7 patch@0.5
+juno: Confidence, then. Everyone wants confidence.
+[sfx beep]
+benny/explain: Oh. Oh, yes. I'm going to ask for a pay rise. I'm going to grow a moustache. I'm going to return a sandwich.
+[screen CUSTOMER SATISFACTION | 14% | Ticket #1 : OPEN]
+juno/grump: Fourteen!
+benny/explain: I feel incredible. I just don't think it's mine.
+
+@ lounge =
++ halloran@0.5
+halloran/grump: I'd like a coffee, please. No. Sorry. I don't deserve coffee.
+
+@ garage_day =
++ benny@0.3 juno@0.7 patch@0.5
+patch/explain: Suggestion! Humans with low satisfaction often lack a mate.
+benny: Patch, no.
+juno: Is there someone?
+benny: No. Well. There's Priya, at the bakery. She gave me a free roll once. But that might have been a mistake.
+juno/explain: Easy. Priya. Likes Benny. Set to true.
+benny/shock: No! Don't! You can't just set her to true!
+juno/grump: Why not? It's one line.
+benny: Because then she wouldn't like me. You'd like me, through her. And that is the worst sentence I have ever said.
+juno: So I leave it.
+benny: Yeah. It's fine.
+[screen CUSTOMER SATISFACTION | 9% | Ticket #1 : OPEN]
+patch/explain: That's "it's fine" number four! Every time he says it, the number goes down. Isn't that fun?
+
+@ garage_day sneaky
++ todd@0.35 patch@0.65
+todd: So this door goes behind everything.
+patch: Staff only! You'd need a lanyard.
+todd/explain: Patch. Buddy. What is a lanyard, really, but a piece of string with confidence?
+patch/explain: I've never thought of it like that! Mostly because it's wrong.
+todd: Where does a man buy string?
+
+@ backoffice =
++ todd@0.3 tourist@0.68
+todd/explain: Welcome to Backstage Reality. The world's first behind-the-scenes tour of the world. Fifteen pounds. Twenty with the lanyard.
+tourist: What's in the pipes?
+todd/explain: Great question. That one's gravity. That one's weather. Please do not lick weather.
+tourist: And that one?
+todd: "Time. Hot." Probably tea.
+
+@ garage_night tense
++ benny@0.3 juno@0.7 patch@0.5
+juno/grump: Three fixes. Nine per cent. I made the octopus in an afternoon, and I cannot make one man in a garage say "that'll do".
+benny: I'm sorry. Honestly, it's fine.
+patch/explain: Five!
+juno: No. I've been patching the wrong thing. His life isn't the problem. It's what he's comparing it to.
+juno/explain: Benny. Expectations. Set to zero.
+[sfx beep]
+[beat 1.4]
+benny/explain: Oh, wow. A wall!
+
+[music happy]
+@ street =
++ benny@0.5
+[sfx splash]
+benny/explain: A bus! It chose me!
+@ kitchen =
++ benny@0.5
+benny/explain: Black toast! Like a tiny door!
+@ street_fire =
++ benny@0.5
+benny/explain: Look at it go! It's so committed!
+[screen CUSTOMER SATISFACTION | 100% | Ticket #1 : CLOSING IN 10 MINUTES]
+
+@ garage_day office
++ juno@0.6 patch@0.35
+juno: One hundred per cent. Closed by lunch. I'm going home.
+patch: Quick question! Where did his dissatisfaction go?
+[beat 1.0]
+juno/shock: Oh, no.
+[music chaos]
+[ins riot 3.2]
+
+@ street_fire =
++ halloran@0.3 deb@0.72
+halloran/grump: Is this it? Forty years of bins on a Tuesday, and for what? For what, Maureen?
+deb: Mr Halloran. Put the hedge out.
+halloran/shock: I lit it to feel something!
+[exit halloran]
+[enter juno@0.3]
+[enter benny@0.52]
+deb/grump: You. Engineer. What did you do to my brother?
+juno: I fixed him. He's happy.
+benny/explain: Deb! Your face! It's got a nose on it!
+deb: He has just thanked a wasp. Put him back.
+juno/grump: He is at one hundred per cent.
+deb: He's my brother. He's meant to be slightly disappointed. It's how I know he's breathing.
+juno: If I revert him, the ticket stays open. I stay. Possibly forever.
+deb/grump: Then you're on bins and recycling.
+[enter patch@0.88]
+patch/explain: Also! Changing the customer to fit the product is against policy one point one.
+juno/grump: Who wrote that?
+patch/explain: You did! At four in the morning! Next to a note that said "to do: joy".
+[beat 1.2]
+[sfx beep]
+
+@ garage_night sad
++ benny@0.32 juno@0.68
+benny: Did I thank a wasp?
+juno: You named it.
+benny: Is the street okay?
+juno: It's had a mood. It'll pass. That's most of what a street is.
+benny: I didn't ask you to fix it, you know.
+juno/grump: You filed a ticket.
+benny: I said it wasn't working. I never said fix it. I think I just wanted someone to look.
+[beat 1.6]
+juno: That is the worst feature request I have ever received.
+benny: Sorry.
+juno/explain: "Look at it." No scope. No deadline. Nothing I can close.
+benny: It's fine.
+[enter patch@0.5]
+patch/explain: Six!
+juno: It isn't fine. It's nine per cent.
+[beat 0.9]
+juno: I'll look at it.
+
+@ kitchen cozy
++ deb@0.25 juno@0.55 todd@0.82
+deb: Bins are Tuesday. Recycling is alternate Thursdays. Glass is a separate box, and a state of mind.
+juno/grump: I designed the tides.
+deb: Then you'll manage a box.
+todd: Has anyone seen eleven people in lanyards? Unrelated.
+
+@ hq office
++ plinth@0.4 aide@0.7
+plinth: Before we close the meeting. Any open tickets?
+aide: One, Mr Plinth.
+plinth/explain: One. In fourteen billion years. Well, that's a rounding error. Who's on it?
+aide: Marrow.
+[beat 1.3]
+plinth: Nobody tell Sales.
+
+@ backoffice sneaky
++ tourist@0.35 todd@0.7
+tourist: Excuse me. The gentleman who touched the hot pipe. He's a baby now.
+todd: Okay.
+tourist: And also very old. It keeps changing.
+todd/explain: Right. So what I'm hearing is, two experiences for the price of one.
+tourist/shock: He was my husband!
+todd: And he will be again. Briefly. No refunds. It's on the lanyard.
+[end]

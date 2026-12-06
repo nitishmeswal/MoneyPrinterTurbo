@@ -1,0 +1,20 @@
+{
+ "id": "i08-vision-d1",
+ "idea": "vision",
+ "series": "Colour Vision Test",
+ "format": "vision",
+ "engine": "play",
+ "account": "play",
+ "day": 1,
+ "title": "How Good Are Your Eyes?",
+ "caption": "Find the one square that's different 👁️ 2 seconds per level. What level did you reach? 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 280097
+}

@@ -45,3 +45,76 @@ htmlcov/
 
 # Claude Code 订阅令牌（docker compose 自动读取），禁止提交
 .env
+
+# ---------------------------------------------------------------- studio (2026-12-07): push code + docs only
+# The project briefs ARE the documentation: keep every CLAUDE.md (the upstream rule above ignored them).
+!CLAUDE.md
+# media: renders, raw takes, music, voice, captures
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.psd
+*.exr
+*.blend
+*.blend1
+# models, tensors, caches
+*.safetensors
+*.gguf
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.bin
+*.npy
+*.npz
+# archives, binaries
+*.zip
+*.7z
+*.rar
+*.vmind
+*.exe
+*.dll
+# generated folders
+out/
+raw/
+renders/
+frames/
+jobs/
+node_modules/
+.venv/
+*.log
+*.err
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
+MPT2/bench/out/
+MPT2/bench/profile/
+MPT2/runs/
+# small assets the code needs (UI, icons, fonts are not media-ignored; these image folders are)
+!**/ui/**/*.png
+!**/ui/**/*.ico
+!**/static/**/*.png
+!gpu-scope/ui/**
+# Remotion build caches, bundled headless Chrome, generated sim data/audio/frames
+.cache/
+.remotion/
+**/motion/public/data/
+**/motion/public/audio/
+**/motion/public/frames/

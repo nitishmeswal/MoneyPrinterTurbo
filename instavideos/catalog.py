@@ -266,6 +266,20 @@ def marble_kingdom():
     return out
 
 
+def ball_arena_extra():
+    """Later days of Ball Arena series. Listed after every other spec so no earlier seed0 or DAY number moves."""
+    radii = [130, 185, 240, 295, 350, 405]
+    out = [{
+        "id": "a21-nested-rings", "idea": "nested-rings", "variant": 4, "title": "6 Rings. How Many Can It Break?", "durationSec": 38, "hud": "layers", "seeds": 240,
+        "rules": {"gravity": 1100, "rings": [{"R": R, "w": 12, "n": 720, "gap": [60 + 75 * j, [34, 30, 27, 24, 22, 20][j]], "rot": (34 + 8 * j) * (1 if j % 2 else -1)} for j, R in enumerate(radii)], "balls": balls(["Gold"], 15, 900), "win": "all_rings"},
+        "choice": {"label": "Yes or no?", "options": [{"text": "YES", "color": "#3DDC84"}, {"text": "NO", "color": "#FF4D4D"}]},
+        "payoff": {"yes": "ALL {n} RINGS!", "no": "STUCK AT {layers}/{n}", "sub": "Did you call it?"},
+    }]
+    for s in out:
+        s.update(account="ball-arena", engine="sim", music=ARENA_MUSIC, instrument="marimba")
+    return out
+
+
 def write(specs):
     days: dict[str, int] = {}
     for i, s in enumerate(specs):
@@ -280,10 +294,10 @@ def write(specs):
 
 
 def everything():
-    from catalog_designed import capsule_world, mind_reader, reflex_lab  # noqa: E402
+    from catalog_designed import capsule_world, mind_reader, reflex_extra, reflex_lab  # noqa: E402
     from catalog_sensory import sensory  # noqa: E402
 
-    return ball_arena() + mind_reader() + capsule_world() + reflex_lab() + bounce_melody() + marble_kingdom() + sensory()
+    return ball_arena() + mind_reader() + capsule_world() + reflex_lab() + bounce_melody() + marble_kingdom() + sensory() + reflex_extra() + ball_arena_extra()
 
 
 if __name__ == "__main__":

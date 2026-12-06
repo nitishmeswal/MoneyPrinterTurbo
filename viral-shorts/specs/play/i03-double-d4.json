@@ -1,0 +1,20 @@
+{
+ "id": "i03-double-d4",
+ "idea": "double",
+ "series": "Double Stop",
+ "format": "double",
+ "engine": "play",
+ "account": "play",
+ "day": 4,
+ "title": "Can You Do Both?",
+ "caption": "Two bars, one pause ⏸️ Both have to be green on the same frame. Did you get one? 👇",
+ "hashtags": "#dailysensory #braintest #reflex #challenge #focus",
+ "music": {
+  "bpm": 124,
+  "root": 45,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.26
+ },
+ "seed0": 230388
+}

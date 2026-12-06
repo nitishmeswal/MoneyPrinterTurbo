@@ -1,0 +1,46 @@
+{
+ "title": "CONTEXT ROT",
+ "series": "FLAYEL, EXPLAINED",
+ "id": "w04",
+ "kind": "pain",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "facts": "Chroma 'Context Rot' (July 2025): 18 LLMs incl. GPT-4.1, Claude 4, Gemini 2.5; performance becomes increasingly unreliable as input length grows. Du et al. (arXiv 2510.05381): length alone hurts accuracy.",
+ "hot": [
+  "worse",
+  "rot",
+  "reliable",
+  "short",
+  "sharp"
+ ],
+ "project": null,
+ "score": null,
+ "src": "Chroma, Context Rot report (July 2025), 18 models",
+ "stage": null,
+ "beats": [
+  {
+   "id": 1,
+   "narration": "The longer your AI chat gets, the worse the AI can get."
+  },
+  {
+   "id": 2,
+   "narration": "Researchers call it context rot. Chroma tested eighteen top models in 2025."
+  },
+  {
+   "id": 3,
+   "narration": "As the input grew, their answers got less reliable."
+  },
+  {
+   "id": 4,
+   "narration": "So pasting your whole history into one giant chat isn't the fix."
+  },
+  {
+   "id": 5,
+   "narration": "Flayel gives the AI a short, organized context block. Vision, stack, decisions, progress."
+  },
+  {
+   "id": 6,
+   "narration": "Small and sharp beats long and lost."
+  }
+ ]
+}

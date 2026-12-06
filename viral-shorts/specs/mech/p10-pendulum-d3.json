@@ -1,0 +1,20 @@
+{
+ "id": "p10-pendulum-d3",
+ "idea": "pendulum",
+ "series": "Pendulum Wave",
+ "format": "pendulum",
+ "engine": "mech",
+ "account": "mech",
+ "day": 3,
+ "title": "15 Pendulums. One Pattern.",
+ "caption": "Every pendulum is a little longer than the last 🎵 Wait for the pattern… 👇",
+ "hashtags": "#dailysensory #physics #satisfying #simulation #oddlysatisfying",
+ "music": {
+  "bpm": 112,
+  "root": 47,
+  "mode": "minor",
+  "style": "drive",
+  "gain": 0.3
+ },
+ "seed0": 800291
+}
